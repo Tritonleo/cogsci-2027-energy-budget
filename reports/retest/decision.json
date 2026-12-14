@@ -1,0 +1,37 @@
+{
+  "by_model": [
+    {
+      "size": "1.5B",
+      "total": 144,
+      "valid": 144,
+      "wall_s": 144.34,
+      "status": {
+        "valid": 144
+      },
+      "gate_candidates": []
+    },
+    {
+      "size": "3B",
+      "total": 144,
+      "valid": 140,
+      "wall_s": 279.247,
+      "status": {
+        "valid": 140,
+        "invalid": 4
+      },
+      "gate_candidates": []
+    },
+    {
+      "size": "7B",
+      "total": 144,
+      "valid": 144,
+      "wall_s": 621.875,
+      "status": {
+        "valid": 144
+      },
+      "gate_candidates": []
+    }
+  ],
+  "common": [],
+  "ready_for_freeze": false
+}
