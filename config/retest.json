@@ -1,0 +1,9 @@
+{
+  "stage": "short_material_retest_v1",
+  "seed": 2026121403,
+  "sampling_override": {"stop":["\n"]},
+  "cases":[{"sigma":20,"c":10,"grid":[-13,-7,2]},{"sigma":30,"c":5,"grid":[-8,-3,3]}],
+  "anchor_subset":"two s values immediately below and two above each A boundary, no ties",
+  "models":{"1.5B":"retest-15b-01","3B":"retest-3b-01","7B":"retest-7b-01"},
+  "pilot_only":true
+}
