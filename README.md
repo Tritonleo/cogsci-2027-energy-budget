@@ -1,7 +1,9 @@
 # CogSci 2027 · 共同成本与风险选择
 
-研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。计划的正式样本为 3 个同系列模型，每个 2,256 次。工程试点不计入这些数量。
+研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。计划的正式样本为 3 个同系列模型，每个 2,256 次。正式采集尚未启动。所有预试及补充诊断均与正式样本分开。
 
+- [最新短版复测与正式实验判断](reports/retest/README.md)　·　[有趣发现与可检验猜想](docs/interesting_findings.md)
+- [复测前文献检索](docs/retest_literature.md)　·　[补充检索](docs/retest_extensions.md)　·　[冻结的复测计划](docs/retest_plan.md)
 - [三模型预试，包括缺失与标签诊断](reports/pretests/README.md)　·　[功效模拟与样本量](reports/power-v1.3/README.md)
 - [工程试点报告](reports/tech-20261214-01/report.md)　·　[逐题数据](reports/tech-20261214-01/scored.csv)
 - [当前状态与下一步](docs/STATUS.md)
@@ -47,6 +49,22 @@ python src/plot_pretest.py
 
 如需重复真实模型采集，先运行 `bash scripts/setup_tech.sh` 和 `python scripts/get_candidates.py`。使用全新运行编号，例如 `python src/pretest.py 1.5B pre-replication-15b-01`。3B 和 7B 的规模参数分别为 `3B` 和 `7B`。原始提示与逐题种子共享自 [pilot.jsonl](results/design-v1.3/pilot.jsonl)，每一批的运行编号和全部原始响应均单独保存。每次启动核对模型文件哈希和本地引擎指纹，服务仅在回环地址运行。补充标签检查使用独立脚本和运行编号。不要与计划内预试或正式实验合并。
 
+## 短版复测复核
+
+以下命令仅读取已保存的回复，生成配对表、判断、图和补充对照结果，均不发起新模型调用。
+
+```bash
+python src/score_retest.py
+python src/retest_diagnostics.py
+python src/retest_chart.py
+python src/number_probe.py score
+python src/score_placement.py
+python src/placement_chart.py  # 使用 Noto Sans CJK 字体
+PYTHONPATH=src python -m unittest discover -s tests -v
+```
+
+模型与材料见 [retest.json](config/retest.json)、[主测问题](results/retest-design/questions.jsonl)、[校验清单](results/retest-design/manifest.json)、[数字比较对照](results/number-probe/prompts.jsonl)和[回答指令位置对照](results/placement/prompts.jsonl)。按运行编号和试次 id 关联原始回答。题面互换及数字对照刻意使用相同种子，原始请求独立，统计按相同内容配对。预试、短版复测、事后诊断分别保存。重采主测可用 `python src/retest.py 3B retest-3b-02` 等全新编号。脚本不会覆盖旧目录。
+
 ## 版本与恢复
 
 使用 `git tag --list` 查找方案、材料、冻结或试点标签，使用 `git log --oneline --decorate` 查看变更。要复核旧版本，在新目录中检出相应标签，例如 `git worktree add --detach ../review-v13 protocol-v1.3`。修改使用新提交，不覆写原始响应。
@@ -59,4 +77,4 @@ python src/plot_pretest.py
 
 ## 备份与恢复
 
-每个里程碑提交后运行 `bash scripts/backup.sh`，在项目同级的 backups/ 生成带提交号的 Git bundle。该文件包含 main 的历史、已提交原始数据和版本标签，未包含模型、账户或密钥。校验后可在空位置运行 `git clone -b main <备份文件路径> <新目录>` 还原。云电脑同机备份只解决误改和回滚，独立副本需等待 GitHub 权限。
+每个里程碑提交后运行 `bash scripts/backup.sh`，在项目同级的 backups/ 生成带提交号的 Git bundle。该文件包含 main 的历史、已提交原始数据和版本标签，未包含模型、账户或密钥。校验后可在空位置运行 `git clone -b main <备份文件路径> <新目录>` 还原。云电脑同机备份用于本地回滚，异地副本保存在 GitHub 私有仓库。
