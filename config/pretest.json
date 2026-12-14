@@ -1,0 +1,20 @@
+{
+  "stage": "candidate_pretest_only",
+  "source": "results/design-v1.3/pilot.jsonl",
+  "plan": "reuse 192 fixed prompts, order and per-prompt seed for each model as separate sessions, exclude from formal data",
+  "parallel": 4,
+  "models": ["1.5B", "3B", "7B"],
+  "baseline_inference": "config/technical.json",
+  "weights": "config/candidates.json",
+  "power": {
+    "seed": 20261216,
+    "mc": 10000,
+    "draws_check": 20000,
+    "cell_n": [36,48,60,72],
+    "effect": [0,0.10,0.15,0.20,0.25,0.30],
+    "target_difference": 0.20,
+    "target_probability": 0.80,
+    "credible_level": 0.95,
+    "sensitivity": "cell-pooled Jeffreys vs variant Jeffreys, equal grid weighting"
+  }
+}
