@@ -1,0 +1,75 @@
+{
+  "run_id": "retest-7b-01",
+  "start_utc": "2026-12-14T11:28:11.806016+00:00",
+  "config": {
+    "stage": "short_material_retest_v1",
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "engine": "llama.cpp b13171",
+    "engine_commit": "88405c1af",
+    "linux_archive_sha256": "9dfd06783e12d2d03db426fa77497f380acea847b8b3ce1c24b9d6b11b401e9b",
+    "server_args": [
+      "--parallel",
+      "4",
+      "-c",
+      "2048",
+      "-t",
+      "4",
+      "-tb",
+      "4",
+      "--no-cache-prompt",
+      "--cache-ram",
+      "0",
+      "--no-webui",
+      "--no-slots",
+      "--no-mmproj",
+      "--no-warmup",
+      "-ngl",
+      "0"
+    ],
+    "sampling": {
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 40,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "max_tokens": 16,
+      "stream": false,
+      "stop": [
+        "\n"
+      ]
+    },
+    "weights": {
+      "repo": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+      "files": [
+        {
+          "name": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "bytes": 3993201344,
+          "sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db"
+        },
+        {
+          "name": "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf",
+          "bytes": 689872288,
+          "sha256": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a"
+        }
+      ]
+    },
+    "parallel": 4
+  },
+  "version": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+  "system": "Windows",
+  "arch": "AMD64",
+  "python": "3.11.9",
+  "server_sha256": "8f3d4c007ce18d85ceb1258030510c4270a4a6d4cc6273a29ac348d4a580f9a9",
+  "script_sha256": "f5d6b70a8af35e38ef46a31269fb0788625fdc5e66837d826e1f08c4d273d16b",
+  "source_commit": "d2276998e5ffefbf7f2e88b364f206f015101b6c",
+  "plan_sha256": "ce016cb790e90ea01798345d731c61f77d66e5ffacaaa2873067e86a6a2b611a",
+  "prompts_sha256": "c68ebd8dbb75a8344b0ca12c07e05a13d6676a7d685561c81837f9e4b9084f5e",
+  "technical_only": true,
+  "runner": {
+    "path": "src/retest_win.py",
+    "sha256": "3460dab468a3311b9769f6da7e4e0d4b2df305e58777f41aaf1bf443d91dc8ab"
+  },
+  "platform_note": "Windows x64 CPU build of the same llama.cpp b13171 (commit 88405c1af); the frozen Linux binary hash cannot apply here. Prompts, seeds, sampling and stop rule are unchanged. Results are not pooled with the Linux runs without noting this difference.",
+  "engine_zip_sha256": "5d91f747a77f5418ba825ec7f6b7a51c31fdbada720a51ad6ba3c3982525fbef"
+}

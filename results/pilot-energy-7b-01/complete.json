@@ -1,0 +1,10 @@
+{
+  "end_utc": "2026-12-14T11:22:09.710721+00:00",
+  "wall_collection_s": 519.359,
+  "responses_sha256": {
+    "base": "c4f2e0d509efb9f9849fb0877fe0448f29896f299f65c21fdcbf8c74d36cdd15",
+    "given": "2150cdc45a212a0a6e9197dfe729be9a5fd10379e907e8b2450324aaf39657fe"
+  },
+  "n": 120,
+  "errors": 0
+}
