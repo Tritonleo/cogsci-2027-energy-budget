@@ -1,0 +1,59 @@
+{
+  "size": "3B",
+  "run_id": "probe-3B-01",
+  "config": {
+    "stage": "exploratory_number_comparison",
+    "model": "Qwen2.5-3B-Instruct-Q4_K_M",
+    "engine": "llama.cpp b13171",
+    "engine_commit": "88405c1af",
+    "linux_archive_sha256": "9dfd06783e12d2d03db426fa77497f380acea847b8b3ce1c24b9d6b11b401e9b",
+    "server_args": [
+      "--parallel",
+      "4",
+      "-c",
+      "2048",
+      "-t",
+      "4",
+      "-tb",
+      "4",
+      "--no-cache-prompt",
+      "--cache-ram",
+      "0",
+      "--no-webui",
+      "--no-slots",
+      "--no-mmproj",
+      "--no-warmup",
+      "-ngl",
+      "0"
+    ],
+    "sampling": {
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 40,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "max_tokens": 16,
+      "stream": false,
+      "stop": [
+        "\n"
+      ]
+    },
+    "weights": {
+      "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "files": [
+        {
+          "name": "qwen2.5-3b-instruct-q4_k_m.gguf",
+          "bytes": 2104932768,
+          "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+        }
+      ]
+    },
+    "parallel": 4
+  },
+  "script_sha256": "38538d2fb8595bb12265b9deeb40789cd4a3c9649cd26e9cb849b26c14dbb4b0",
+  "prompts_sha256": "787d74753de513fd9eb629667077622a33bf0f0026e45dffacd0b230171712c9",
+  "server_sha256": "cadf98b72412985bf5504a512f158d7e422a14db81c07c1d14e0b55b8de81527",
+  "start_utc": "2026-12-14T08:31:03.678792+00:00",
+  "commit": "fd504be40f3d7391e5632edc544803c779892218"
+}
