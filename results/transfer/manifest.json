@@ -1,0 +1,10 @@
+{
+  "docs/transfer_plan.md": "bf61a44c0ddef3fb796d8042e39e98d421b86b0cbc114754e65df9653889356c",
+  "results/transfer/prompts.jsonl": "7cd1e6253e5a7cd1df2b7193236a430f38df7c7d0899b9d1719762dd06d9f1b4",
+  "src/transfer.py": "8017a546cd6bf4761f9ff46477cfa53465ad69f76cd2fcea3bca43edfc42c240",
+  "experiments/threshold_choice/diagnostics.py": "78772b2f3aa7cee7f1c92aa3cc5cce65675fc0c4206f862a974cc2d55c16e9a0",
+  "src/pretest.py": "84a0543b7f92a3ae59951098d6ad3f502d5ba68aba4cf073f11d8ce7abf7d9cd",
+  "src/pilot.py": "ba31ccc1bd0a483c463dd4f2b677ad45b67ac323e0bc6e1c8774b6abfc471a70",
+  "config/candidates.json": "cd3e52f8ddb2f5e5b0defd34ee05c6a449387463d021987eb57aa6c98bd6c7be",
+  "config/technical.json": "43c7bf22bb6df2015b2f044babdb8a8ac5d9334c8170b4ea7d6936a1ba99fd78"
+}
