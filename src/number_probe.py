@@ -55,7 +55,7 @@ def infer(size):
     assert sha(engine)==origin['server_sha256']
     for f in cfg['weights']['files']:
         with (work/f['name']).open('rb') as fp:
-            assert hashlib.file_digest(fp,'sha256')==f['sha256']
+            assert hashlib.file_digest(fp,'sha256').hexdigest()==f['sha256']
     model=work/cfg['weights']['files'][0]['name']
     sub=DIR/size
     sub.mkdir(exist_ok=False)
