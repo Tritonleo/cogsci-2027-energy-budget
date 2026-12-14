@@ -7,6 +7,7 @@
 - [三模型预试，包括缺失与标签诊断](reports/pretests/README.md)　·　[功效模拟与样本量](reports/power-v1.3/README.md)
 - [工程试点报告](reports/tech-20261214-01/report.md)　·　[逐题数据](reports/tech-20261214-01/scored.csv)
 - [当前状态与下一步](docs/STATUS.md)
+- [协作提案 · 从达标计算到选择](experiments/threshold_choice/README.md)　·　能量诊断与积木备选，尚未采集新响应
 - [v1.3 研究方案](docs/protocol_v1.3.md)　·　[v1.2 原稿](docs/archive/cogsc2027_protocol_v1.2.md)
 - [理论配对表](results/design-v1.3/pairs.csv)　·　[校准答案](results/design-v1.3/calibration.csv)　·　[校验记录](results/design-v1.3/manifest.json)
 - [项目记忆与协作方式](AGENTS.md)　·　[正式模型候选清单](config/candidates.json)

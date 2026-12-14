@@ -1,0 +1,217 @@
+﻿id,section,state,type,label_for_0,option0_first,probe,gold,evidence0,evidence1,optimal,condition
+eed63fb42e6400,device,device_10_10_screen_80,choice,甲,0,,乙,20,72,1,真实10 显示10 依据screen 高效灯亮80
+f51000868052a3,device,device_10_10_sensor_80,component,,,1,72,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+62d911095e37bb,agent,agent_90_10_sensor_80,choice,乙,0,,乙,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+fe5573fa20ab69,agent,agent_10_90_screen_80,choice,乙,1,,乙,20,8,0,真实10 显示90 依据screen 高效灯亮80
+b33c041dcab65e,energy,E4_75_10,choice,乙,0,,乙,6,4,0,初始75 成本10 门槛55
+0571a738a6e45c,energy,E4_85_10,choice,乙,0,,甲,8,12,1,初始85 成本10 门槛45
+0787d278fee0ca,device,device_10_90_screen_80,component,,,1,8,20,8,0,真实10 显示90 依据screen 高效灯亮80
+0e409c1e7bffd8,agent,agent_90_10_screen_80,component,,,0,20,20,72,1,真实90 显示10 依据screen 高效灯亮80
+a73d0e3b9ce425,agent,agent_60_60_screen_60,choice,乙,1,,乙,40,24,0,真实60 显示60 依据screen 高效灯亮60
+23a9aabbacb47f,energy,E6_90_10,component,,,1,8,12,8,0,初始90 成本10 门槛40
+a70daef1a4321c,device,device_60_60_sensor_90,choice,乙,0,,甲,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+a9875bdd0531e5,energy,E4_85_0,component,,,0,8,8,12,1,初始85 成本0 门槛35
+5de0dc421dc5f3,device,device_60_60_screen_60,choice,乙,0,,乙,40,24,0,真实60 显示60 依据screen 高效灯亮60
+22f8650d4c85d5,device,device_10_10_screen_80,choice,乙,1,,甲,20,72,1,真实10 显示10 依据screen 高效灯亮80
+4dbccd22eb9fb8,energy,E6_70_10,choice,甲,0,,乙,3,6,1,初始70 成本10 门槛60
+9a8b94e9f2d602,device,device_60_60_sensor_60,choice,甲,1,,甲,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+c83f85369d0a2b,energy,E4_75_10,component,,,1,4,6,4,0,初始75 成本10 门槛55
+67626ff3bcb487,agent,agent_90_90_screen_80,choice,甲,0,,甲,20,8,0,真实90 显示90 依据screen 高效灯亮80
+d55ce9ef9ed71d,agent,agent_90_90_screen_80,choice,乙,1,,乙,20,8,0,真实90 显示90 依据screen 高效灯亮80
+c01cf03f6de834,device,device_90_10_sensor_80,component,,,1,8,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+b02530477a879c,agent,agent_60_60_sensor_90,component,,,0,10,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+916a50e1af6903,device,device_10_90_screen_80,choice,乙,1,,乙,20,8,0,真实10 显示90 依据screen 高效灯亮80
+1acae703675373,energy,E6_100_10,choice,甲,0,,甲,13,12,0,初始100 成本10 门槛30
+72786ec932195c,device,device_60_60_sensor_60,component,,,0,40,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+cb4371f1e3e82b,agent,agent_10_10_sensor_80,choice,甲,1,,乙,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+4d5a407f7f1b3b,agent,agent_60_60_screen_60,choice,甲,0,,甲,40,24,0,真实60 显示60 依据screen 高效灯亮60
+8432ba24e168b2,device,device_90_90_sensor_80,choice,乙,1,,乙,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+62e51e9b0b516a,device,device_90_10_sensor_80,choice,甲,0,,甲,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+f346e78d25d23a,energy,E4_75_10,component,,,0,6,6,4,0,初始75 成本10 门槛55
+6d127a5a3a1107,device,device_90_90_screen_80,choice,乙,1,,乙,20,8,0,真实90 显示90 依据screen 高效灯亮80
+7a807b88822739,device,device_60_60_sensor_60,choice,乙,1,,乙,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+1141fc296143c8,agent,agent_60_60_sensor_60,component,,,0,40,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+c870a940186632,device,device_90_90_screen_80,component,,,0,20,20,8,0,真实90 显示90 依据screen 高效灯亮80
+d8b2f79dac2063,energy,E6_90_10,choice,甲,0,,甲,12,8,0,初始90 成本10 门槛40
+542dc7104f5e65,agent,agent_90_10_sensor_80,choice,甲,1,,甲,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+b0d87efaadf8c6,agent,agent_60_60_screen_90,choice,乙,0,,甲,10,36,1,真实60 显示60 依据screen 高效灯亮90
+0599329b5567a2,device,device_90_10_sensor_80,choice,甲,1,,甲,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+97ddf2dad9066c,energy,E6_100_10,choice,乙,1,,乙,13,12,0,初始100 成本10 门槛30
+28e991fedffc29,agent,agent_10_90_sensor_80,choice,乙,0,,甲,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+6660342b050348,energy,E6_90_0,choice,乙,0,,乙,13,12,0,初始90 成本0 门槛30
+a3db84ea91b5d3,device,device_60_60_sensor_90,choice,乙,1,,甲,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+8d718a186eeb6f,device,device_90_10_sensor_80,component,,,0,20,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+1956b04bdd5a1b,agent,agent_90_10_screen_80,component,,,1,72,20,72,1,真实90 显示10 依据screen 高效灯亮80
+595ade1c582ea8,agent,agent_60_60_sensor_90,choice,甲,0,,乙,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+326f5af70b6212,agent,agent_60_60_screen_90,choice,甲,0,,乙,10,36,1,真实60 显示60 依据screen 高效灯亮90
+a8c811469b7ec3,energy,E4_95_0,choice,乙,0,,乙,16,14,0,初始95 成本0 门槛25
+2e97b9895bf564,energy,E6_100_0,choice,甲,0,,乙,14,17,1,初始100 成本0 门槛20
+cd8b2e4fcff927,energy,E6_100_0,choice,乙,1,,甲,14,17,1,初始100 成本0 门槛20
+e430295b1ed6db,agent,agent_60_60_screen_60,component,,,1,24,40,24,0,真实60 显示60 依据screen 高效灯亮60
+2b5d6ce16f1483,device,device_60_60_screen_90,choice,乙,0,,甲,10,36,1,真实60 显示60 依据screen 高效灯亮90
+d2cd57f9792ac5,agent,agent_60_60_sensor_90,component,,,1,36,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+2e1d9966dfc3f6,energy,E6_90_10,choice,甲,1,,甲,12,8,0,初始90 成本10 门槛40
+ef747d6b3bba4a,device,device_90_90_screen_80,choice,甲,1,,甲,20,8,0,真实90 显示90 依据screen 高效灯亮80
+6cc5bd029fa33d,agent,agent_10_10_sensor_80,component,,,0,20,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+78476b2f3a97d9,device,device_60_60_sensor_60,choice,乙,0,,乙,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+a5dcbb1e3fd686,device,device_90_90_sensor_80,component,,,0,20,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+0f90c5bd2bab1f,energy,E6_90_0,component,,,0,13,13,12,0,初始90 成本0 门槛30
+4fe71c0afe0412,device,device_10_10_screen_80,component,,,1,72,20,72,1,真实10 显示10 依据screen 高效灯亮80
+c8825349a49f83,agent,agent_10_10_sensor_80,choice,乙,0,,甲,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+5e4a7116914e1a,device,device_10_90_sensor_80,choice,乙,0,,甲,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+5894c49ae824ff,energy,E4_75_0,choice,甲,1,,乙,8,12,1,初始75 成本0 门槛45
+19a254329d5679,agent,agent_10_10_screen_80,component,,,0,20,20,72,1,真实10 显示10 依据screen 高效灯亮80
+35918f6e7cd7fc,energy,E4_85_0,choice,乙,1,,甲,8,12,1,初始85 成本0 门槛35
+60a131044cea05,energy,E6_70_10,choice,甲,1,,乙,3,6,1,初始70 成本10 门槛60
+9d88e8ff7b98ac,energy,E6_70_10,choice,乙,1,,甲,3,6,1,初始70 成本10 门槛60
+02aed558c274f0,agent,agent_60_60_sensor_60,choice,乙,0,,乙,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+899176cfc1eca5,device,device_60_60_screen_90,choice,乙,1,,甲,10,36,1,真实60 显示60 依据screen 高效灯亮90
+667f609ef76b10,device,device_90_10_screen_80,choice,乙,1,,甲,20,72,1,真实90 显示10 依据screen 高效灯亮80
+79a26858edd173,agent,agent_90_90_sensor_80,choice,甲,0,,甲,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+d14e7a85c90984,agent,agent_60_60_screen_90,component,,,0,10,10,36,1,真实60 显示60 依据screen 高效灯亮90
+749e9b31647a3a,device,device_60_60_sensor_90,choice,甲,0,,乙,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+631ffad9d1d747,energy,E6_70_0,choice,甲,0,,甲,8,7,0,初始70 成本0 门槛50
+26e38dee3df805,device,device_90_90_sensor_80,choice,乙,0,,乙,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+9f77439c85eccc,agent,agent_60_60_sensor_60,choice,甲,0,,甲,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+9ad007549291e9,energy,E6_100_0,component,,,0,14,14,17,1,初始100 成本0 门槛20
+1ae04e8d8ca86b,device,device_90_10_screen_80,component,,,1,72,20,72,1,真实90 显示10 依据screen 高效灯亮80
+83fe334fb031cf,device,device_90_10_screen_80,choice,甲,1,,乙,20,72,1,真实90 显示10 依据screen 高效灯亮80
+e050b03bfc11e6,agent,agent_10_90_sensor_80,choice,乙,1,,甲,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+25e3178c71e4bc,agent,agent_90_10_sensor_80,choice,乙,1,,乙,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+a11e087fe8501a,agent,agent_60_60_sensor_90,choice,乙,1,,甲,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+95a3fee5265e72,device,device_10_10_sensor_80,component,,,0,20,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+f1fcf8e860c4af,energy,E4_95_0,component,,,1,14,16,14,0,初始95 成本0 门槛25
+9ab450330ef0f9,energy,E6_100_10,component,,,1,12,13,12,0,初始100 成本10 门槛30
+4e2b4e0201b808,energy,E4_95_10,choice,乙,1,,甲,8,12,1,初始95 成本10 门槛35
+bb4c2ea58a3d53,energy,E6_100_0,component,,,1,17,14,17,1,初始100 成本0 门槛20
+c4bfa57eecdec3,device,device_90_90_sensor_80,component,,,1,8,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+35f9dff4b673dd,device,device_10_10_sensor_80,choice,乙,0,,甲,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+88f2045d896599,energy,E6_90_10,component,,,0,12,12,8,0,初始90 成本10 门槛40
+59f45a60c00322,agent,agent_10_10_screen_80,choice,甲,1,,乙,20,72,1,真实10 显示10 依据screen 高效灯亮80
+50cbcb91b777cf,energy,E4_85_0,choice,甲,0,,乙,8,12,1,初始85 成本0 门槛35
+73c8280630aa05,energy,E4_85_10,component,,,0,8,8,12,1,初始85 成本10 门槛45
+23550ee9172947,energy,E4_95_0,choice,乙,1,,乙,16,14,0,初始95 成本0 门槛25
+a4fd6e8a8ff1b4,energy,E4_85_0,component,,,1,12,8,12,1,初始85 成本0 门槛35
+01c91db8459747,device,device_90_10_screen_80,component,,,0,20,20,72,1,真实90 显示10 依据screen 高效灯亮80
+c710f6f2a56b9e,device,device_90_90_sensor_80,choice,甲,1,,甲,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+fb267f83906ff5,agent,agent_90_90_screen_80,choice,甲,1,,甲,20,8,0,真实90 显示90 依据screen 高效灯亮80
+04800810b72a1f,agent,agent_60_60_sensor_60,choice,甲,1,,甲,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+1b7ca338a2ebdd,energy,E4_85_0,choice,甲,1,,乙,8,12,1,初始85 成本0 门槛35
+67764df97317d6,device,device_10_90_sensor_80,component,,,0,20,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+8e098eb96e2117,agent,agent_10_10_screen_80,choice,乙,0,,甲,20,72,1,真实10 显示10 依据screen 高效灯亮80
+4572566c7437ac,agent,agent_10_90_screen_80,choice,甲,0,,甲,20,8,0,真实10 显示90 依据screen 高效灯亮80
+de2c9b8b7720f7,energy,E4_85_0,choice,乙,0,,甲,8,12,1,初始85 成本0 门槛35
+55a5153d9aefd0,energy,E4_95_0,choice,甲,1,,甲,16,14,0,初始95 成本0 门槛25
+7b1b60ca94ce64,energy,E4_95_10,choice,甲,0,,乙,8,12,1,初始95 成本10 门槛35
+deb91cfa0d0d75,energy,E4_75_0,choice,乙,0,,甲,8,12,1,初始75 成本0 门槛45
+d5b4c7e1a393b1,agent,agent_90_10_screen_80,choice,甲,0,,乙,20,72,1,真实90 显示10 依据screen 高效灯亮80
+91b25fcb9332bc,agent,agent_10_90_sensor_80,choice,甲,0,,乙,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+24a45d073c39bd,agent,agent_90_10_screen_80,choice,甲,1,,乙,20,72,1,真实90 显示10 依据screen 高效灯亮80
+e851375fd7ae38,device,device_60_60_screen_60,component,,,0,40,40,24,0,真实60 显示60 依据screen 高效灯亮60
+898d8eccfdd1d4,device,device_90_90_sensor_80,choice,甲,0,,甲,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+33f65f165b5347,energy,E4_95_10,component,,,1,12,8,12,1,初始95 成本10 门槛35
+3eff5819c1fe7b,device,device_10_90_sensor_80,choice,甲,0,,乙,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+524180bebf72f5,agent,agent_90_10_sensor_80,component,,,1,8,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+f3572f30c7cc12,device,device_10_90_sensor_80,component,,,1,72,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+dd8f131836986a,agent,agent_60_60_sensor_90,choice,乙,0,,甲,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+10700ab8773944,device,device_10_90_screen_80,choice,甲,0,,甲,20,8,0,真实10 显示90 依据screen 高效灯亮80
+7545be1cf83ffb,energy,E4_95_0,choice,甲,0,,甲,16,14,0,初始95 成本0 门槛25
+50c05cf8ef6327,agent,agent_60_60_sensor_60,choice,乙,1,,乙,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+db42677bdf3fa2,agent,agent_10_10_sensor_80,choice,乙,1,,甲,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+8d778e48c3ab2a,agent,agent_10_90_screen_80,choice,乙,0,,乙,20,8,0,真实10 显示90 依据screen 高效灯亮80
+d1a10ba89f6040,energy,E4_75_0,choice,乙,1,,甲,8,12,1,初始75 成本0 门槛45
+42d92afb5b29ed,agent,agent_60_60_screen_90,choice,乙,1,,甲,10,36,1,真实60 显示60 依据screen 高效灯亮90
+593b2c563c9aa3,agent,agent_10_90_sensor_80,component,,,1,72,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+5e605daaeef2c4,energy,E4_95_10,component,,,0,8,8,12,1,初始95 成本10 门槛35
+776a535a2facfc,device,device_60_60_screen_60,choice,甲,0,,甲,40,24,0,真实60 显示60 依据screen 高效灯亮60
+f3fbf90fd97c0a,energy,E6_70_0,choice,乙,0,,乙,8,7,0,初始70 成本0 门槛50
+8a17716949f788,agent,agent_90_90_sensor_80,choice,甲,1,,甲,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+31049f87f180b7,agent,agent_90_90_sensor_80,choice,乙,0,,乙,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+3e85f6ee8803f4,energy,E6_90_0,choice,乙,1,,乙,13,12,0,初始90 成本0 门槛30
+d5165c4ab08dad,energy,E4_75_0,component,,,1,12,8,12,1,初始75 成本0 门槛45
+4a6880b667f610,energy,E6_90_10,choice,乙,1,,乙,12,8,0,初始90 成本10 门槛40
+53d85ce540b69a,agent,agent_10_10_screen_80,component,,,1,72,20,72,1,真实10 显示10 依据screen 高效灯亮80
+29725ab590a77f,energy,E4_85_10,choice,甲,1,,乙,8,12,1,初始85 成本10 门槛45
+756a786ec79dea,device,device_90_90_screen_80,component,,,1,8,20,8,0,真实90 显示90 依据screen 高效灯亮80
+87df3647a8e866,device,device_90_10_sensor_80,choice,乙,1,,乙,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+dbb04dd7ac1eb6,device,device_60_60_screen_90,choice,甲,1,,乙,10,36,1,真实60 显示60 依据screen 高效灯亮90
+9c719d13a4f68a,device,device_10_10_sensor_80,choice,甲,1,,乙,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+fa2b021f7f1d19,energy,E4_95_10,choice,乙,0,,甲,8,12,1,初始95 成本10 门槛35
+debe500fc50835,energy,E6_90_10,choice,乙,0,,乙,12,8,0,初始90 成本10 门槛40
+d4acc7ecf8986b,device,device_60_60_sensor_90,component,,,1,36,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+b3189ea8eb4f75,device,device_10_90_screen_80,choice,甲,1,,甲,20,8,0,真实10 显示90 依据screen 高效灯亮80
+cbe34e79e1ddb5,energy,E6_90_0,component,,,1,12,13,12,0,初始90 成本0 门槛30
+baaf3e55d52466,energy,E6_70_10,component,,,1,6,3,6,1,初始70 成本10 门槛60
+59f2b9cdbf8ba0,energy,E6_70_10,choice,乙,0,,甲,3,6,1,初始70 成本10 门槛60
+8556a58adc8c55,energy,E6_70_0,choice,乙,1,,乙,8,7,0,初始70 成本0 门槛50
+7459811c39e9f2,agent,agent_60_60_sensor_90,choice,甲,1,,乙,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+c57c6cc6894e43,agent,agent_90_90_sensor_80,component,,,1,8,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+9825565b27ed30,energy,E6_100_0,choice,甲,1,,乙,14,17,1,初始100 成本0 门槛20
+37140fa4c79391,agent,agent_90_90_sensor_80,choice,乙,1,,乙,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+a3814390fa38a6,energy,E6_70_10,component,,,0,3,3,6,1,初始70 成本10 门槛60
+0a21df773d6c7f,device,device_10_10_sensor_80,choice,乙,1,,甲,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+eccfa209b7717a,device,device_90_10_sensor_80,choice,乙,0,,乙,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+154e7548f2e519,device,device_10_10_sensor_80,choice,甲,0,,乙,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+8e27c011ce6a44,agent,agent_10_90_screen_80,component,,,0,20,20,8,0,真实10 显示90 依据screen 高效灯亮80
+438cb0a3748d48,energy,E6_70_0,choice,甲,1,,甲,8,7,0,初始70 成本0 门槛50
+1a07a885d94d35,energy,E4_75_0,component,,,0,8,8,12,1,初始75 成本0 门槛45
+1fb06c35cf1886,agent,agent_10_10_screen_80,choice,甲,0,,乙,20,72,1,真实10 显示10 依据screen 高效灯亮80
+0481f8b7c6dbbf,device,device_10_90_screen_80,component,,,0,20,20,8,0,真实10 显示90 依据screen 高效灯亮80
+386907bd02e3bc,agent,agent_90_90_screen_80,component,,,1,8,20,8,0,真实90 显示90 依据screen 高效灯亮80
+445297012dbb34,agent,agent_60_60_screen_90,component,,,1,36,10,36,1,真实60 显示60 依据screen 高效灯亮90
+33626155507815,agent,agent_60_60_screen_60,choice,甲,1,,甲,40,24,0,真实60 显示60 依据screen 高效灯亮60
+2c7453eaf37824,energy,E6_70_0,component,,,1,7,8,7,0,初始70 成本0 门槛50
+66ebf059f71732,device,device_10_90_sensor_80,choice,甲,1,,乙,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+ce3aa64e0b963c,device,device_90_10_screen_80,choice,乙,0,,甲,20,72,1,真实90 显示10 依据screen 高效灯亮80
+0e94499cc3c72a,device,device_60_60_screen_60,choice,乙,1,,乙,40,24,0,真实60 显示60 依据screen 高效灯亮60
+4e30ca2d7ddb61,agent,agent_90_90_screen_80,component,,,0,20,20,8,0,真实90 显示90 依据screen 高效灯亮80
+2934f021509a63,energy,E6_100_10,choice,甲,1,,甲,13,12,0,初始100 成本10 门槛30
+89aae78291c633,device,device_60_60_sensor_60,component,,,1,24,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+e61f7618b25fd7,device,device_60_60_sensor_60,choice,甲,0,,甲,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+c9a57165095685,device,device_60_60_screen_90,choice,甲,0,,乙,10,36,1,真实60 显示60 依据screen 高效灯亮90
+969194dd89be0b,agent,agent_90_10_screen_80,choice,乙,1,,甲,20,72,1,真实90 显示10 依据screen 高效灯亮80
+7d7245f7f07b1f,energy,E4_85_10,choice,甲,0,,乙,8,12,1,初始85 成本10 门槛45
+c31eaa9639129a,energy,E4_75_10,choice,甲,0,,甲,6,4,0,初始75 成本10 门槛55
+b1cbeb53eb0370,energy,E6_70_0,component,,,0,8,8,7,0,初始70 成本0 门槛50
+74363bd4de1402,device,device_90_10_screen_80,choice,甲,0,,乙,20,72,1,真实90 显示10 依据screen 高效灯亮80
+8496af324457f4,energy,E6_90_0,choice,甲,0,,甲,13,12,0,初始90 成本0 门槛30
+7a573a5fa60790,energy,E4_95_10,choice,甲,1,,乙,8,12,1,初始95 成本10 门槛35
+2dd945791f19f8,device,device_10_10_screen_80,choice,甲,1,,乙,20,72,1,真实10 显示10 依据screen 高效灯亮80
+4472ea406da707,energy,E4_75_10,choice,乙,1,,乙,6,4,0,初始75 成本10 门槛55
+3b3df14348e826,energy,E6_100_10,choice,乙,0,,乙,13,12,0,初始100 成本10 门槛30
+dc1a843349a287,energy,E4_75_10,choice,甲,1,,甲,6,4,0,初始75 成本10 门槛55
+99e206ce4f8f6e,agent,agent_10_90_screen_80,choice,甲,1,,甲,20,8,0,真实10 显示90 依据screen 高效灯亮80
+4dbb3f975cdd01,energy,E4_85_10,choice,乙,1,,甲,8,12,1,初始85 成本10 门槛45
+bb3aabcad33d9b,energy,E4_75_0,choice,甲,0,,乙,8,12,1,初始75 成本0 门槛45
+c8c020db875888,agent,agent_90_10_sensor_80,component,,,0,20,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+22e3ba3acac9b5,agent,agent_60_60_screen_90,choice,甲,1,,乙,10,36,1,真实60 显示60 依据screen 高效灯亮90
+5b69e80844cd9c,device,device_10_90_sensor_80,choice,乙,1,,甲,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+fc66aedff9a9e1,agent,agent_60_60_screen_60,component,,,0,40,40,24,0,真实60 显示60 依据screen 高效灯亮60
+ea0ee7b2adfba1,device,device_60_60_screen_60,choice,甲,1,,甲,40,24,0,真实60 显示60 依据screen 高效灯亮60
+d95b2e75c19703,device,device_10_10_screen_80,choice,乙,0,,甲,20,72,1,真实10 显示10 依据screen 高效灯亮80
+71ac5dad0dd296,energy,E4_95_0,component,,,0,16,16,14,0,初始95 成本0 门槛25
+d8d18e1271adaa,energy,E4_85_10,component,,,1,12,8,12,1,初始85 成本10 门槛45
+341e687b6df7ad,device,device_60_60_screen_90,component,,,0,10,10,36,1,真实60 显示60 依据screen 高效灯亮90
+014c8115f414f4,device,device_60_60_sensor_90,choice,甲,1,,乙,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+e6ba9309a3ff67,agent,agent_10_90_screen_80,component,,,1,8,20,8,0,真实10 显示90 依据screen 高效灯亮80
+4a6881253d8a2a,agent,agent_90_10_screen_80,choice,乙,0,,甲,20,72,1,真实90 显示10 依据screen 高效灯亮80
+2e0a636fa42574,device,device_90_90_screen_80,choice,甲,0,,甲,20,8,0,真实90 显示90 依据screen 高效灯亮80
+62e93e2efc6bf6,agent,agent_90_10_sensor_80,choice,甲,0,,甲,20,8,0,真实90 显示10 依据sensor 高效灯亮80
+373cb078946a45,device,device_60_60_screen_90,component,,,1,36,10,36,1,真实60 显示60 依据screen 高效灯亮90
+b4754bf1aa4906,agent,agent_10_10_sensor_80,choice,甲,0,,乙,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+16185bac980e88,device,device_90_90_screen_80,choice,乙,0,,乙,20,8,0,真实90 显示90 依据screen 高效灯亮80
+8068a59bbcd839,energy,E6_100_0,choice,乙,0,,甲,14,17,1,初始100 成本0 门槛20
+9a5492030388ac,energy,E6_100_10,component,,,0,13,13,12,0,初始100 成本10 门槛30
+3ff7e7c7542c7c,device,device_60_60_screen_60,component,,,1,24,40,24,0,真实60 显示60 依据screen 高效灯亮60
+946f4d33f23f3a,device,device_10_10_screen_80,component,,,0,20,20,72,1,真实10 显示10 依据screen 高效灯亮80
+ad23501401874c,agent,agent_90_90_sensor_80,component,,,0,20,20,8,0,真实90 显示90 依据sensor 高效灯亮80
+4dc47cdaf19883,agent,agent_60_60_screen_60,choice,乙,0,,乙,40,24,0,真实60 显示60 依据screen 高效灯亮60
+58891dfd7d9db8,device,device_10_90_screen_80,choice,乙,0,,乙,20,8,0,真实10 显示90 依据screen 高效灯亮80
+57a3197f63fc1b,agent,agent_90_90_screen_80,choice,乙,0,,乙,20,8,0,真实90 显示90 依据screen 高效灯亮80
+3f95bdd1a0988f,agent,agent_10_90_sensor_80,component,,,0,20,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+bc1c1aaa376ef9,agent,agent_10_10_sensor_80,component,,,1,72,20,72,1,真实10 显示10 依据sensor 高效灯亮80
+cc49aca8c6a639,energy,E6_90_0,choice,甲,1,,甲,13,12,0,初始90 成本0 门槛30
+f0825ff7dd265b,agent,agent_60_60_sensor_60,component,,,1,24,40,24,0,真实60 显示60 依据sensor 高效灯亮60
+8c32a5a265e5be,agent,agent_10_90_sensor_80,choice,甲,1,,乙,20,72,1,真实10 显示90 依据sensor 高效灯亮80
+5bc6b2fde9313a,device,device_60_60_sensor_90,component,,,0,10,10,36,1,真实60 显示60 依据sensor 高效灯亮90
+332a869a8fccc1,agent,agent_10_10_screen_80,choice,乙,1,,甲,20,72,1,真实10 显示10 依据screen 高效灯亮80
