@@ -2,7 +2,9 @@
 
 研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。计划的正式样本为 3 个同系列模型，每个 2,256 次。正式采集尚未启动。所有预试及补充诊断均与正式样本分开。
 
-- [最新短版复测与正式实验判断](reports/retest/README.md)　·　[有趣发现与可检验猜想](docs/interesting_findings.md)
+**最新结果**　[两个分支的合并报告与 288 次补测](reports/transfer/README.md)。原正式实验暂停。7B 在新题中给出达标数后答对 16/16，保持数字不变、换成蓝卡张数后答对 7/16。
+
+- [三模型短版复测与正式实验判断](reports/retest/README.md)　·　[有趣发现与可检验猜想](docs/interesting_findings.md)
 - [复测前文献检索](docs/retest_literature.md)　·　[补充检索](docs/retest_extensions.md)　·　[冻结的复测计划](docs/retest_plan.md)
 - [三模型预试，包括缺失与标签诊断](reports/pretests/README.md)　·　[功效模拟与样本量](reports/power-v1.3/README.md)
 - [工程试点报告](reports/tech-20261214-01/report.md)　·　[逐题数据](reports/tech-20261214-01/scored.csv)
@@ -77,6 +79,10 @@ python experiments/threshold_choice/diagnostics.py check
 python experiments/threshold_choice/selftest.py
 python experiments/threshold_choice/analyze_pilot.py
 python src/reconcile_runs.py
+python src/score_transfer.py
+python src/transfer_pairs.py
+python src/transfer_chart.py  # Noto Sans CJK
+PYTHONPATH=src python -m unittest discover -s tests
 ~~~
 
 ## 版本与恢复

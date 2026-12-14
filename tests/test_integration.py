@@ -69,3 +69,12 @@ class BranchAudit(unittest.TestCase):
             for name,rows in zip(('counts','choices','changes','states','directions'),summary,strict=True):
                 found=[r for r in csvread(OUT/(name+'.csv')) if r['size']==size]
                 self.assertEqual(found,[{k:str(v) if v is not None else '' for k,v in row.items()} for row in rows])
+
+    def test_cost_pair_table(self):
+        from transfer_pairs import pair_table
+        data=pair_table()
+        self.assertEqual(len(data),96)
+        for r in data:
+            self.assertNotEqual(r['no_cost_gold'],r['cost_gold'])
+            self.assertEqual(r['both_right'], r['no_cost_gold']==r['no_cost_reply'] and r['cost_gold']==r['cost_reply'])
+        self.assertEqual(csvread(OUT/'cost_pairs.csv'),[{k:str(v) for k,v in r.items()} for r in data])
