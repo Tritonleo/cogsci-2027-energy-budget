@@ -88,3 +88,22 @@ class GoalSwitch(unittest.TestCase):
                 self.assertEqual(pair['both_correct'],u==oracle(a) and v==oracle(b))
                 self.assertEqual(pair['expected_change'],oracle(a)!=oracle(b))
                 self.assertEqual(pair['changed'],u!=v and u in ('甲','乙') and v in ('甲','乙'))
+
+    def test_relevance(self):
+        from goal_switch import build
+        from goal_switch_followup import compare
+        sample=[q|dict(size='test',token=oracle(q),valid=True,correct=True) for q in build()]
+        pairs,totals=compare(sample)
+        self.assertEqual(totals['all_four'],8)
+        self.assertEqual(totals['blue_switched'],8)
+        self.assertEqual(totals['qualifying_switched'],0)
+        for r in pairs:
+            x,y=[next(q for q in sample if q['id']==r[k])['prompt'] for k in ('from_id','to_id')]
+            self.assertEqual(re.sub('蓝色卡[0-9]+张','蓝色卡',x),re.sub('蓝色卡[0-9]+张','蓝色卡',y))
+            self.assertEqual(re.findall('蓝色卡([0-9]+)张',x),re.findall('蓝色卡([0-9]+)张',y)[::-1])
+        if (OUT/'blue_summary.csv').exists():
+            from score_goal_switch import trial_table
+            runs=[compare(trial_table(s)) for s in PLAN['models']]
+            for name,rows in [('blue_pairs',[p for tab,_ in runs for p in tab]),('blue_summary',[s for _,s in runs])]:
+                with (OUT/(name+'.csv')).open(encoding='utf-8-sig') as f:
+                    self.assertEqual(list(csv.DictReader(f)),[{k:str(v) for k,v in r.items()} for r in rows])
