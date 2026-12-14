@@ -1,8 +1,25 @@
 # 进度与决策记录
 
+## 目标、规则与数量 · 2026-12-14
+
+**最新决定**　原 v1.3 正式实验继续暂停，0/6768。新增目标切换 240 次、张数交换 96 次，全数有效，新增 API 费用为零。三款 Qwen2.5-Instruct 均保留。问题、竞争假设与预测先入库，主试点后产生的解释单独记录，再用新请求检验。报告按[项目记忆](../AGENTS.md)约定的方式复盘。
+
+**证据**　每模型对八张表各问两个奖励。1.5B、3B、7B 只改兑换关系时分别有 8、11、13 次改选，只交换两地张数时分别有 4、1、2 次改选。两种情况下都应换地点，但每模型只有 1/16 组原题和两个变体全对。7B 在新增奖励题中甲乙各选一半，按卡种固定配甲乙却可预测 14/16 个回答。详见[报告和原始响应](../reports/goal-switch/README.md)。
+
+**方向**　先用新数字和新种子，交叉改变兑换说明顺序及两地张数。这样能拆开目前预测完全相同的卡种偏好与顺序偏好。若只随数字准确改变，回到概率构建。若随顺序或特定词变化，优先检查选择测量。详见[有趣发现第 05 项](interesting_findings.md)。本轮复用表格，不能当作独立验证，也不复用原实验的功效结论。
+
+|里程碑|回滚标签|
+|---|---|
+|项目记忆与研究汇报范式|research-memory-v1|
+|[目标切换方案](goal_switch_plan.md)与[补充分析](goal_switch_addendum.md)|goal-switch-plan-v1、goal-switch-addendum-v1|
+|三份原始回答与主试点统计|goal-switch-7b-v1、goal-switch-3b-v1、goal-switch-1.5b-v1、goal-switch-results-v1|
+|[固定数字交换预测](count_reversal_plan.md)|count-reversal-plan-v1|
+|数字交换原始回答|count-reversal-7b-v1、count-reversal-3b-v1、count-reversal-1.5b-v1|
+|两轮对照、复算和研究结论|goal-switch-complete-v1|
+
 ## 分支合并 · 2026-12-14
 
-**最新决定**　正式实验仍为 0/6768。两个 PR 已合并并完成复核。独立补测共 288 次，其中 96 次计数、192 次选择，全数有效。7B 新题自行选择 6/16，给达标张数后 16/16，相同数字改成蓝卡后 7/16。下一轮优先验证模型是否随目标切换而使用不同的数字，保留三个模型和位置、标签控制。详见[合并报告](../reports/transfer/README.md)和[有趣发现](interesting_findings.md)。补测不进入正式样本，旧功效分析不沿用。
+**合并时决定**　正式实验仍为 0/6768。两个 PR 已合并并完成复核。独立补测共 288 次，其中 96 次计数、192 次选择，全数有效。7B 新题自行选择 6/16，给达标张数后 16/16，相同数字改成蓝卡后 7/16。下一轮优先验证模型是否随目标切换而使用不同的数字，保留三个模型和位置、标签控制。详见[合并报告](../reports/transfer/README.md)和[有趣发现](interesting_findings.md)。补测不进入正式样本，旧功效分析不沿用。
 
 [从达标计算到选择](../experiments/threshold_choice/README.md)由 #1 提出。#2 在此基础上完成[三模型能量试点](../reports/threshold-pilot-01/README.md)，合计 360 次，机器人和分选器仍为备选。两分支共享的设计只计一次。复测主表统一保留 Linux 三模型，Windows 的 7B 独立保存在 [Windows 复测档案](../reports/retest-windows/README.md)。两套 7B 同题同种子，不合并样本。
 

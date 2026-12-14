@@ -2,7 +2,11 @@
 
 研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。计划的正式样本为 3 个同系列模型，每个 2,256 次。正式采集尚未启动。所有预试及补充诊断均与正式样本分开。
 
-**最新结果**　[两个分支的合并报告与 288 次补测](reports/transfer/README.md)。原正式实验暂停。7B 在新题中给出达标数后答对 16/16，保持数字不变、换成蓝卡张数后答对 7/16。
+**最新结果**　[目标、规则与数量的 336 次对照](reports/goal-switch/README.md)。同一批奖励题中，7B 只换规则后 13/16 次改选，只换两地张数后 2/16 次改选。三个模型各只有 1/16 组能把原题和两种变体都答对。正式实验继续暂停。下一步用新表区分卡种名称与兑换说明顺序对选择的影响。
+
+- [研究问题与事前假设](docs/goal_switch_plan.md)　·　[蓝色卡数对照](docs/goal_switch_addendum.md)　·　[补充检验的预测](docs/count_reversal_plan.md)
+
+**上一轮**　[两个分支的合并报告与 288 次补测](reports/transfer/README.md)。原正式实验暂停。7B 在新题中给出达标数后答对 16/16，保持数字不变、换成蓝卡张数后答对 7/16。
 
 - [三模型短版复测与正式实验判断](reports/retest/README.md)　·　[有趣发现与可检验猜想](docs/interesting_findings.md)
 - [复测前文献检索](docs/retest_literature.md)　·　[补充检索](docs/retest_extensions.md)　·　[冻结的复测计划](docs/retest_plan.md)
@@ -15,6 +19,22 @@
 - [项目记忆与协作方式](AGENTS.md)　·　[正式模型候选清单](config/candidates.json)
 
 ## 复现
+
+### 目标、规则与数量
+
+下列命令从已归档的 336 条原始响应重新计算所有表格并生成配对图。分析依赖见 requirements-analysis.txt，中文绘图还需 Noto Sans CJK JP 字体。无需模型或 API。
+
+```bash
+python src/score_goal_switch.py
+python src/goal_switch_followup.py
+python src/goal_word_counts.py
+python src/score_count_reversal.py
+python src/reversal_boards.py
+python src/plot_goal_switch.py
+PYTHONPATH=src python -m unittest discover -s tests
+```
+
+### 基础校验与工程试点
 
 基础校验与单模型推理仅需 Python 3.12 标准库及本地引擎。完整测试与分析还使用 requirements-analysis.txt 中的 NumPy、SciPy 和 Matplotlib。在项目根目录执行以下命令。材料生成过程不调用模型。
 
