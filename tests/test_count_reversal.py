@@ -48,3 +48,24 @@ class CountReversal(unittest.TestCase):
                 question=lookup[c]['prompt'].splitlines()[-1]
                 mapping=lookup[c]['prompt'].splitlines()[1]
                 self.assertEqual('甲' if '抽到达标卡' in question or ('换到'+mapping.split('，')[0].split('可换')[1]) in question else '乙',r['prediction'])
+
+    def test_exploratory_boards(self):
+        from reversal_boards import summarize_boards
+        with (OUT / 'reversal_boards.csv').open(encoding='utf-8-sig') as f:
+            archived = list(csv.DictReader(f))
+        with (OUT / 'reversal_items.csv').open(encoding='utf-8-sig') as f:
+            rewards = [r for r in csv.DictReader(f) if r['kind'] == 'reward']
+        for m in PLAN['models']:
+            boards = summarize_boards(m)
+            self.assertEqual([r for r in archived if r['size'] == m],
+                             [{k: str(v) for k, v in b.items()} for b in boards])
+            for b in boards:
+                rows = [r for r in rewards if r['size'] == m and int(r['board']) == b['board']]
+                self.assertEqual(len(rows), 2)
+                self.assertEqual({r['prediction'] == r['new_gold'] for r in rows},
+                                 {b['prediction_matches_gold']})
+                self.assertEqual(b['predicted_new'] if b['prediction_matches_gold']
+                                 else b['valid_new'] - b['predicted_new'], b['correct_new'])
+                for key, field in [('rule_changes', 'rule_reply'), ('number_changes', 'reversed')]:
+                    self.assertEqual(b[key], sum(r[field] != r['baseline'] for r in rows
+                                                if r['triple'] == 'True'))

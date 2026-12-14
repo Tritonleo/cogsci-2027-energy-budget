@@ -1,0 +1,4 @@
+﻿size,planned,complete,both_changed,rule_only,numbers_only,neither,all_correct
+1.5B,16,16,2,6,2,6,1
+3B,16,16,1,10,0,5,1
+7B,16,16,1,12,1,2,1

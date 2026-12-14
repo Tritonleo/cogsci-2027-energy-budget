@@ -1,0 +1,13 @@
+﻿size,kind,batch,planned,valid,correct,card_label,jia,yi,first_row,second_row
+1.5B,direct,original,32,32,22,20,12,20,18,14
+1.5B,direct,reversed,16,16,3,11,7,9,9,7
+1.5B,reward,original,32,32,16,18,12,20,14,18
+1.5B,reward,reversed,16,16,6,10,8,8,6,10
+3B,direct,original,32,32,18,24,8,24,16,16
+3B,direct,reversed,16,16,8,16,8,8,8,8
+3B,reward,original,32,32,17,27,11,21,21,11
+3B,reward,reversed,16,16,9,13,5,11,11,5
+7B,direct,original,32,32,22,26,22,10,14,18
+7B,direct,reversed,16,16,7,13,11,5,9,7
+7B,reward,original,32,32,19,29,15,17,17,15
+7B,reward,reversed,16,16,8,14,8,8,8,8
