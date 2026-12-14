@@ -1,0 +1,67 @@
+{
+  "size": "7B",
+  "http_timeout_s": 600,
+  "run_id": "transfer-7B-01",
+  "config": {
+    "stage": "threshold_transfer",
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "engine": "llama.cpp b13171",
+    "engine_commit": "88405c1af",
+    "linux_archive_sha256": "9dfd06783e12d2d03db426fa77497f380acea847b8b3ce1c24b9d6b11b401e9b",
+    "server_args": [
+      "--parallel",
+      "4",
+      "-c",
+      "2048",
+      "-t",
+      "4",
+      "-tb",
+      "4",
+      "--no-cache-prompt",
+      "--cache-ram",
+      "0",
+      "--no-webui",
+      "--no-slots",
+      "--no-mmproj",
+      "--no-warmup",
+      "-ngl",
+      "0"
+    ],
+    "sampling": {
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 40,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "max_tokens": 16,
+      "stream": false,
+      "stop": [
+        "\n"
+      ]
+    },
+    "weights": {
+      "repo": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+      "files": [
+        {
+          "name": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "bytes": 3993201344,
+          "sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db"
+        },
+        {
+          "name": "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf",
+          "bytes": 689872288,
+          "sha256": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a"
+        }
+      ]
+    },
+    "parallel": 4
+  },
+  "script_sha256": "00f80e68312e8da43d47cb2cfbd34fc57f574e90f01bc6748f57d6647963d1d4",
+  "prompts_sha256": "7cd1e6253e5a7cd1df2b7193236a430f38df7c7d0899b9d1719762dd06d9f1b4",
+  "plan_sha256": "bf61a44c0ddef3fb796d8042e39e98d421b86b0cbc114754e65df9653889356c",
+  "count_grammar": "root ::= [0-9] | \"1\" [0-9] | \"20\"",
+  "server_sha256": "cadf98b72412985bf5504a512f158d7e422a14db81c07c1d14e0b55b8de81527",
+  "start_utc": "2026-12-14T13:09:29.309773+00:00",
+  "commit": "9104da1b00f3cdb0d5720516ceb7b13597e2140c"
+}
