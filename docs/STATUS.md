@@ -2,9 +2,9 @@
 
 ## 分支提案 · 2026-12-14
 
-[从达标计算到选择](../experiments/threshold_choice/README.md)以 `c454df2` 为起点。先让协作者核验能量模块的 72 道基础题及 48 道给定中间值的对照题。机器人和分选器为备选对照，各自独立计分。材料只用于评议和诊断，当前新调用为 0，未改变 v1.3、原始记录和正式采集状态。
+[从达标计算到选择](../experiments/threshold_choice/README.md)以 `c454df2` 为起点。能量模块的 72 道基础题及 48 道给定中间值的对照题已完成首个三模型试点，共 360 次调用，结果见[阈值选择试点](../reports/threshold-pilot-01/README.md)。机器人和分选器为备选对照，各自独立计分，尚未采集。
 
-待决事项是输出偏好能否与内容选择分离。先检查相同状态的标签、位置和计数组合，再讨论是否另立方案、重做功效与冻结。不能依据效应方向筛选模型。历史预试的发现及竞争解释见[研究设计](../experiments/threshold_choice/design.md)。
+待决事项是输出偏好能否与内容选择分离。给数后 7B 达到 48/48 且对标签与位置完全稳健，1.5B 与 3B 仍受标签影响；但分项计数题被 16 token 上限截断，0/24 有效，故计数能力尚不可判。先修分项测量，再讨论是否另立方案、重做功效与冻结。不能依据效应方向筛选模型。历史预试的发现及竞争解释见[研究设计](../experiments/threshold_choice/design.md)。
 
 ## 原项目记录
 
@@ -21,6 +21,8 @@
 |三模型预试|pretest-1.5b-v1.3、pretest-3b-v1.3、pretest-7b-v1.3|[576 条响应与缺失分析](../reports/pretests/README.md)|
 |功效与精度|power-v1.3|[主模拟 168 万份、边界补充 30 万份](../reports/power-v1.3/README.md)|
 |3B 补充诊断|label-check-plan-v1.3、label-check-results-v1.3|[另采 48 次，计分独立](../reports/label-20261214-3b-01/summary.csv)|
+|阈值选择提案|threshold-choice-proposal-v0.1|[新材料已程序核验，未冻结](https://github.com/Tritonleo/cogsci-2027-energy-budget/tree/experiment/threshold-pilot-01/experiments/threshold_choice)|
+|阈值选择试点|threshold-pilot-01|[能量模块三模型 360 次](../reports/threshold-pilot-01/README.md)|
 
 ## 工作决定
 
@@ -30,3 +32,4 @@
 - 完整、平衡且 D=+0.20 时建议保留每格 36 次，把每格合并计数的区间提为主要候选，按组合分别用先验作敏感性分析。正式方法仍待材料复测、修订和冻结。
 - GitHub 私有仓库 Tritonleo/cogsci-2027-energy-budget 已验证并同步。远端 main 和标签与本地逐项校验，另保存同机 Git bundle。
 - 脚本、方案与结果报告由 AI 协助完成，投稿须在生成式 AI 声明中写明范围。
+- 阈值选择提案的能量模块已在 2026-12-14 完成首个三模型试点（Windows CPU 构建，权重与 v1.3 相同）。给数后 7B 48/48 且完全不随标签与题面位置改变，1.5B 与 3B 仍受标签影响；基础版三模型都未超过“固定选乙或固定选首位”的 24/48 基线。分项计数题在严格首行规则下 0/24 有效，主因是 16 token 上限截断，故本轮不对计数能力下结论。下一步先修分项测量，再扩样本并做迁移检验；正式采集仍冻结。
