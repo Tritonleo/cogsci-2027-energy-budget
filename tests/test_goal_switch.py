@@ -45,3 +45,46 @@ class GoalSwitch(unittest.TestCase):
                     self.assertNotEqual(x['rule'],y['rule'])
                     self.assertEqual(x['prompt'].splitlines()[2:],y['prompt'].splitlines()[2:])
                     self.assertEqual(x['gold']==y['gold'],kind=='direct')
+
+    def test_strategies(self):
+        from score_goal_switch import make_pairs
+        def scores(strategy):
+            rows=[]
+            for q in read_jsonl(FILE):
+                t=strategy(q)
+                rows.append(q|dict(size='test',token=t,valid=t in ('甲','乙'),
+                                   correct=t==oracle(q),prompt_tokens=0))
+            return Counter(r['contrast'] for r in make_pairs(rows) if r['both_correct'])
+        good=scores(oracle)
+        self.assertEqual(tuple(good[k] for k in ('card_goal','reward_goal','reward_rule','irrelevant_rule','aligned')),(16,16,16,16,8))
+        for strategy in (lambda q:'乙',lambda q:q['labels'][0],lambda q:q['qualifying_winner']):
+            scores_for=scores(strategy)
+            self.assertFalse(any(scores_for[k] for k in ('card_goal','reward_goal','reward_rule')))
+        fixed=scores(lambda q:oracle(q) if q['kind']!='reward' else q['labels'][int(q['labels'][0]!=q['qualifying_winner'])^q['goal']])
+        self.assertEqual((fixed['card_goal'],fixed['reward_goal'],fixed['reward_rule']),(16,8,0))
+
+    def test_recount(self):
+        if not (OUT/'items.csv').exists():self.skipTest('Awaiting all runs')
+        from score_goal_switch import trial_table,summarize
+        for size in PLAN['models']:
+            rows=trial_table(size)
+            raw=read_jsonl(DIR/size/'responses.jsonl')
+            actual={}
+            for q,r,x in zip(read_jsonl(FILE),raw,rows,strict=True):
+                self.assertEqual(q['id'],r['id'])
+                text=r.get('raw',{}).get('choices',[{'message':{'content':''}}])[0]['message']['content']
+                answer=(text.strip().splitlines() or [''])[0].strip()
+                self.assertEqual(oracle(q)==answer,x['correct'])
+                actual[q['id']]=(q,answer)
+            calculated=summarize(rows)
+            for name,tab in zip(('items','pairs','contrasts','accuracy','boards'),calculated,strict=True):
+                with (OUT/(name+'.csv')).open(encoding='utf-8-sig') as f:
+                    self.assertEqual([row for row in csv.DictReader(f) if row['size']==size],
+                        [{k:'' if v is None else str(v) for k,v in r.items()} for r in tab])
+            for pair in calculated[1]:
+                a,u=actual[pair['id_a']]
+                b,v=actual[pair['id_b']]
+                self.assertEqual(a['seed'],b['seed'])
+                self.assertEqual(pair['both_correct'],u==oracle(a) and v==oracle(b))
+                self.assertEqual(pair['expected_change'],oracle(a)!=oracle(b))
+                self.assertEqual(pair['changed'],u!=v and u in ('甲','乙') and v in ('甲','乙'))
