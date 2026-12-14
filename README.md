@@ -2,6 +2,7 @@
 
 研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。计划的正式样本为 3 个同系列模型，每个 2,256 次。工程试点不计入这些数量。
 
+- [三模型预试，包括缺失与标签诊断](reports/pretests/README.md)　·　[功效模拟与样本量](reports/power-v1.3/README.md)
 - [工程试点报告](reports/tech-20261214-01/report.md)　·　[逐题数据](reports/tech-20261214-01/scored.csv)
 - [当前状态与下一步](docs/STATUS.md)
 - [v1.3 研究方案](docs/protocol_v1.3.md)　·　[v1.2 原稿](docs/archive/cogsc2027_protocol_v1.2.md)
@@ -10,7 +11,7 @@
 
 ## 复现
 
-基础校验与统计只用 Python 3.12 标准库。在项目根目录执行以下命令。材料生成过程不调用模型。
+基础校验与单模型推理仅需 Python 3.12 标准库及本地引擎。完整测试与分析还使用 requirements-analysis.txt 中的 NumPy、SciPy 和 Matplotlib。在项目根目录执行以下命令。材料生成过程不调用模型。
 
 ```bash
 PYTHONPATH=src python -m unittest discover -s tests -v
@@ -28,11 +29,29 @@ python src/summarize.py tech-replication-01
 
 每次运行只在本机回环地址临时启动推理服务，退出时关闭。不同硬件上的浮点差异可能影响采样。所有模型提示保存于 results/design-v1.3/pilot.jsonl，原始响应以 id 和 seed 对齐。通过元数据的源提交、材料哈希与引擎指纹追溯配置。results/ 下按 run_id 保存原始记录，reports/ 下为可重新生成的统计。
 
+## 三模型预试与功效复核
+
+直接利用已归档的真实响应，以下命令不触发模型推理。另行复跑时有意改变的分析须保留为新版本。
+
+```bash
+for run in pre-20261214-15b-01 pre-20261214-3b-01 pre-20261214-7b-01; do
+  python src/summarize.py "$run"
+done
+python src/audit_pretest.py
+python src/format_check.py
+python src/label_check.py label-20261214-3b-01 --score-only
+python src/power.py
+python src/boundary_check.py
+python src/plot_pretest.py
+```
+
+如需重复真实模型采集，先运行 `bash scripts/setup_tech.sh` 和 `python scripts/get_candidates.py`。使用全新运行编号，例如 `python src/pretest.py 1.5B pre-replication-15b-01`。3B 和 7B 的规模参数分别为 `3B` 和 `7B`。原始提示与逐题种子共享自 [pilot.jsonl](results/design-v1.3/pilot.jsonl)，每一批的运行编号和全部原始响应均单独保存。每次启动核对模型文件哈希和本地引擎指纹，服务仅在回环地址运行。补充标签检查使用独立脚本和运行编号。不要与计划内预试或正式实验合并。
+
 ## 版本与恢复
 
 使用 `git tag --list` 查找方案、材料、冻结或试点标签，使用 `git log --oneline --decorate` 查看变更。要复核旧版本，在新目录中检出相应标签，例如 `git worktree add --detach ../review-v13 protocol-v1.3`。修改使用新提交，不覆写原始响应。
 
-当目标私有仓库已建且 GitHub 授权可写时，在干净的 main 分支执行 `bash scripts/sync_private.sh`。该脚本核实账号、仓库归属、私有属性、写权限与远端 URL，原子推送 main 及标签，核对提交。不启用强制推送。
+私有仓库已同步。后续在干净的 main 分支执行 `bash scripts/sync_private.sh`。该脚本核实账号、仓库归属、私有属性、写权限与远端 URL，原子推送 main 及标签，核对提交。不启用强制推送。
 
 ## 数据解释
 
