@@ -1,6 +1,8 @@
 """Pilot comparing useful numbers with matched, irrelevant card counts."""
 from pathlib import Path
 import hashlib,itertools,json,random,socket,subprocess,sys,time
+import urllib.request
+import pretest
 from design import ROOT,SYSTEM
 from pilot import now,call
 from pretest import config,collect
@@ -70,10 +72,21 @@ def setup():
     (DIR/'manifest.json').write_text(json.dumps({str(f.relative_to(ROOT)):sha(f) for f in files},indent=2)+'\n')
 
 def verify_material():
-    for p,d in json.loads((DIR/'manifest.json').read_text()).items():assert sha(ROOT/p)==d
+    for p,d in json.loads((DIR/'manifest.json').read_text()).items():
+        f=DIR/'runners/initial.py' if p=='src/transfer.py' else ROOT/p
+        assert sha(f)==d
+    for p,d in json.loads((DIR/'runners/http600.json').read_text()).items():assert sha(ROOT/p)==d
     assert read_jsonl(FILE)==build_trials()
 
+def long_call(url,body=None):
+    data = None if body is None else json.dumps(body,ensure_ascii=False).encode()
+    request=urllib.request.Request(url,data=data,headers={'Content-Type':'application/json'})
+    with urllib.request.urlopen(request,timeout=600) as response:
+        return json.load(response)
+
 def infer(size):
+    # Only the client-side wait is different. No change in request or engine settings.
+    pretest.call=long_call
     _,cfg=config(size)
     cfg['sampling'].update(PLAN['sampling_override'])
     cfg['stage']='threshold_transfer'
@@ -91,7 +104,7 @@ def infer(size):
     model=work/cfg['weights']['files'][0]['name']
     sub=DIR/size
     sub.mkdir(exist_ok=False)
-    info=dict(size=size,run_id=f'transfer-{size}-01',config=cfg,script_sha256=sha(Path(__file__)),
+    info=dict(size=size,http_timeout_s=600,run_id=f'transfer-{size}-01',config=cfg,script_sha256=sha(Path(__file__)),
               prompts_sha256=sha(FILE),plan_sha256=sha(DOC),count_grammar=GRAMMAR,server_sha256=sha(engine),start_utc=now(),
               commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip())
     (sub/'metadata.json').write_text(json.dumps(info,indent=2)+'\n')
