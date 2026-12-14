@@ -1,0 +1,8 @@
+{
+  "docs/placement_plan.md": "ded7e902fdfc03cf87da3de37b7339b9015379f9ae996641dcb18de8905ab7a5",
+  "results/placement/prompts.jsonl": "40039e5636b6ec6750c81cbe39e3761eec64968ee0b3852f4078c33e19fcdefa",
+  "results/retest-design/questions.jsonl": "c68ebd8dbb75a8344b0ca12c07e05a13d6676a7d685561c81837f9e4b9084f5e",
+  "src/placement.py": "d952345a72e1526d5a9fe514ab251fb303a8b9c6d1a5a8ba2338b05596a20206",
+  "src/pretest.py": "84a0543b7f92a3ae59951098d6ad3f502d5ba68aba4cf073f11d8ce7abf7d9cd",
+  "src/pilot.py": "ba31ccc1bd0a483c463dd4f2b677ad45b67ac323e0bc6e1c8774b6abfc471a70"
+}
