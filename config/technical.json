@@ -1,0 +1,13 @@
+{
+  "stage": "technical_pilot_only",
+  "model": "Qwen2.5-0.5B-Instruct-Q8_0",
+  "model_repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "file": "qwen2.5-0.5b-instruct-q8_0.gguf",
+  "sha256": "ca59ca7f13d0e15a8cfa77bd17e65d24f6844b554a7b6c12e07a5f89ff76844e",
+  "engine": "llama.cpp b13171",
+  "engine_commit": "88405c1af",
+  "linux_archive_sha256": "9dfd06783e12d2d03db426fa77497f380acea847b8b3ce1c24b9d6b11b401e9b",
+  "server_args": ["--parallel","1","-c","2048","-t","4","-tb","4","--no-cache-prompt","--cache-ram","0","--no-webui","--no-slots","--no-mmproj","--no-warmup","-ngl","0"],
+  "sampling": {"temperature":0.7,"top_p":0.9,"top_k":40,"min_p":0.0,"repeat_penalty":1.0,"max_tokens":16,"stream":false}
+}
