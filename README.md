@@ -66,6 +66,19 @@ PYTHONPATH=src python -m unittest discover -s tests -v
 
 模型与材料见 [retest.json](config/retest.json)、[主测问题](results/retest-design/questions.jsonl)、[校验清单](results/retest-design/manifest.json)、[数字比较对照](results/number-probe/prompts.jsonl)和[回答指令位置对照](results/placement/prompts.jsonl)。按运行编号和试次 id 关联原始回答。题面互换及数字对照刻意使用相同种子，原始请求独立，统计按相同内容配对。预试、短版复测、事后诊断分别保存。重采主测可用 `python src/retest.py 3B retest-3b-02` 等全新编号。脚本不会覆盖旧目录。
 
+## 分支合并与补充试点
+
+[两分支的研究设计](experiments/threshold_choice/design.md) · [首轮 360 次试点复核](reports/threshold-pilot-01/recount.csv) · [双平台 7B 对照](reports/retest-windows/platform_pairs.csv) · [等长无关数字对照方案](docs/transfer_plan.md)
+
+下列命令重读原始数据，复核两分支的材料、两种引擎平台及旧试点。原始 120 题的两个分表是同一批响应的子集，不能与总表累加。
+
+~~~bash
+python experiments/threshold_choice/diagnostics.py check
+python experiments/threshold_choice/selftest.py
+python experiments/threshold_choice/analyze_pilot.py
+python src/reconcile_runs.py
+~~~
+
 ## 版本与恢复
 
 使用 `git tag --list` 查找方案、材料、冻结或试点标签，使用 `git log --oneline --decorate` 查看变更。要复核旧版本，在新目录中检出相应标签，例如 `git worktree add --detach ../review-v13 protocol-v1.3`。修改使用新提交，不覆写原始响应。

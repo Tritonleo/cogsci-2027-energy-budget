@@ -4,9 +4,10 @@
 
 [从达标计算到选择](../experiments/threshold_choice/README.md)由 #1 提出。#2 在此基础上完成[三模型能量试点](../reports/threshold-pilot-01/README.md)，合计 360 次，机器人和分选器仍为备选。两分支共享的设计只计一次。复测主表统一保留 Linux 三模型，Windows 的 7B 独立保存在 [Windows 复测档案](../reports/retest-windows/README.md)。两套 7B 同题同种子，不合并样本。
 
+复核更正见[分支计分重建](../reports/threshold-pilot-01/recount.csv)。给数后 3B 在 5/12 个状态的四次选择均正确。三模型的分项计数合规数分别为 11、3、0，精确正确数均为 0。另行设计[计数和无关数字对照](transfer_plan.md)，未改变正式样本。
+
 ## 原项目记录
 2026-12-14。已完成工程试点、三模型预试、功效模拟、短版复测、附加数字比较与指令位置检验。正式调用 0/6768。尚未进行公开预注册或投稿。
->>>>>>> origin/codex/threshold-choice-diagnostics
 
 |环节|版本|状态|
 |---|---|---|
