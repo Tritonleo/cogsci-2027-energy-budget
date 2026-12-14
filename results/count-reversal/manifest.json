@@ -1,0 +1,13 @@
+{
+  "docs/count_reversal_plan.md": "9e5025ff95dd31f5a0713417515cc2d367b230be7583fdcc1f46fca05a3b9f7c",
+  "results/count-reversal/prompts.jsonl": "1c0c5cd861233f4d058bf57a83d378fc4723038d257e0b76750384c7ec92b770",
+  "results/goal-switch/prompts.jsonl": "7624d66047edd0528809640536b78fe56b1c9129750b65b8623c318832196f3a",
+  "docs/goal_switch_plan.md": "c75c12962975f0bce26a782195210d565a8d8b4a66f42e9297e1796e02d5bec0",
+  "src/count_reversal.py": "de1b682fbcf5df2b09aac86c24333d7a7b314a96c37ff3345ccf1c2197182671",
+  "src/transfer.py": "00f80e68312e8da43d47cb2cfbd34fc57f574e90f01bc6748f57d6647963d1d4",
+  "src/pretest.py": "84a0543b7f92a3ae59951098d6ad3f502d5ba68aba4cf073f11d8ce7abf7d9cd",
+  "src/pilot.py": "ba31ccc1bd0a483c463dd4f2b677ad45b67ac323e0bc6e1c8774b6abfc471a70",
+  "config/candidates.json": "cd3e52f8ddb2f5e5b0defd34ee05c6a449387463d021987eb57aa6c98bd6c7be",
+  "config/retest.json": "ce016cb790e90ea01798345d731c61f77d66e5ffacaaa2873067e86a6a2b611a",
+  "config/technical.json": "43c7bf22bb6df2015b2f044babdb8a8ac5d9334c8170b4ea7d6936a1ba99fd78"
+}
