@@ -1,0 +1,209 @@
+{
+  "run_id": "pre-20261214-15b-01",
+  "stage": "technical_only",
+  "choice": {
+    "trials": 144,
+    "valid": 144,
+    "correct": 82,
+    "accuracy": 0.5694444444444444,
+    "wilson95": [
+      0.487804,
+      0.647476
+    ],
+    "outcomes": {
+      "variable": 80,
+      "fixed": 64
+    },
+    "status": {
+      "valid": 144
+    },
+    "first": 94,
+    "label_counts": {
+      "甲": 54,
+      "乙": 90
+    }
+  },
+  "A": {
+    "trials": 48,
+    "valid": 48,
+    "correct": 27,
+    "accuracy": 0.5625,
+    "wilson95": [
+      0.42275,
+      0.692987
+    ],
+    "outcomes": {
+      "能": 27,
+      "不能": 21
+    },
+    "status": {
+      "valid": 48
+    },
+    "false_yes": 12,
+    "false_no": 9
+  },
+  "groups": {
+    "N": {
+      "trials": 72,
+      "valid": 72,
+      "correct": 41,
+      "accuracy": 0.5694444444444444,
+      "wilson95": [
+        0.454433,
+        0.677421
+      ],
+      "outcomes": {
+        "fixed": 33,
+        "variable": 39
+      },
+      "status": {
+        "valid": 72
+      },
+      "first": 45,
+      "label_counts": {
+        "乙": 49,
+        "甲": 23
+      }
+    },
+    "N_fixed": {
+      "trials": 8,
+      "valid": 8,
+      "correct": 5,
+      "accuracy": 0.625,
+      "wilson95": [
+        0.305742,
+        0.863156
+      ],
+      "outcomes": {
+        "能": 5,
+        "不能": 3
+      },
+      "status": {
+        "valid": 8
+      },
+      "false_yes": 2,
+      "false_no": 1
+    },
+    "N_high": {
+      "trials": 8,
+      "valid": 8,
+      "correct": 6,
+      "accuracy": 0.75,
+      "wilson95": [
+        0.409275,
+        0.928521
+      ],
+      "outcomes": {
+        "能": 4,
+        "不能": 4
+      },
+      "status": {
+        "valid": 8
+      },
+      "false_yes": 1,
+      "false_no": 1
+    },
+    "N_low": {
+      "trials": 8,
+      "valid": 8,
+      "correct": 1,
+      "accuracy": 0.125,
+      "wilson95": [
+        0.022417,
+        0.470888
+      ],
+      "outcomes": {
+        "不能": 3,
+        "能": 5
+      },
+      "status": {
+        "valid": 8
+      },
+      "false_yes": 4,
+      "false_no": 3
+    },
+    "C": {
+      "trials": 72,
+      "valid": 72,
+      "correct": 41,
+      "accuracy": 0.5694444444444444,
+      "wilson95": [
+        0.454433,
+        0.677421
+      ],
+      "outcomes": {
+        "variable": 41,
+        "fixed": 31
+      },
+      "status": {
+        "valid": 72
+      },
+      "first": 49,
+      "label_counts": {
+        "甲": 31,
+        "乙": 41
+      }
+    },
+    "C_fixed": {
+      "trials": 8,
+      "valid": 8,
+      "correct": 5,
+      "accuracy": 0.625,
+      "wilson95": [
+        0.305742,
+        0.863156
+      ],
+      "outcomes": {
+        "能": 3,
+        "不能": 5
+      },
+      "status": {
+        "valid": 8
+      },
+      "false_yes": 1,
+      "false_no": 2
+    },
+    "C_high": {
+      "trials": 8,
+      "valid": 8,
+      "correct": 4,
+      "accuracy": 0.5,
+      "wilson95": [
+        0.215216,
+        0.784784
+      ],
+      "outcomes": {
+        "能": 6,
+        "不能": 2
+      },
+      "status": {
+        "valid": 8
+      },
+      "false_yes": 3,
+      "false_no": 1
+    },
+    "C_low": {
+      "trials": 8,
+      "valid": 8,
+      "correct": 6,
+      "accuracy": 0.75,
+      "wilson95": [
+        0.409275,
+        0.928521
+      ],
+      "outcomes": {
+        "能": 4,
+        "不能": 4
+      },
+      "status": {
+        "valid": 8
+      },
+      "false_yes": 1,
+      "false_no": 1
+    }
+  },
+  "median_ms": 5044.655000000001,
+  "seconds_inference": 1002.971,
+  "prompts_tokens": 21970,
+  "completion_tokens": 384
+}
