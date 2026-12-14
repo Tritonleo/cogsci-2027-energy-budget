@@ -1,7 +1,6 @@
 """Regenerate the two static study figures from scored CSV tables."""
 import csv
 import os
-from pathlib import Path
 from design import ROOT
 os.environ.setdefault('MPLCONFIGDIR',str(ROOT.parent/'work/mplconfig'))
 import matplotlib
@@ -97,13 +96,20 @@ def pretest():
     for i,(sigma,c,color,symbol) in enumerate([('20','10',TEAL,'o'),('30','5',ORANGE,'s')]):
         rates=[float(r['D']) if r['D'] else np.nan for r in contrasts if r['window']=='True' and r['sigma']==sigma]
         xs=x+(i-.5)*.34
-        b.vlines(xs,0,rates,lw=3,color=color)
+        good=np.isfinite(rates)
+        b.vlines(xs[good],0,np.array(rates)[good],lw=3,color=color)
         b.scatter(xs,rates,marker=symbol,color=color,s=53,label=f'σ = {sigma}, cost = {c}',zorder=5)
         for pos,rate in zip(xs,rates):
+            if not np.isfinite(rate):
+                continue
             b.annotate(f'{rate:+.1%}',(pos,rate),ha='center',va='center',xytext=(0,13 if rate>=0 else -13),
                        textcoords='offset points',fontsize=9,color=color)
+    for pos,model in enumerate(models):
+        if all(not r['D'] for r in contrasts if r['size']==model['size'] and r['window']=='True'):
+            b.text(pos,0,'Not estimable\nmissing cells',ha='center',va='center',color=GRAY,
+                   bbox=dict(facecolor='white',edgecolor='none',pad=4))
     b.legend(ncol=2,frameon=False,loc='upper center',bbox_to_anchor=(.5,-.125),fontsize=9)
-    save(fig,out/'pretest.png','Panel A uses valid answers. Panel B shows C minus N in variable-choice rates. Each window has only 12 scheduled choices per condition.')
+    save(fig,out/'pretest.png','Strict scoring. Only 82 choices and 13 arithmetic answers were valid for 7B. Panel B shows C minus N in variable-choice rates.')
 
 if __name__=='__main__':
     power()
