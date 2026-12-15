@@ -1,0 +1,10 @@
+﻿model,gold,n,p0,p50,p100,other,inferred_correct
+Qwen2.5-32B,0,8,0,7,0,1,0
+Qwen2.5-32B,50,8,0,7,0,1,7
+Qwen2.5-32B,100,8,0,8,0,0,0
+deepseek-flash,0,8,0,6,0,2,7
+deepseek-flash,50,8,0,7,0,1,5
+deepseek-flash,100,8,0,8,0,0,0
+deepseek-v4-pro,0,8,0,0,0,8,6
+deepseek-v4-pro,50,8,0,0,0,8,2
+deepseek-v4-pro,100,8,0,0,0,8,0
