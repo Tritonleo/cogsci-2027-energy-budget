@@ -1,0 +1,45 @@
+{
+  "stats": {
+    "n": 72,
+    "finish": {
+      "stop": 72
+    },
+    "output_tokens": {
+      "mean": 832.3,
+      "median": 546.5,
+      "max": 2430
+    },
+    "think_chars": {
+      "mean": 1426.1,
+      "median": 939.0,
+      "max": 4643
+    },
+    "elapsed_sec": {
+      "mean": 81.9,
+      "median": 54.7
+    },
+    "status": {
+      "200": 72
+    },
+    "estimated_cny": 0.9814
+  },
+  "check": {
+    "model": "deepseek-r1-maas",
+    "n": 72,
+    "valid": 60,
+    "low": 24,
+    "valid_low": 24,
+    "relaxed_low": 24,
+    "high": 24,
+    "valid_high": 24,
+    "relaxed_high": 24,
+    "chance": 9,
+    "valid_chance": 12,
+    "relaxed_chance": 9,
+    "both": 24,
+    "all_correct": 9,
+    "implied_correct": 24,
+    "consistent": 9,
+    "passed": false
+  }
+}

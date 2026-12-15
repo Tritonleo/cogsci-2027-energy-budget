@@ -1,0 +1,18 @@
+{
+  "endpoint": "https://www.mobileopentokenaccess.com/maas/ai/aiFactoryServer/v1/apis/1",
+  "settings": {
+    "model": "deepseek-r1-sup2026061701",
+    "stream": false
+  },
+  "model": "deepseek-r1-maas",
+  "start_utc": "2026-12-15T07:04:32.377790+00:00",
+  "price_per_million_cny": {
+    "input": 4,
+    "output": 16
+  },
+  "budget_micro_cny": 3000000,
+  "provider_seed": null,
+  "source_commit": "26e8e8fe75a7b71bf6d356a62889abd296bb0bb2",
+  "manifest": "22cacca822b99a12ed0384a054734022d201276e4abe961a75910092bc0c2236",
+  "script": "93057e8dd9fb376bf110f17c8f613f30d39cc95198dd741c29d3b0ec07e9e6ad"
+}

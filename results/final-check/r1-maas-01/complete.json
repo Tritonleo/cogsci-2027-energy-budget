@@ -1,0 +1,11 @@
+{
+  "outcome": "check_done",
+  "end_utc": "2026-12-15T08:00:00+00:00",
+  "estimated_upper_micro_cny": 981400,
+  "estimated_cny": 0.9814,
+  "note": "72 items collected (one 502 retried via resume); threshold 48/48 correct, probability 9/24 (valid 12/24); passed=false per LIMITS",
+  "sha256": {
+    "check.jsonl": "ae8f56cb0110318de1dc39ecf2a1bd27c7bc39368cead0bf3cb5f749b552d831",
+    "metadata.json": "e744ccdaf2577629e62269453098c49beec9ef2c9165554e030ea8c8d0fc8cfb"
+  }
+}
