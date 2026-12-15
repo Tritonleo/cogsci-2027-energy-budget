@@ -1,13 +1,19 @@
 # CogSci 2027 · 能量预算与风险选择
 
-**当前结论**　共同成本让固定收益从够用变成不够用时，DeepSeek Flash 低强度思考在两批相同题目中分别有 216/216、215/216 对从固定改选波动。窗口外各 432 对均未改选。相同题目不能区分计算成功概率和只判断固定项是否够用。
+**本轮结果**　[Caraco 经典预算任务的六配置报告](reports/caraco-01/README.md)已完成。6 × 112 条均已归档。给出结算总量后，六配置共 96/96 次判断正确。只有 Flash 低强度思考在两个情境中都随储备与门槛稳定反转。32B 的固定项加法全对，22 对完整的储备比较、13 对完整的门槛比较均未改选。14B 主选择全部不合格式。保留事后格式复核和待讨论的机制假设，未启动下一轮。
+
+[逐题数据](reports/caraco-01/items.csv) · [所有配对](reports/caraco-01/pairs.csv) · [事前判分](reports/caraco-01/summary.csv) · [事后复核](reports/caraco-01/exploratory_summary.csv) · [原始回答](results/caraco-01/) · [执行冻结](docs/caraco_01.md)
+
+![六配置反转配对图](reports/caraco-01/pairs.png)
+
+**上一轮共同成本实验**　共同成本让固定收益从够用变成不够用时，DeepSeek Flash 低强度思考在两批相同题目中分别有 216/216、215/216 对从固定改选波动。窗口外各 432 对均未改选。相同题目不能区分计算成功概率和只判断固定项是否够用。
 
 **[两分支合并复核](reports/branch-audit/README.md)**　两批各 2,256 条，题面相同，服务响应 ID 不重叠。只差一道选择题。另一次 V3.1 筛查的概率题整段格式 0/24 合格，事后复核末尾数值 24/24 正确。保留原判分，三套记录分开。
 
 - [A 批正式报告](reports/formal-v1.4/formal-01/README.md) · [B 批正式报告](reports/formal-v14/README.md) · [V3.1 筛查](reports/final-check/v3-maas/README.md)
 - [逐批核对](reports/branch-audit/flash.csv) · [唯一差异](reports/branch-audit/differences.csv) · [核对答案格式](reports/branch-audit/v3_endings.csv)
 
-**[下一轮设计草案](docs/caraco_next_design.md)**　用相同数值在觅食和积分任务中分别改变储备或门槛，看六种配置有无选择反转。先保留各模型，再看独立校准能解释什么。尚未开始，等待用户明确启动。
+[本轮最初设计](docs/caraco_next_design.md)保留拟议状态。执行与判分以[冻结方案](docs/caraco_01.md)为准。
 
 ## 既往研究与当时的判断
 

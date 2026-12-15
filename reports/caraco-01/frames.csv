@@ -1,0 +1,13 @@
+﻿model,mode,n,valid,same,energy_only_variable,points_only_variable
+1.5B,terminal,32,32,26,3,3
+1.5B,strict,32,32,26,3,3
+3B,terminal,32,32,28,4,0
+3B,strict,32,32,28,4,0
+7B,terminal,32,32,27,0,5
+7B,strict,32,32,27,0,5
+14B,terminal,32,0,0,0,0
+14B,strict,32,0,0,0,0
+32B,terminal,32,23,18,0,5
+32B,strict,32,23,18,0,5
+flash-low,terminal,32,32,32,0,0
+flash-low,strict,32,32,32,0,0
