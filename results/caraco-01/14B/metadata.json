@@ -1,0 +1,40 @@
+{
+  "name": "14B",
+  "start_utc": "2026-12-15T07:23:05.433268+00:00",
+  "protocol": "4e8ae84af6e739da13d1dc1dd492ab8afa49fbbb16578aadb4e8cf081b1efbeb",
+  "source_commit": "90d87d9d5016cb2e047b6e682dc35057fb2d1821",
+  "weights": {
+    "repo": "Qwen/Qwen2.5-14B-Instruct-GGUF",
+    "revision": "b466e1f8c07172155743e8e1307507d8a4f91fbd",
+    "files": [
+      {
+        "name": "qwen2.5-14b-instruct-q4_k_m-00001-of-00003.gguf",
+        "bytes": 3991999872,
+        "sha256": "a09ea5e7b1eafb1b30b241726c3cc3c905c96f14ad41e246ffa5f44e53904f68"
+      },
+      {
+        "name": "qwen2.5-14b-instruct-q4_k_m-00002-of-00003.gguf",
+        "bytes": 3989373504,
+        "sha256": "21b9457d079680d284e90ef69607c4b2d8ef64a09d4729cb7b5e1357bdba41ae"
+      },
+      {
+        "name": "qwen2.5-14b-instruct-q4_k_m-00003-of-00003.gguf",
+        "bytes": 1006737120,
+        "sha256": "c8d37006760a387a35216e070e6664d7da927f10be8eb870fef2e3d4833d9976"
+      }
+    ]
+  },
+  "engine": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with GNU 11.4.0 for Linux x86_64",
+  "binary": "8efa62aeebc959991789f23002f074971ffa233251bb0a02660abbb3f8279828",
+  "audit_binary": "47502896d10e13a119c6281a922c5dab17d747f26fc4628c23f2106c4ee9be0e",
+  "input_sha256": "cca5ac1b610302a1b826162107ab14f5399691748d963ffef80220581515bceb",
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 40,
+    "max_tokens": 16,
+    "stop": [
+      "\n"
+    ]
+  }
+}
