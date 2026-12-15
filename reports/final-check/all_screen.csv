@@ -1,0 +1,4 @@
+﻿size,valid,correct,arithmetic,threshold,probability,dominance,label,position,pass_all,failed,all_four
+deepseek-flash,100,77,20,14,18,25,5,17,False,threshold|dominance|label|position,1
+deepseek-v4-pro,93,59,17,10,7,25,11,9,False,arithmetic|threshold|probability|dominance|label|position,0
+deepseek-flash-low,100,99,19,20,20,40,20,20,True,,10

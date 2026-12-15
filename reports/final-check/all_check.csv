@@ -1,0 +1,5 @@
+﻿model,n,valid,low,valid_low,relaxed_low,high,valid_high,relaxed_high,chance,valid_chance,relaxed_chance,both,all_correct,implied_correct,consistent,passed
+Qwen2.5-32B,72,67,11,19,16,16,24,16,7,24,7,7,6,7,18,False
+deepseek-flash,72,71,16,24,16,18,24,18,7,23,7,12,4,12,11,False
+deepseek-v4-pro,72,44,16,22,16,14,22,15,0,0,0,8,0,8,0,False
+deepseek-flash-low,72,72,24,24,24,24,24,24,24,24,24,24,24,24,24,True

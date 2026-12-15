@@ -1,0 +1,2 @@
+﻿model,calibration,lower_95,valid_N,valid_C,passed
+deepseek-flash-low,48,0.9259,24,24,True

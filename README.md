@@ -1,8 +1,12 @@
 # CogSci 2027 · 共同成本与风险选择
 
-研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。原方案按 3 个同系列模型、每个 2,256 次规划，目前正在核验候选模型。正式采集尚未启动。所有预试及补充诊断均与正式样本分开。
+研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。原方案按 3 个同系列模型、每个 2,256 次规划，目前仅有一套服务配置符合入选条件。正式采集尚未启动。所有预试及补充诊断均与正式样本分开。
 
-**最新结果**　[7B、14B、32B 入选筛查与逐题数据](reports/ability-v1/README.md)。三款模型各完成 100 道客观题，均未通过全部要求。32B 结算 20/20、明确优势选择 40/40，换标签和位置各稳定 20/20 对，但达标判断 7/20，概率判断 8/20。原正式实验继续暂停。保留 32B 作为优先核验对象，停止为小于 7B 的模型追加机制研究。
+**最新决定**　[32B 最后复核和 DeepSeek 资格试用](reports/final-check/README.md)已完成。只有 DeepSeek Flash 低强度思考模式通过全部要求。72 道复核全对，100 道资格题对 99 道，48 道校准全对，原选择题格式合规 48/48。建议采用[单模型正式方案候选 v1.4](docs/protocol_v1.4_candidate.md)。正式采集 0/2,256。原三规模方案停止，未启动正式 API 调用。
+
+- [入选总表](reports/final-check/all_eligibility.csv) · [最初判据](docs/final_check_plan.md) · [补充方案](docs/flash_low_addendum.md) · [调用及费用](reports/final-check/all_usage.csv)
+
+**此前结果**　[7B、14B、32B 入选筛查与逐题数据](reports/ability-v1/README.md)。三款模型各完成 100 道客观题，均未通过全部要求。32B 结算 20/20、明确优势选择 40/40，换标签和位置各稳定 20/20 对，但达标判断 7/20，概率判断 8/20。原正式实验继续暂停。保留 32B 作为优先核验对象，停止为小于 7B 的模型追加机制研究。
 
 - [入选依据与标准](docs/ability_plan.md)　·　[筛查汇总](reports/ability-v1/summary.csv)　·　[格式与错误](reports/ability-v1/format.csv)　·　[候选权重清单](config/ability_weights.json)
 
@@ -24,7 +28,18 @@
 
 ## 复现
 
-### 当前能力筛查
+### 当前资格结论和单模型设计复核
+
+复算不会调用 API。详见[最终筛查报告](reports/final-check/README.md)。
+
+```bash
+python src/report_qualification.py
+python src/report_flash_low.py
+python src/flash_design_check.py
+PYTHONPATH=src python -m unittest discover -s tests
+```
+
+### 前期本地能力筛查
 
 使用归档原始数据即可复算。依赖、模型下载与独立解码核验见[完整报告](reports/ability-v1/README.md)。
 

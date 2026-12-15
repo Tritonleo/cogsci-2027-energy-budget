@@ -1,0 +1,5 @@
+﻿model,check,screen,technical,eligible
+Qwen2.5-32B,False,False,not_run,False
+deepseek-flash,False,False,not_run,False
+deepseek-v4-pro,False,False,not_run,False
+deepseek-flash-low,True,True,True,True
