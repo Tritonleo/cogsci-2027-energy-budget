@@ -1,8 +1,12 @@
 # CogSci 2027 · 共同成本与风险选择
 
-研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。原方案按 3 个同系列模型、每个 2,256 次规划，目前仅有一套服务配置符合入选条件。正式采集尚未启动。所有预试及补充诊断均与正式样本分开。
+研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。原方案按 3 个同系列模型、每个 2,256 次规划；最终仅一套服务配置符合入选条件。正式采集 2,256/2,256 已完成。所有预试及补充诊断均与正式样本分开。
 
-**最新决定**　[32B 最后复核和 DeepSeek 资格试用](reports/final-check/README.md)已完成。只有 DeepSeek Flash 低强度思考模式通过全部要求。72 道复核全对，100 道资格题对 99 道，48 道校准全对，原选择题格式合规 48/48。建议采用[单模型正式方案候选 v1.4](docs/protocol_v1.4_candidate.md)。正式采集 0/2,256。原三规模方案停止，未启动正式 API 调用。
+**最新结果**　[单模型正式采集与结果](reports/formal-v14/README.md)已完成。窗口内 D=1.000 与 0.991，95% 区间下界 0.936 与 0.923；窗口外与结算匹配差值均为 0；标度规则符合 1,295/1,296 次选择，校准 960/960。按官方高峰价估算费用 1.9669 元，无效与技术失败均为 0。
+
+- [逐题计分](reports/formal-v14/scored.csv) · [逐格比例](reports/formal-v14/cells.csv) · [汇总](reports/formal-v14/summary.csv) · [原始响应](results/formal-v14-01/responses.jsonl)
+
+**入选依据**　[32B 最后复核和 DeepSeek 资格试用](reports/final-check/README.md)。只有 DeepSeek Flash 低强度思考模式通过全部要求。72 道复核全对，100 道资格题对 99 道，48 道校准全对，原选择题格式合规 48/48。方案见[单模型正式方案候选 v1.4](docs/protocol_v1.4_candidate.md)。原三规模方案停止。
 
 - [入选总表](reports/final-check/all_eligibility.csv) · [最初判据](docs/final_check_plan.md) · [补充方案](docs/flash_low_addendum.md) · [调用及费用](reports/final-check/all_usage.csv)
 
