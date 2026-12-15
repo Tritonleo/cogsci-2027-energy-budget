@@ -1,0 +1,10 @@
+{
+  "end_utc": "2026-12-15T07:19:05.186882+00:00",
+  "n": 112,
+  "responses": "52a636ae498df9f98c031927c544d2e9a3e403086a943ebf1c54a8c301d130e6",
+  "metadata": "3305706af55e7d4f515d79a4eebd6923ff18db697485a0ce85d8f33c393a63b5",
+  "ledger": "ec351d67530d4e597379bedf3f3497bc12949c9d02a5d513bf03d13b810f3c9d",
+  "attempts": 112,
+  "effective_peak_micro_cny": 80824,
+  "upper_micro_cny": 80824
+}
