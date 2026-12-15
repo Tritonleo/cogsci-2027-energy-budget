@@ -1,0 +1,5 @@
+﻿kind,condition,n,invalid_or_missing,bad_rate,over_10pct
+choice,N,648,0,0.0,False
+choice,C,648,0,0.0,False
+A,N,480,0,0.0,False
+A,C,480,0,0.0,False

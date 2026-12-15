@@ -1,0 +1,33 @@
+{
+  "endpoint": "https://api.deepseek.com",
+  "settings": {
+    "model": "deepseek-flash",
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "low",
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "seed": 2026121504,
+  "n": 2256,
+  "limit_micro_cny": 3000000,
+  "max_tries": 3,
+  "start_utc": "2026-12-15T03:47:28.424107+00:00",
+  "models_listed": [
+    "deepseek-flash",
+    "deepseek-v4-pro"
+  ],
+  "source_hashes": {
+    "src/formal_run.py": "8902d5e7e7d15f55e073fd1c3a1ac35ca5ec5cbbfa124b13d36c4a4725b14854",
+    "src/design.py": "eb8862dc8517d1939a608a7174ed0e91754d932095c69f3c98c02146a52acab8",
+    "src/oracle.py": "4d0f692128a47b43f53271dfaff2ed19d846e87a45bc7ed4658d76bb8fc886fc",
+    "src/check.py": "f35f6b8552e55820033e6f41ef8e0d74b8f8519fcc0b72bc1c2b1b96cffc1fc9",
+    "src/deepseek_qualify.py": "79c0a10dda4448cf6920b5f5fdb2d3b24d07bed5834a287253aec250c8534de7",
+    "config/design.json": "21bd44f793fc413b9393449f2299b74e9b4ae6337ffcd718e0e4ec5a9db5e50c",
+    "docs/formal_v1.4_plan.md": "7312ad621ed693df37c8db561fc23a5115475f0bf4ab97dc6d4f6f6b6b49fb55",
+    "docs/protocol_v1.4_candidate.md": "27bd8054b52fd919488f9b322b7821c6a1647518e505fc198336bbda2011a86e",
+    "results/design-v1.3/manifest.json": "73200b05e3aa156d5816975da1290a94c18b7f423ab7b9a07de04bc415d70afc"
+  },
+  "source_commit": "c13c8120e68b10996f9ac0ace895885cdd21afaa"
+}
