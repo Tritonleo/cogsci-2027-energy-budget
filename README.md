@@ -7,6 +7,8 @@
 - [A 批正式报告](reports/formal-v1.4/formal-01/README.md) · [B 批正式报告](reports/formal-v14/README.md) · [V3.1 筛查](reports/final-check/v3-maas/README.md)
 - [逐批核对](reports/branch-audit/flash.csv) · [唯一差异](reports/branch-audit/differences.csv) · [核对答案格式](reports/branch-audit/v3_endings.csv)
 
+**[下一轮设计草案](docs/caraco_next_design.md)**　用相同数值在觅食和积分任务中分别改变储备或门槛，看六种配置有无选择反转。先保留各模型，再看独立校准能解释什么。尚未开始，等待用户明确启动。
+
 ## 既往研究与当时的判断
 
 **入选依据**　[32B 最后复核和 DeepSeek 资格试用](reports/final-check/README.md)。只有 DeepSeek Flash 低强度思考模式通过全部要求。72 道复核全对，100 道资格题对 99 道，48 道校准全对，原选择题格式合规 48/48。方案见[单模型正式方案候选 v1.4](docs/protocol_v1.4_candidate.md)。原三规模方案停止。
