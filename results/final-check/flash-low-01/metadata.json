@@ -1,0 +1,23 @@
+{
+  "endpoint": "https://api.deepseek.com",
+  "settings": {
+    "model": "deepseek-flash",
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "low",
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "previous_micro_cny": 135204,
+  "start_utc": "2026-12-15T03:18:32.523363+00:00",
+  "source_hashes": {
+    "src/flash_low.py": "8a967754a14216f352b7436081274425949286960e8fda02ffd6f14d85ed7232",
+    "src/deepseek_qualify.py": "79c0a10dda4448cf6920b5f5fdb2d3b24d07bed5834a287253aec250c8534de7",
+    "src/qualification_scoring.py": "1ab6482ee5552d9d59fa07bbb64d84433a61dcca8b219a41857384b6e2260f5a",
+    "docs/flash_low_addendum.md": "b29506e1ca451d929a5d41b11be178b60f05b0c85b160b0e1d75dd21b6945585",
+    "results/final-check/manifest.json": "22cacca822b99a12ed0384a054734022d201276e4abe961a75910092bc0c2236",
+    "results/final-check/api-01/complete.json": "950dd57614fb1e5cc135860cdb4398861eeb8a4a2e656509b77db14f63a3a63e"
+  },
+  "source_commit": "19b956a6a81a6f995cef29ccf33cdb7eb5c2877e"
+}

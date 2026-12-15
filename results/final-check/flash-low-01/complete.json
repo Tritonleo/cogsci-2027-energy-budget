@@ -1,0 +1,11 @@
+{
+  "outcome": "qualified",
+  "end_utc": "2026-12-15T03:19:42.739629+00:00",
+  "estimated_total_upper_micro_cny": 348332,
+  "sha256": {
+    "check.jsonl": "1ffbdb8401f03d68560d93ee3a8513d68acc2a818e020845a00ee49bbc3110e3",
+    "metadata.json": "ac99b2038ef35a7c180332f4e46df213fcd3c32f41a22547acbb720ba3d5a3ee",
+    "screen.jsonl": "fe280727789a82401bb4c02a4ce97814eda91cc6f45b0bc6c4e28f0b7d855c37",
+    "technical.jsonl": "92c42db235e700b0e8b33a932162f57c86f3e7a2567875104e24839e09ae37be"
+  }
+}
