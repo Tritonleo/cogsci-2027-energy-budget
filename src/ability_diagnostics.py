@@ -14,6 +14,12 @@ def exact_equation(q, response):
     return tuple(map(int,match.groups())) == (q['reserve'],q['gain'],q['cost'],int(q['gold']))
 
 
+def first_judgment(raw):
+    # Descriptive only. Avoid mistaking “能量” for an affirmative judgment.
+    match=re.match(r'^(不能|能)(?=[，。！？、：,.:;!?\s]|$)',raw.strip())
+    return match.group(1) if match else ''
+
+
 def diagnostics(size):
     records=read(size)
     items,pairs,_=score(size,records)
@@ -45,10 +51,17 @@ def diagnostics(size):
             categories.append(dict(size=size,task=task,expected=group,n=len(rows),
                                    correct=sum(r['correct'] for r in rows),
                                    invalid=sum(not r['valid'] for r in rows)))
-    return result,detail,categories
+    leading=[(q['gold'],first_judgment(r['raw'])) for q,r in zip(prompts(),records,strict=True)
+             if q['task']=='threshold']
+    judge=[dict(size=size,expected=gold,n=10,
+                yes=sum(g==gold and a=='能' for g,a in leading),
+                no=sum(g==gold and a=='不能' for g,a in leading),
+                other=sum(g==gold and not a for g,a in leading),
+                correct=sum(g==gold and a==g for g,a in leading)) for gold in ('能','不能')]
+    return result,detail,categories,judge
 
 
 if __name__=='__main__':
     tables=[diagnostics(s) for s in SIZES]
-    for i, name in enumerate(['format','stability','by_answer']):
+    for i, name in enumerate(['format','stability','by_answer','leading_judgment']):
         emit_csv(OUT/(name+'.csv'),[r for tab in tables for r in tab[i]])
