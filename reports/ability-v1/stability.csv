@@ -1,0 +1,7 @@
+﻿size,swap,planned,both_correct,same_wrong,changed,incomplete
+7B,label,20,14,1,5,0
+7B,position,20,14,1,5,0
+14B,label,20,15,0,1,4
+14B,position,20,14,0,2,4
+32B,label,20,20,0,0,0
+32B,position,20,20,0,0,0

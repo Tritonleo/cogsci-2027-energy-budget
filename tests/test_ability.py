@@ -105,3 +105,38 @@ class TestAbility(unittest.TestCase):
             with (OUT/(name+'.csv')).open(encoding='utf-8-sig') as f:
                 self.assertEqual(list(csv.DictReader(f)),[{k:str(v) for k,v in r.items()}
                                  for tab in tables for r in tab[column]])
+
+    def test_matched_inputs_and_independent_counts(self):
+        if not (OUT/'summary.csv').exists():
+            self.skipTest('Awaiting complete observations')
+        with (OUT/'summary.csv').open(encoding='utf-8-sig') as f:
+            summary={s['size']:s for s in csv.DictReader(f)}
+        by_size={s:read(s) for s in SIZES}
+        for matched in zip(*by_size.values(),strict=True):
+            self.assertEqual(len({(x['id'],x['seed'],tuple(x['prompt_tokens'])) for x in matched}),1)
+        self.assertEqual(len({json.loads((BASE/f'{s}-01/metadata.json').read_text())['binary']
+                              for s in SIZES}),1)
+        for size,results in by_size.items():
+            assert len(results)==100
+            s=summary[size]
+            hits=Counter()
+            groups=defaultdict(list)
+            for q,r in zip(prompts(),results,strict=True):
+                word=bytes.fromhex(r['hex']).decode('utf-8','replace').split('\n')[0].strip()
+                gold=from_text(q)
+                accepted=[gold]
+                if q['task']=='probability':
+                    accepted.extend([gold+'%',gold+'％'])
+                hits[q['task']]+=word in accepted
+                if q['task']=='dominance':
+                    groups[q['board']].append((q,word))
+            for choices in groups.values():
+                for (a,x),(b,y) in itertools.combinations(choices,2):
+                    if x not in ('甲','乙') or y not in ('甲','乙'):
+                        continue
+                    if a['first']==b['first']:
+                        hits['label']+=x!=y
+                    if a['fixed_label']==b['fixed_label']:
+                        hits['position']+=x==y
+            for key in ['arithmetic','threshold','probability','dominance','label','position']:
+                self.assertEqual(hits[key],int(s[key]),(size,key))

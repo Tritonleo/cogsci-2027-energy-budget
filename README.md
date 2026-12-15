@@ -1,12 +1,16 @@
 # CogSci 2027 · 共同成本与风险选择
 
-研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。计划的正式样本为 3 个同系列模型，每个 2,256 次。正式采集尚未启动。所有预试及补充诊断均与正式样本分开。
+研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。原方案按 3 个同系列模型、每个 2,256 次规划，目前正在核验候选模型。正式采集尚未启动。所有预试及补充诊断均与正式样本分开。
 
-**最新结果**　[目标、规则与数量的 336 次对照](reports/goal-switch/README.md)。同一批奖励题中，7B 只换规则后 13/16 次改选，只换两地张数后 2/16 次改选。三个模型各只有 1/16 组能把原题和两种变体都答对。正式实验继续暂停。下一步用新表区分卡种名称与兑换说明顺序对选择的影响。
+**最新结果**　[7B、14B、32B 入选筛查与逐题数据](reports/ability-v1/README.md)。三款模型各完成 100 道客观题，均未通过全部要求。32B 结算 20/20、明确优势选择 40/40，换标签和位置各稳定 20/20 对，但达标判断 7/20，概率判断 8/20。原正式实验继续暂停。保留 32B 作为优先核验对象，停止为小于 7B 的模型追加机制研究。
+
+- [入选依据与标准](docs/ability_plan.md)　·　[筛查汇总](reports/ability-v1/summary.csv)　·　[格式与错误](reports/ability-v1/format.csv)　·　[候选权重清单](config/ability_weights.json)
+
+**前期试点**　[目标、规则与数量的 336 次对照](reports/goal-switch/README.md)。同一批奖励题中，7B 只换规则后 13/16 次改选，只换两地张数后 2/16 次改选。三个模型各只有 1/16 组能把原题和两种变体都答对。正式实验继续暂停。当时拟议的卡种与句序扩展现已搁置。
 
 - [研究问题与事前假设](docs/goal_switch_plan.md)　·　[蓝色卡数对照](docs/goal_switch_addendum.md)　·　[补充检验的预测](docs/count_reversal_plan.md)
 
-**上一轮**　[两个分支的合并报告与 288 次补测](reports/transfer/README.md)。原正式实验暂停。7B 在新题中给出达标数后答对 16/16，保持数字不变、换成蓝卡张数后答对 7/16。
+**分支合并**　[两个分支的合并报告与 288 次补测](reports/transfer/README.md)。原正式实验暂停。7B 在新题中给出达标数后答对 16/16，保持数字不变、换成蓝卡张数后答对 7/16。
 
 - [三模型短版复测与正式实验判断](reports/retest/README.md)　·　[有趣发现与可检验猜想](docs/interesting_findings.md)
 - [复测前文献检索](docs/retest_literature.md)　·　[补充检索](docs/retest_extensions.md)　·　[冻结的复测计划](docs/retest_plan.md)
@@ -16,9 +20,20 @@
 - [协作提案 · 从达标计算到选择](experiments/threshold_choice/README.md)　·　[三模型能量试点](reports/threshold-pilot-01/README.md)
 - [v1.3 研究方案](docs/protocol_v1.3.md)　·　[v1.2 原稿](docs/archive/cogsc2027_protocol_v1.2.md)
 - [理论配对表](results/design-v1.3/pairs.csv)　·　[校准答案](results/design-v1.3/calibration.csv)　·　[校验记录](results/design-v1.3/manifest.json)
-- [项目记忆与协作方式](AGENTS.md)　·　[正式模型候选清单](config/candidates.json)
+- [项目记忆与协作方式](AGENTS.md)　·　[早期模型候选清单](config/candidates.json)
 
 ## 复现
+
+### 当前能力筛查
+
+使用归档原始数据即可复算。依赖、模型下载与独立解码核验见[完整报告](reports/ability-v1/README.md)。
+
+```bash
+python src/ability_score.py
+python src/ability_diagnostics.py
+python src/plot_ability.py
+PYTHONPATH=src python -m unittest discover -s tests
+```
 
 ### 目标、规则与数量
 
