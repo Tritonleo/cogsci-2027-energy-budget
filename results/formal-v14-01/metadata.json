@@ -1,0 +1,38 @@
+{
+  "run_id": "formal-v14-01",
+  "stage": "formal_v1.4_candidate",
+  "start_utc": "2026-12-15T03:38:33.179704+00:00",
+  "endpoint": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "settings": {
+    "model": "deepseek-flash",
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "low",
+    "max_tokens": 1024,
+    "stream": false
+  },
+  "budget_micro_cny": 3000000,
+  "price_per_million_cny": {
+    "deepseek-flash": [
+      2,
+      8
+    ]
+  },
+  "rates_note": "peak price",
+  "materials_seed": 2026121504,
+  "materials_sha256": "b4a8e1bd94b0fecc1d2a8d0b91eb139f2a4674708d42b7dd53811e7f55f03187",
+  "design_config_sha256": {
+    "config/design.json": "21bd44f793fc413b9393449f2299b74e9b4ae6337ffcd718e0e4ec5a9db5e50c",
+    "src/design.py": "eb8862dc8517d1939a608a7174ed0e91754d932095c69f3c98c02146a52acab8"
+  },
+  "script_sha256": "265c02e390eda636a7f221f2ddc8a05fe73777c7611cd6c813a12529aaeba929",
+  "retries": 2,
+  "workers": 6,
+  "source_commit": "d7e99a0ecf66358d85e122c2bfc5a6859383deef",
+  "provider_seed": null,
+  "key_source": "environment variable, never persisted",
+  "formal_data": true,
+  "excluded_from_pilots": true
+}

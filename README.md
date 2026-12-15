@@ -1,8 +1,15 @@
-# CogSci 2027 · 共同成本与风险选择
+# CogSci 2027 · 能量预算与风险选择
 
-研究单轮阈值任务中，语言模型的选择随名义储备还是结算储备改变。原方案按 3 个同系列模型、每个 2,256 次规划，目前仅有一套服务配置符合入选条件。正式采集尚未启动。所有预试及补充诊断均与正式样本分开。
+**当前结论**　共同成本让固定收益从够用变成不够用时，DeepSeek Flash 低强度思考在两批相同题目中分别有 216/216、215/216 对从固定改选波动。窗口外各 432 对均未改选。相同题目不能区分计算成功概率和只判断固定项是否够用。
 
-**最新决定**　[32B 最后复核和 DeepSeek 资格试用](reports/final-check/README.md)已完成。只有 DeepSeek Flash 低强度思考模式通过全部要求。72 道复核全对，100 道资格题对 99 道，48 道校准全对，原选择题格式合规 48/48。建议采用[单模型正式方案候选 v1.4](docs/protocol_v1.4_candidate.md)。正式采集 0/2,256。原三规模方案停止，未启动正式 API 调用。
+**[两分支合并复核](reports/branch-audit/README.md)**　两批各 2,256 条，题面相同，服务响应 ID 不重叠。只差一道选择题。另一次 V3.1 筛查的概率题整段格式 0/24 合格，事后复核末尾数值 24/24 正确。保留原判分，三套记录分开。
+
+- [A 批正式报告](reports/formal-v1.4/formal-01/README.md) · [B 批正式报告](reports/formal-v14/README.md) · [V3.1 筛查](reports/final-check/v3-maas/README.md)
+- [逐批核对](reports/branch-audit/flash.csv) · [唯一差异](reports/branch-audit/differences.csv) · [核对答案格式](reports/branch-audit/v3_endings.csv)
+
+## 既往研究与当时的判断
+
+**入选依据**　[32B 最后复核和 DeepSeek 资格试用](reports/final-check/README.md)。只有 DeepSeek Flash 低强度思考模式通过全部要求。72 道复核全对，100 道资格题对 99 道，48 道校准全对，原选择题格式合规 48/48。方案见[单模型正式方案候选 v1.4](docs/protocol_v1.4_candidate.md)。原三规模方案停止。
 
 - [入选总表](reports/final-check/all_eligibility.csv) · [最初判据](docs/final_check_plan.md) · [补充方案](docs/flash_low_addendum.md) · [调用及费用](reports/final-check/all_usage.csv)
 
@@ -27,6 +34,8 @@
 - [项目记忆与协作方式](AGENTS.md)　·　[早期模型候选清单](config/candidates.json)
 
 ## 复现
+
+从根目录运行 `python src/branch_audit.py` 可离线复核两批 Flash 和 V3.1。不会调用模型或覆盖原分支数据。
 
 ### 当前资格结论和单模型设计复核
 
