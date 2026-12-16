@@ -233,6 +233,31 @@ def summary_html(offers, rows, questions, humans, score):
     )
 
 
+def observations(rows, questions, humans, score):
+    if len(rows) != 160:
+        return ""
+    parts = {a: score(rows, questions, humans, COMMON, a) for a in ARMS}
+    low, high = parts["low"], parts["high"]
+    if any(x["mae"] is None or x["switch"] is None for x in (low, high)):
+        return ""
+    cells = [(o, score(rows, questions, humans, (o,), "high")) for o in COMMON]
+    match = sum(x["human_f"] * x["pred_f"] > 0 for _, x in cells)
+    body = "".join(
+        f'<tr><td><a href="#w{o}">W{o} ↓</a></td><td>{x["human_f"]:+.2f}</td>'
+        f'<td>{x["pred_f"]:+.2f}</td><td>{x["self_f"]:+.2f}</td>'
+        f'<td>{x["switch"]:.0f}%</td></tr>' for o, x in cells)
+    bounds = parts["off"]["mae_bounds"]
+    return f"""<section class="panel"><h2>三档共同 4 组 · 低思考到高思考</h2>
+<p>预测人类冒险率的平均绝对误差从 <b>{low['mae']:.2f}</b> 到 <b>{high['mae']:.2f}</b> 个百分点。
+自选时只换措辞就改选的次数从 <b>{low['switch']*8/100:.0f}/8</b> 到 <b>{high['switch']*8/100:.0f}/8</b>。
+非思考有 {16-parts['off']['pred_n']} 条预测格式无效，误差范围为 {bounds[0]:.2f}–{bounds[1]:.2f}。</p>
+<p>高思考预测的总体框架差为 {high['pred_f']:+.2f} 个百分点，人类为 {high['human_f']:+.2f}。
+逐组看，方向相同的有 {match}/4 组。表内各差值均为损失版减保留版，单位为百分点。</p>
+<div class="scroll"><table><thead><tr><th>报价</th><th>人类框架差</th><th>高思考预测差</th>
+<th>高思考自选差</th><th>高思考换框架改选率</th></tr></thead><tbody>{body}</tbody></table></div>
+<p class="note">逐组方向是事后复核。27 人同题框架差有抽样波动，两种顺序也不能视作两位独立参与者。仅作小样本观察。</p></section>"""
+
+
 def render():
     from score import parse, score
 
@@ -270,7 +295,7 @@ def render():
 <p>初始 5,600 点，共 104 轮，按最终余额计酬，无最低要求。每次独立提问。换框架只改确定项的说法，换顺序只移动选项，字母含义不变。</p>
 <p>点开“确定在前”或“冒险在前”可看英文原题和对应回答。前 4 组计划比较三档思考，后 4 组只比较关闭思考与低强度。</p>
 <p class="note">人类冒险率先合并同一人有效的 1 秒和 3 秒选择，再按人等权。下方次数为冒险次数 / 有效次数，直接相除可能与等权百分比不同。人类任务有图形、限时和反馈，模型读的是文字版。</p>
-</section>{cards}
+</section>{observations(rows, questions, humans, score)}{cards}
 <section id="summary"><div class="split"><h2>按相同报价比较</h2><a href="#top">回到页首 ↑</a></div>
 <p class="note">两张表有 4 组重叠。框架差是损失版减保留版，正值表示损失版更常冒险。框架差和误差的单位均为百分点。</p>
 {summaries}

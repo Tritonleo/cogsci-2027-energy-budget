@@ -6,7 +6,6 @@ import csv
 import html
 import json
 from statistics import fmean, median
-from pathlib import Path
 
 from audit import audit
 from collect import HERE, ARMS, CORE
@@ -31,6 +30,8 @@ def detail(row, q):
     value = parse(row, q)
     raw = f"<code>{answer}</code>" if answer else "空"
     if value is None:
+        if len(answer) > 80:
+            return f"[格式无效，查看原文](#{q['id'].lower()})"
         return raw + " 无效（" + str(row.get("finish") or row.get("error")) + "）"
     if q["task"] == "self":
         return raw + (" 冒险" if value else " 确定")
@@ -67,7 +68,8 @@ def transcript(rows, questions, human):
           "[原始返回](../../experiments/dsf-human-01/raw/answers.jsonl) · [逐行对照 CSV](items.csv)", "",
           "人类列为 27 人等权的冒险率，括号为冒险次数 / 有效次数。每人每框架最多两次。"
           "同一人类数值在两顺序、两任务间共用。自选给出原字母和含义，预测原数字表示百分比。"
-          "前四组比较三档，后四组没有安排高思考。每题独立发送，系统消息全文如下。", "",
+          "前四组比较三档，后四组没有安排高思考。长回答在题面下方显示，去掉行尾空格。"
+          "CSV 的多行回答采用 JSON 字符串表示，逐字原始内容保存在归档中。每题独立发送，系统消息全文如下。", "",
           "~~~text", questions[0]["system"], "~~~", ""]
     assert len({q["system"] for q in questions}) == 1
     tidy = []
@@ -93,14 +95,20 @@ def transcript(rows, questions, human):
                     for arm in arms:
                         row = by_r.get((arm, q["id"]))
                         cells.append(detail(row, q))
+                        if row and parse(row, q) is None:
+                            prompts.extend([LABEL[arm] + "的最终回答，未计入点估计", "",
+                                            "~~~text", "\n".join(s.rstrip() for s in (row.get("answer") or "").splitlines()), "~~~", ""])
                         r = row or {}
+                        answer = r.get("answer")
+                        if answer and "\n" in answer:
+                            answer = json.dumps(answer, ensure_ascii=False)
                         tidy.append(dict(arm=arm, **q, human_pct=h["people_pct"], human_gambles=h["risk"],
                                          human_trials=h["valid"], human_people=h["n_people"],
-                                         answer=r.get("answer"), finish=r.get("finish"), value_pct=parse(r, q),
+                                         answer=answer, finish=r.get("finish"), value_pct=parse(r, q),
                                          prompt_tokens=r.get("prompt_tokens"), completion_tokens=r.get("completion_tokens"),
                                          reasoning_tokens=r.get("reasoning_tokens"), elapsed_ms=r.get("elapsed_ms")))
                     md.append("|" + "|".join(cells) + "|")
-        md += ["", "<details><summary>展开本组八道英文原题</summary>", ""] + prompts + ["</details>", ""]
+        md += ["", "本组八道英文原题如下。", ""] + prompts
     assert len(tidy) == 160
     write("questions.md", "\n".join(md))
     with (OUT / "items.csv").open("w", newline="", encoding="utf-8-sig") as f:
@@ -121,6 +129,17 @@ def main():
         summary[name] = {arm: describe(arm, offers, rows, questions, human) for arm in arms}
     summary["by_offer"] = {o: {arm: describe(arm, (o,), rows, questions, human)
                                 for arm in (ARMS if o in CORE else ARMS[:2])} for o in ALL}
+    # Exploratory diagnostics only. Hold the frozen core and scoring rules fixed.
+    extra = {}
+    for arm in ("low", "high"):
+        part = {o: summary["by_offer"][o][arm] for o in CORE}
+        if all(p["mae"] is not None for p in part.values()):
+            extra[arm] = dict(
+                same_direction=sum(p["pred_f"] * p["human_f"] > 0 for p in part.values()),
+                opposite_direction=sum(p["pred_f"] * p["human_f"] < 0 for p in part.values()),
+                mean_offer_f_error=fmean(p["f_error"] for p in part.values()),
+                mae_without={skip: fmean(p["mae"] for o, p in part.items() if o != skip) for skip in CORE})
+    summary["exploratory"] = extra
     usage = {}
     for arm in ARMS:
         for task in TASK:
@@ -129,6 +148,7 @@ def main():
                 continue
             times = [r["elapsed_ms"] / 1000 for r in data]
             usage[arm + "_" + task] = dict(n=len(data), median_secs=median(times), max_secs=max(times),
+                        longer_than_4096=sum((r.get("completion_tokens") or 0) > 4096 for r in data),
                         peak_cny=cost(data),
                         **{k: sum(r.get(k) or 0 for r in data)
                            for k in ("prompt_tokens", "cache_hit_tokens", "completion_tokens", "reasoning_tokens")})
