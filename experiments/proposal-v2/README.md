@@ -51,3 +51,13 @@
 ## 复算
 
 用 Python 3、NumPy，将两个 OSF 项目中的 DATA、MATERIALS 两个完整文件名的 CSV 及 study_main 的 data_main.csv、analysis_main.R 放在仓库外同一目录。运行 `python experiments/proposal-v2/evidence.py 该目录`。程序检查四个输入的 SHA-256，只输出匿名汇总。旧数据单独复核可在本目录运行 `python -c 'import evidence; print(evidence.historical())'`。
+
+## 候选题离线复算
+
+在本目录依次运行 `python build.py`、`python verify.py`、`python benchmark.py`、`python prompts.py`、`python test_proposal.py`。均不联网，未实现采集。生成器只读设计参数，不接触任何人类或模型回答。所有产物仍属草案。
+
+- [候选数值](candidate.jsonl)中 x、y 为对应收益在 20 张等概率票中的频数。X 和 Y 仅用于内部解码。136 个正式候选情境、5 个试点情境、4 个备用情境。备用题不得按模型表现替换。脚本另按 W&D 公开设计生成报价和校准。
+- [生成器](build.py)枚举共有等距收益、每项概率为正、众数唯一的候选。先按均值、方差、反转次数和概率差分层，再为四结果单反转、五结果迁移分别保留 8 组内部阈值与最低达标档冲突的情境。组内以固定种子抽至多 450 对，贪心提高最难区分规则的累计分歧，再比较多规则的平均分歧。没有承诺全局最优。两种偏度方向、众数、最高收益概率、避开最差、最强成功或失败单档、边界捷径等均进入候选比较。选项标签在情境间平衡，每题换序。偏度与其他形状特征相关，不单独推断偏度的因果作用。
+- [独立验算](verify.py)按 20 张票逐张计数，另查期望、方差、冲突及框架等价性，不导入生成器。[文本测试](test_proposal.py)从最终题面重新提取数字和标签，对照答案、目标和换序。所有题目使用不同的独立会话。
+- [逐状态](contrasts.csv)与[策略基线](rules.csv)来自 [benchmark.py](benchmark.py)。pooled 为 160 个数值状态等权，inner 限 64 个非边缘门槛。并列按各半，首位策略在两个顺序间平均。均为理论值。标签和位置策略的实际损失可能不同。每题两个顺序、两种目标不重复计入这里的状态数。
+- [试点预览](pilot_preview.jsonl)为 [prompts.py](prompts.py) 的 60 条离线文本。正式候选文本可用 `prompts.make('main')` 在内存中重建。当前只核查材料，未冻结版本。最终采集另需锁定接口、判分、执行顺序、清单哈希及费用。
