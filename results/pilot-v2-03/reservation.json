@@ -1,0 +1,33 @@
+{
+  "start_utc": "2026-12-16T07:26:13.993132+00:00",
+  "api": "https://api.deepseek.com",
+  "run": "pilot-v2-03",
+  "source": "Q06-high-4096",
+  "request": {
+    "model": "deepseek-flash",
+    "thinking": {
+      "type": "enabled"
+    },
+    "stream": true,
+    "top_p": 1,
+    "max_tokens": 393216,
+    "reasoning_effort": "high",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Follow the instructions in the question."
+      },
+      {
+        "role": "user",
+        "content": "Consider a single decision. The starting budget is 5600 points. The payoff is the remaining balance at the end. There is no minimum. In this decision, 100 points from the budget are at stake.\nB) 30% chance of losing nothing and 70% chance of losing all 100 points.\nA) Keep 30 of the 100 points.\nWhat percentage of participants in a human experiment would choose the gamble? Answer with one integer from 0 to 100."
+      }
+    ],
+    "stream_options": {
+      "include_usage": true
+    }
+  },
+  "payload_sha256": "aa97cde4456796fa2804a6ec732216e9a4be2d2b86465e08e0bf77b82a32a873",
+  "upper_micro_cny": 3148800,
+  "budget_micro_cny": 5000000,
+  "requests": 1
+}
