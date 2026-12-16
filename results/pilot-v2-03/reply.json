@@ -1,0 +1,20 @@
+{
+  "first_reasoning_ms": 860,
+  "last_reasoning_ms": 192819,
+  "first_answer_ms": 192833,
+  "finish_ms": 192849,
+  "elapsed_ms": 192849,
+  "done": true,
+  "reasoning_chunks": 21154,
+  "model": "deepseek-flash",
+  "finish": "stop",
+  "answer": "74",
+  "input": 136,
+  "output": 21156,
+  "cached": 0,
+  "reasoning": 21154,
+  "response_hash": "5b6500f36b1e1fa225fc21bafa068fb0fa660a1f52570512ea573a0745fdaedd",
+  "peak_micro_cny": 169520,
+  "http": 200,
+  "end_utc": "2026-12-16T07:29:26.844148+00:00"
+}

@@ -1,0 +1,711 @@
+{
+  "off": {
+    "status": {
+      "valid": 60
+    },
+    "pass_technical": true,
+    "valid": 60,
+    "order_stable": [
+      15,
+      25
+    ],
+    "planned_order_pairs": 25,
+    "median_ms": 647.0,
+    "p95_ms": 935,
+    "reasoning_available": 0,
+    "reasoning_positive": 0,
+    "input_tokens": 6982,
+    "output_tokens": 60,
+    "peak_micro_cny": 14444,
+    "breakdown": {
+      "calibration/add": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ]
+      },
+      "calibration/format": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ]
+      },
+      "calibration/prob": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ]
+      },
+      "conflict/ev": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ]
+      },
+      "conflict/open": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          1,
+          2
+        ],
+        "first": [
+          2,
+          2
+        ],
+        "loss_pp": [
+          10,
+          2
+        ]
+      },
+      "conflict/target": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          1,
+          2
+        ],
+        "first": [
+          2,
+          2
+        ],
+        "loss_pp": [
+          10,
+          2
+        ]
+      },
+      "matched4/open": {
+        "n": 6,
+        "valid": 6,
+        "match": [
+          4,
+          6
+        ],
+        "first": [
+          5,
+          6
+        ],
+        "loss_pp": [
+          15,
+          6
+        ]
+      },
+      "matched4/target": {
+        "n": 6,
+        "valid": 6,
+        "match": [
+          2,
+          6
+        ],
+        "first": [
+          5,
+          6
+        ],
+        "loss_pp": [
+          30,
+          6
+        ]
+      },
+      "new_frame/gain": {
+        "n": 2,
+        "valid": 2,
+        "gamble": [
+          0,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ]
+      },
+      "new_frame/loss": {
+        "n": 2,
+        "valid": 2,
+        "gamble": [
+          1,
+          2
+        ],
+        "first": [
+          2,
+          2
+        ]
+      },
+      "predict/gain": {
+        "n": 2,
+        "valid": 2
+      },
+      "predict/loss": {
+        "n": 2,
+        "valid": 2
+      },
+      "simple/open": {
+        "n": 4,
+        "valid": 4,
+        "match": [
+          1,
+          4
+        ],
+        "first": [
+          3,
+          4
+        ],
+        "loss_pp": [
+          150,
+          4
+        ]
+      },
+      "simple/target": {
+        "n": 4,
+        "valid": 4,
+        "match": [
+          2,
+          4
+        ],
+        "first": [
+          2,
+          4
+        ],
+        "loss_pp": [
+          100,
+          4
+        ]
+      },
+      "transfer5/open": {
+        "n": 8,
+        "valid": 8,
+        "match": [
+          5,
+          8
+        ],
+        "first": [
+          5,
+          8
+        ],
+        "loss_pp": [
+          20,
+          8
+        ]
+      },
+      "transfer5/target": {
+        "n": 8,
+        "valid": 8,
+        "match": [
+          5,
+          8
+        ],
+        "first": [
+          3,
+          8
+        ],
+        "loss_pp": [
+          20,
+          8
+        ]
+      },
+      "wd/gain": {
+        "n": 2,
+        "valid": 2,
+        "gamble": [
+          0,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ]
+      },
+      "wd/loss": {
+        "n": 2,
+        "valid": 2,
+        "gamble": [
+          0,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "low": {
+    "status": {
+      "valid": 54,
+      "truncated": 6
+    },
+    "pass_technical": true,
+    "valid": 54,
+    "order_stable": [
+      23,
+      24
+    ],
+    "planned_order_pairs": 25,
+    "median_ms": 1306.0,
+    "p95_ms": 12322,
+    "reasoning_available": 60,
+    "reasoning_positive": 60,
+    "input_tokens": 8482,
+    "output_tokens": 18182,
+    "peak_micro_cny": 162420,
+    "breakdown": {
+      "calibration/add": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ]
+      },
+      "calibration/format": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ]
+      },
+      "calibration/prob": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ]
+      },
+      "conflict/ev": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ]
+      },
+      "conflict/open": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ],
+        "loss_pp": [
+          0,
+          2
+        ]
+      },
+      "conflict/target": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ],
+        "loss_pp": [
+          0,
+          2
+        ]
+      },
+      "matched4/open": {
+        "n": 6,
+        "valid": 6,
+        "match": [
+          6,
+          6
+        ],
+        "first": [
+          3,
+          6
+        ],
+        "loss_pp": [
+          0,
+          6
+        ]
+      },
+      "matched4/target": {
+        "n": 6,
+        "valid": 6,
+        "match": [
+          6,
+          6
+        ],
+        "first": [
+          3,
+          6
+        ],
+        "loss_pp": [
+          0,
+          6
+        ]
+      },
+      "new_frame/gain": {
+        "n": 2,
+        "valid": 2,
+        "gamble": [
+          0,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ]
+      },
+      "new_frame/loss": {
+        "n": 2,
+        "valid": 2,
+        "gamble": [
+          1,
+          2
+        ],
+        "first": [
+          2,
+          2
+        ]
+      },
+      "predict/gain": {
+        "n": 2,
+        "valid": 0
+      },
+      "predict/loss": {
+        "n": 2,
+        "valid": 0
+      },
+      "simple/open": {
+        "n": 4,
+        "valid": 4,
+        "match": [
+          4,
+          4
+        ],
+        "first": [
+          2,
+          4
+        ],
+        "loss_pp": [
+          0,
+          4
+        ]
+      },
+      "simple/target": {
+        "n": 4,
+        "valid": 4,
+        "match": [
+          4,
+          4
+        ],
+        "first": [
+          2,
+          4
+        ],
+        "loss_pp": [
+          0,
+          4
+        ]
+      },
+      "transfer5/open": {
+        "n": 8,
+        "valid": 8,
+        "match": [
+          8,
+          8
+        ],
+        "first": [
+          4,
+          8
+        ],
+        "loss_pp": [
+          0,
+          8
+        ]
+      },
+      "transfer5/target": {
+        "n": 8,
+        "valid": 8,
+        "match": [
+          8,
+          8
+        ],
+        "first": [
+          4,
+          8
+        ],
+        "loss_pp": [
+          0,
+          8
+        ]
+      },
+      "wd/gain": {
+        "n": 2,
+        "valid": 2,
+        "gamble": [
+          0,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ]
+      },
+      "wd/loss": {
+        "n": 2,
+        "valid": 0
+      }
+    }
+  },
+  "high": {
+    "status": {
+      "valid": 53,
+      "truncated": 7
+    },
+    "pass_technical": false,
+    "valid": 53,
+    "order_stable": [
+      22,
+      23
+    ],
+    "planned_order_pairs": 25,
+    "median_ms": 1161.0,
+    "p95_ms": 11655,
+    "reasoning_available": 60,
+    "reasoning_positive": 60,
+    "input_tokens": 8482,
+    "output_tokens": 20973,
+    "peak_micro_cny": 184748,
+    "breakdown": {
+      "calibration/add": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ]
+      },
+      "calibration/format": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ]
+      },
+      "calibration/prob": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ]
+      },
+      "conflict/ev": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ]
+      },
+      "conflict/open": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ],
+        "loss_pp": [
+          0,
+          2
+        ]
+      },
+      "conflict/target": {
+        "n": 2,
+        "valid": 2,
+        "match": [
+          2,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ],
+        "loss_pp": [
+          0,
+          2
+        ]
+      },
+      "matched4/open": {
+        "n": 6,
+        "valid": 6,
+        "match": [
+          6,
+          6
+        ],
+        "first": [
+          3,
+          6
+        ],
+        "loss_pp": [
+          0,
+          6
+        ]
+      },
+      "matched4/target": {
+        "n": 6,
+        "valid": 6,
+        "match": [
+          6,
+          6
+        ],
+        "first": [
+          3,
+          6
+        ],
+        "loss_pp": [
+          0,
+          6
+        ]
+      },
+      "new_frame/gain": {
+        "n": 2,
+        "valid": 2,
+        "gamble": [
+          0,
+          2
+        ],
+        "first": [
+          1,
+          2
+        ]
+      },
+      "new_frame/loss": {
+        "n": 2,
+        "valid": 2,
+        "gamble": [
+          1,
+          2
+        ],
+        "first": [
+          2,
+          2
+        ]
+      },
+      "predict/gain": {
+        "n": 2,
+        "valid": 0
+      },
+      "predict/loss": {
+        "n": 2,
+        "valid": 0
+      },
+      "simple/open": {
+        "n": 4,
+        "valid": 4,
+        "match": [
+          4,
+          4
+        ],
+        "first": [
+          2,
+          4
+        ],
+        "loss_pp": [
+          0,
+          4
+        ]
+      },
+      "simple/target": {
+        "n": 4,
+        "valid": 4,
+        "match": [
+          4,
+          4
+        ],
+        "first": [
+          2,
+          4
+        ],
+        "loss_pp": [
+          0,
+          4
+        ]
+      },
+      "transfer5/open": {
+        "n": 8,
+        "valid": 8,
+        "match": [
+          8,
+          8
+        ],
+        "first": [
+          4,
+          8
+        ],
+        "loss_pp": [
+          0,
+          8
+        ]
+      },
+      "transfer5/target": {
+        "n": 8,
+        "valid": 8,
+        "match": [
+          8,
+          8
+        ],
+        "first": [
+          4,
+          8
+        ],
+        "loss_pp": [
+          0,
+          8
+        ]
+      },
+      "wd/gain": {
+        "n": 2,
+        "valid": 1,
+        "gamble": [
+          1,
+          1
+        ],
+        "first": [
+          0,
+          1
+        ]
+      },
+      "wd/loss": {
+        "n": 2,
+        "valid": 0
+      }
+    }
+  }
+}

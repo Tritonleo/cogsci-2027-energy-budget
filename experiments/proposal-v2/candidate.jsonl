@@ -1,0 +1,145 @@
+{"family": "matched4", "split": "main", "x": [6, 4, 5, 5], "y": [7, 1, 8, 4], "values": [22, 34, 46, 58], "balance": 50, "targets": [78, 90, 102], "answers": ["X", "Y", "X"], "label_x": "甲", "id": "draft-001"}
+{"family": "matched4", "split": "main", "x": [8, 1, 9, 2], "y": [6, 7, 3, 4], "values": [23, 41, 59, 77], "balance": 69, "targets": [101, 119, 137], "answers": ["Y", "X", "Y"], "label_x": "甲", "id": "draft-002"}
+{"family": "matched4", "split": "main", "x": [7, 2, 8, 3], "y": [6, 5, 5, 4], "values": [10, 18, 26, 34], "balance": 85, "targets": [99, 107, 115], "answers": ["Y", "X", "Y"], "label_x": "乙", "id": "draft-003"}
+{"family": "matched4", "split": "main", "x": [6, 7, 4, 3], "y": [8, 1, 10, 1], "values": [24, 32, 40, 48], "balance": 57, "targets": [85, 93, 101], "answers": ["X", "Y", "X"], "label_x": "乙", "id": "draft-004"}
+{"family": "matched4", "split": "main", "x": [7, 5, 6, 2], "y": [8, 2, 9, 1], "values": [12, 40, 68, 96], "balance": 107, "targets": [133, 161, 189], "answers": ["X", "Y", "X"], "label_x": "乙", "id": "draft-005"}
+{"family": "matched4", "split": "main", "x": [7, 1, 9, 3], "y": [5, 7, 3, 5], "values": [8, 16, 24, 32], "balance": 107, "targets": [119, 127, 135], "answers": ["Y", "X", "Y"], "label_x": "乙", "id": "draft-006"}
+{"family": "matched4", "split": "main", "x": [6, 3, 7, 4], "y": [5, 6, 4, 5], "values": [16, 42, 68, 94], "balance": 103, "targets": [132, 158, 184], "answers": ["Y", "X", "Y"], "label_x": "甲", "id": "draft-007"}
+{"family": "matched4", "split": "main", "x": [5, 7, 4, 4], "y": [7, 1, 10, 2], "values": [17, 29, 41, 53], "balance": 71, "targets": [94, 106, 118], "answers": ["X", "Y", "X"], "label_x": "甲", "id": "draft-008"}
+{"family": "matched4", "split": "main", "x": [6, 7, 5, 2], "y": [7, 4, 8, 1], "values": [10, 38, 66, 94], "balance": 71, "targets": [95, 123, 151], "answers": ["X", "Y", "X"], "label_x": "甲", "id": "draft-009"}
+{"family": "matched4", "split": "main", "x": [7, 1, 11, 1], "y": [5, 7, 5, 3], "values": [15, 43, 71, 99], "balance": 106, "targets": [135, 163, 191], "answers": ["Y", "X", "Y"], "label_x": "甲", "id": "draft-010"}
+{"family": "matched4", "split": "main", "x": [6, 3, 8, 3], "y": [5, 6, 5, 4], "values": [9, 29, 49, 69], "balance": 69, "targets": [88, 108, 128], "answers": ["Y", "X", "Y"], "label_x": "乙", "id": "draft-011"}
+{"family": "matched4", "split": "main", "x": [5, 8, 3, 4], "y": [7, 2, 9, 2], "values": [21, 37, 53, 69], "balance": 72, "targets": [101, 117, 133], "answers": ["X", "Y", "X"], "label_x": "乙", "id": "draft-012"}
+{"family": "matched4", "split": "main", "x": [2, 9, 1, 8], "y": [3, 6, 4, 7], "values": [6, 32, 58, 84], "balance": 86, "targets": [105, 131, 157], "answers": ["X", "Y", "X"], "label_x": "乙", "id": "draft-013"}
+{"family": "matched4", "split": "main", "x": [5, 2, 12, 1], "y": [2, 11, 3, 4], "values": [14, 36, 58, 80], "balance": 102, "targets": [127, 149, 171], "answers": ["Y", "X", "Y"], "label_x": "乙", "id": "draft-014"}
+{"family": "matched4", "split": "main", "x": [2, 6, 5, 7], "y": [1, 9, 2, 8], "values": [21, 39, 57, 75], "balance": 63, "targets": [93, 111, 129], "answers": ["Y", "X", "Y"], "label_x": "甲", "id": "draft-015"}
+{"family": "matched4", "split": "main", "x": [4, 8, 4, 4], "y": [6, 2, 10, 2], "values": [22, 40, 58, 76], "balance": 56, "targets": [87, 105, 123], "answers": ["X", "Y", "X"], "label_x": "甲", "id": "draft-016"}
+{"family": "matched4", "split": "pilot", "x": [3, 8, 2, 7], "y": [4, 5, 5, 6], "values": [5, 29, 53, 77], "balance": 94, "targets": [111, 135, 159], "answers": ["X", "Y", "X"], "label_x": "甲", "id": "draft-017"}
+{"family": "matched4", "split": "reserve", "x": [6, 1, 11, 2], "y": [3, 10, 2, 5], "values": [18, 36, 54, 72], "balance": 41, "targets": [68, 86, 104], "answers": ["Y", "X", "Y"], "label_x": "甲", "id": "draft-018"}
+{"family": "control4", "split": "main", "x": [5, 5, 6, 4], "y": [8, 1, 5, 6], "values": [14, 26, 38, 50], "balance": 87, "targets": [107, 119, 131], "answers": ["X", "Y", "Y"], "label_x": "甲", "id": "draft-019"}
+{"family": "control4", "split": "main", "x": [9, 1, 6, 4], "y": [4, 8, 7, 1], "values": [18, 42, 66, 90], "balance": 88, "targets": [118, 142, 166], "answers": ["Y", "X", "X"], "label_x": "甲", "id": "draft-020"}
+{"family": "control4", "split": "main", "x": [2, 7, 1, 10], "y": [1, 6, 6, 7], "values": [21, 37, 53, 69], "balance": 57, "targets": [86, 102, 118], "answers": ["Y", "Y", "X"], "label_x": "乙", "id": "draft-021"}
+{"family": "control4", "split": "main", "x": [7, 10, 2, 1], "y": [12, 2, 3, 3], "values": [6, 28, 50, 72], "balance": 72, "targets": [89, 111, 133], "answers": ["X", "Y", "Y"], "label_x": "乙", "id": "draft-022"}
+{"family": "control4", "split": "main", "x": [4, 7, 8, 1], "y": [9, 1, 5, 5], "values": [8, 38, 68, 98], "balance": 89, "targets": [112, 142, 172], "answers": ["X", "Y", "Y"], "label_x": "乙", "id": "draft-023"}
+{"family": "control4", "split": "main", "x": [10, 1, 5, 4], "y": [5, 8, 6, 1], "values": [3, 27, 51, 75], "balance": 71, "targets": [86, 110, 134], "answers": ["Y", "X", "X"], "label_x": "乙", "id": "draft-024"}
+{"family": "control4", "split": "main", "x": [3, 9, 1, 7], "y": [2, 8, 6, 4], "values": [16, 30, 44, 58], "balance": 94, "targets": [117, 131, 145], "answers": ["Y", "Y", "X"], "label_x": "甲", "id": "draft-025"}
+{"family": "control4", "split": "main", "x": [8, 9, 1, 2], "y": [13, 1, 2, 4], "values": [5, 17, 29, 41], "balance": 78, "targets": [89, 101, 113], "answers": ["X", "Y", "Y"], "label_x": "甲", "id": "draft-026"}
+{"family": "control4", "split": "main", "x": [6, 6, 7, 1], "y": [9, 2, 6, 3], "values": [15, 37, 59, 81], "balance": 65, "targets": [91, 113, 135], "answers": ["X", "Y", "Y"], "label_x": "甲", "id": "draft-027"}
+{"family": "control4", "split": "main", "x": [10, 1, 4, 5], "y": [4, 9, 6, 1], "values": [16, 42, 68, 94], "balance": 80, "targets": [109, 135, 161], "answers": ["Y", "X", "X"], "label_x": "甲", "id": "draft-028"}
+{"family": "control4", "split": "main", "x": [9, 3, 1, 7], "y": [8, 2, 6, 4], "values": [16, 36, 56, 76], "balance": 106, "targets": [132, 152, 172], "answers": ["Y", "Y", "X"], "label_x": "乙", "id": "draft-029"}
+{"family": "control4", "split": "main", "x": [6, 9, 2, 3], "y": [11, 1, 3, 5], "values": [3, 31, 59, 87], "balance": 59, "targets": [76, 104, 132], "answers": ["X", "Y", "Y"], "label_x": "乙", "id": "draft-030"}
+{"family": "control4", "split": "main", "x": [6, 5, 8, 1], "y": [9, 1, 7, 3], "values": [8, 38, 68, 98], "balance": 60, "targets": [83, 113, 143], "answers": ["X", "Y", "Y"], "label_x": "乙", "id": "draft-031"}
+{"family": "control4", "split": "main", "x": [11, 1, 4, 4], "y": [6, 8, 5, 1], "values": [10, 34, 58, 82], "balance": 86, "targets": [108, 132, 156], "answers": ["Y", "X", "X"], "label_x": "乙", "id": "draft-032"}
+{"family": "control4", "split": "main", "x": [9, 2, 1, 8], "y": [8, 1, 6, 5], "values": [16, 28, 40, 52], "balance": 65, "targets": [87, 99, 111], "answers": ["Y", "Y", "X"], "label_x": "甲", "id": "draft-033"}
+{"family": "control4", "split": "main", "x": [7, 10, 1, 2], "y": [12, 2, 2, 4], "values": [20, 42, 64, 86], "balance": 97, "targets": [128, 150, 172], "answers": ["X", "Y", "Y"], "label_x": "甲", "id": "draft-034"}
+{"family": "control4", "split": "reserve", "x": [1, 9, 6, 4], "y": [2, 10, 1, 7], "values": [24, 34, 44, 54], "balance": 69, "targets": [98, 108, 118], "answers": ["X", "X", "Y"], "label_x": "甲", "id": "draft-035"}
+{"family": "control4", "split": "reserve", "x": [12, 1, 3, 4], "y": [7, 8, 4, 1], "values": [19, 43, 67, 91], "balance": 83, "targets": [114, 138, 162], "answers": ["Y", "X", "X"], "label_x": "甲", "id": "draft-036"}
+{"family": "transfer5", "split": "main", "x": [4, 4, 5, 3, 4], "y": [6, 1, 2, 10, 1], "values": [21, 47, 73, 99, 125], "balance": 47, "targets": [81, 107, 133, 159], "answers": ["X", "Y", "Y", "X"], "label_x": "甲", "id": "draft-037"}
+{"family": "transfer5", "split": "main", "x": [7, 1, 1, 10, 1], "y": [4, 6, 4, 1, 5], "values": [7, 21, 35, 49, 63], "balance": 90, "targets": [104, 118, 132, 146], "answers": ["Y", "X", "X", "Y"], "label_x": "甲", "id": "draft-038"}
+{"family": "transfer5", "split": "main", "x": [2, 3, 1, 13, 1], "y": [1, 2, 10, 2, 5], "values": [10, 34, 58, 82, 106], "balance": 82, "targets": [104, 128, 152, 176], "answers": ["Y", "Y", "X", "Y"], "label_x": "乙", "id": "draft-039"}
+{"family": "transfer5", "split": "main", "x": [1, 7, 1, 8, 3], "y": [2, 2, 10, 1, 5], "values": [3, 23, 43, 63, 83], "balance": 71, "targets": [84, 104, 124, 144], "answers": ["X", "Y", "X", "Y"], "label_x": "乙", "id": "draft-040"}
+{"family": "transfer5", "split": "main", "x": [5, 4, 6, 1, 4], "y": [7, 1, 3, 8, 1], "values": [24, 52, 80, 108, 136], "balance": 89, "targets": [127, 155, 183, 211], "answers": ["X", "Y", "Y", "X"], "label_x": "乙", "id": "draft-041"}
+{"family": "transfer5", "split": "main", "x": [6, 1, 1, 11, 1], "y": [3, 6, 4, 2, 5], "values": [22, 40, 58, 76, 94], "balance": 72, "targets": [103, 121, 139, 157], "answers": ["Y", "X", "X", "Y"], "label_x": "乙", "id": "draft-042"}
+{"family": "transfer5", "split": "main", "x": [3, 2, 1, 12, 2], "y": [2, 1, 10, 1, 6], "values": [24, 48, 72, 96, 120], "balance": 87, "targets": [123, 147, 171, 195], "answers": ["Y", "Y", "X", "Y"], "label_x": "甲", "id": "draft-043"}
+{"family": "transfer5", "split": "main", "x": [1, 6, 2, 8, 3], "y": [2, 1, 11, 1, 5], "values": [6, 28, 50, 72, 94], "balance": 68, "targets": [85, 107, 129, 151], "answers": ["X", "Y", "X", "Y"], "label_x": "甲", "id": "draft-044"}
+{"family": "transfer5", "split": "main", "x": [5, 6, 4, 1, 4], "y": [7, 3, 1, 8, 1], "values": [18, 42, 66, 90, 114], "balance": 41, "targets": [71, 95, 119, 143], "answers": ["X", "Y", "Y", "X"], "label_x": "甲", "id": "draft-045"}
+{"family": "transfer5", "split": "main", "x": [4, 1, 4, 10, 1], "y": [1, 6, 7, 1, 5], "values": [13, 43, 73, 103, 133], "balance": 85, "targets": [113, 143, 173, 203], "answers": ["Y", "X", "X", "Y"], "label_x": "甲", "id": "draft-046"}
+{"family": "transfer5", "split": "main", "x": [4, 2, 1, 12, 1], "y": [3, 1, 10, 1, 5], "values": [23, 53, 83, 113, 143], "balance": 67, "targets": [105, 135, 165, 195], "answers": ["Y", "Y", "X", "Y"], "label_x": "乙", "id": "draft-047"}
+{"family": "transfer5", "split": "main", "x": [1, 6, 2, 10, 1], "y": [2, 1, 11, 3, 3], "values": [24, 34, 44, 54, 64], "balance": 66, "targets": [95, 105, 115, 125], "answers": ["X", "Y", "X", "Y"], "label_x": "乙", "id": "draft-048"}
+{"family": "transfer5", "split": "main", "x": [4, 5, 4, 3, 4], "y": [6, 2, 1, 10, 1], "values": [7, 27, 47, 67, 87], "balance": 90, "targets": [107, 127, 147, 167], "answers": ["X", "Y", "Y", "X"], "label_x": "乙", "id": "draft-049"}
+{"family": "transfer5", "split": "main", "x": [4, 1, 1, 13, 1], "y": [1, 6, 4, 4, 5], "values": [14, 30, 46, 62, 78], "balance": 88, "targets": [110, 126, 142, 158], "answers": ["Y", "X", "X", "Y"], "label_x": "乙", "id": "draft-050"}
+{"family": "transfer5", "split": "main", "x": [2, 2, 1, 14, 1], "y": [1, 1, 10, 3, 5], "values": [4, 34, 64, 94, 124], "balance": 99, "targets": [118, 148, 178, 208], "answers": ["Y", "Y", "X", "Y"], "label_x": "甲", "id": "draft-051"}
+{"family": "transfer5", "split": "main", "x": [2, 6, 2, 8, 2], "y": [3, 1, 11, 1, 4], "values": [8, 18, 28, 38, 48], "balance": 66, "targets": [79, 89, 99, 109], "answers": ["X", "Y", "X", "Y"], "label_x": "甲", "id": "draft-052"}
+{"family": "transfer5", "split": "pilot", "x": [3, 4, 5, 4, 4], "y": [5, 1, 2, 11, 1], "values": [24, 52, 80, 108, 136], "balance": 48, "targets": [86, 114, 142, 170], "answers": ["X", "Y", "Y", "X"], "label_x": "甲", "id": "draft-053"}
+{"family": "transfer5", "split": "reserve", "x": [5, 1, 1, 12, 1], "y": [2, 6, 4, 3, 5], "values": [5, 29, 53, 77, 101], "balance": 67, "targets": [84, 108, 132, 156], "answers": ["Y", "X", "X", "Y"], "label_x": "甲", "id": "draft-054"}
+{"family": "simple", "split": "main", "gain": 28, "low": 6, "high": 50, "balances": [45, 77], "target": 89, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-055"}
+{"family": "simple", "split": "main", "gain": 38, "low": 28, "high": 48, "balances": [71, 79], "target": 113, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-056"}
+{"family": "simple", "split": "main", "gain": 56, "low": 45, "high": 67, "balances": [73, 81], "target": 133, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-057"}
+{"family": "simple", "split": "main", "gain": 47, "low": 35, "high": 59, "balances": [99, 109], "target": 151, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-058"}
+{"family": "simple", "split": "main", "gain": 54, "low": 29, "high": 79, "balances": [70, 100], "target": 139, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-059"}
+{"family": "simple", "split": "main", "gain": 32, "low": 16, "high": 48, "balances": [56, 70], "target": 95, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-060"}
+{"family": "simple", "split": "main", "gain": 49, "low": 36, "high": 62, "balances": [87, 91], "target": 138, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-061"}
+{"family": "simple", "split": "main", "gain": 33, "low": 21, "high": 45, "balances": [83, 99], "target": 124, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-062"}
+{"family": "simple", "split": "main", "gain": 33, "low": 16, "high": 50, "balances": [101, 107], "target": 137, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-063"}
+{"family": "simple", "split": "main", "gain": 43, "low": 19, "high": 67, "balances": [70, 104], "target": 130, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-064"}
+{"family": "simple", "split": "main", "gain": 57, "low": 32, "high": 82, "balances": [40, 76], "target": 115, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-065"}
+{"family": "simple", "split": "main", "gain": 59, "low": 38, "high": 80, "balances": [44, 72], "target": 117, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-066"}
+{"family": "simple", "split": "main", "gain": 50, "low": 27, "high": 73, "balances": [41, 85], "target": 113, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-067"}
+{"family": "simple", "split": "main", "gain": 51, "low": 38, "high": 64, "balances": [92, 108], "target": 151, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-068"}
+{"family": "simple", "split": "main", "gain": 51, "low": 29, "high": 73, "balances": [89, 111], "target": 151, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-069"}
+{"family": "simple", "split": "main", "gain": 47, "low": 29, "high": 65, "balances": [80, 94], "target": 134, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-070"}
+{"family": "simple", "split": "main", "gain": 41, "low": 16, "high": 66, "balances": [89, 133], "target": 152, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-071"}
+{"family": "simple", "split": "main", "gain": 34, "low": 16, "high": 52, "balances": [46, 70], "target": 92, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-072"}
+{"family": "simple", "split": "main", "gain": 40, "low": 24, "high": 56, "balances": [108, 120], "target": 154, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-073"}
+{"family": "simple", "split": "main", "gain": 50, "low": 29, "high": 71, "balances": [55, 87], "target": 121, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-074"}
+{"family": "simple", "split": "main", "gain": 35, "low": 21, "high": 49, "balances": [74, 84], "target": 114, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-075"}
+{"family": "simple", "split": "main", "gain": 58, "low": 39, "high": 77, "balances": [75, 85], "target": 138, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-076"}
+{"family": "simple", "split": "main", "gain": 34, "low": 15, "high": 53, "balances": [101, 117], "target": 143, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-077"}
+{"family": "simple", "split": "main", "gain": 27, "low": 10, "high": 44, "balances": [66, 90], "target": 105, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-078"}
+{"family": "simple", "split": "main", "gain": 37, "low": 13, "high": 61, "balances": [48, 84], "target": 103, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-079"}
+{"family": "simple", "split": "main", "gain": 56, "low": 32, "high": 80, "balances": [70, 94], "target": 138, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-080"}
+{"family": "simple", "split": "main", "gain": 52, "low": 42, "high": 62, "balances": [96, 104], "target": 152, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-081"}
+{"family": "simple", "split": "main", "gain": 41, "low": 20, "high": 62, "balances": [52, 78], "target": 106, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-082"}
+{"family": "simple", "split": "main", "gain": 50, "low": 39, "high": 61, "balances": [54, 60], "target": 107, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-083"}
+{"family": "simple", "split": "main", "gain": 31, "low": 6, "high": 56, "balances": [76, 102], "target": 120, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-084"}
+{"family": "simple", "split": "main", "gain": 45, "low": 33, "high": 57, "balances": [78, 88], "target": 128, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-085"}
+{"family": "simple", "split": "main", "gain": 32, "low": 15, "high": 49, "balances": [70, 102], "target": 118, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-086"}
+{"family": "simple", "split": "main", "gain": 55, "low": 45, "high": 65, "balances": [58, 62], "target": 115, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-087"}
+{"family": "simple", "split": "main", "gain": 33, "low": 15, "high": 51, "balances": [74, 100], "target": 120, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-088"}
+{"family": "simple", "split": "main", "gain": 57, "low": 36, "high": 78, "balances": [66, 102], "target": 141, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-089"}
+{"family": "simple", "split": "main", "gain": 59, "low": 40, "high": 78, "balances": [108, 122], "target": 174, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-090"}
+{"family": "simple", "split": "main", "gain": 32, "low": 7, "high": 57, "balances": [64, 78], "target": 103, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-091"}
+{"family": "simple", "split": "main", "gain": 46, "low": 36, "high": 56, "balances": [68, 82], "target": 121, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-092"}
+{"family": "simple", "split": "main", "gain": 27, "low": 11, "high": 43, "balances": [83, 113], "target": 125, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-093"}
+{"family": "simple", "split": "main", "gain": 43, "low": 24, "high": 62, "balances": [63, 73], "target": 111, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-094"}
+{"family": "simple", "split": "main", "gain": 48, "low": 30, "high": 66, "balances": [87, 101], "target": 142, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-095"}
+{"family": "simple", "split": "main", "gain": 30, "low": 15, "high": 45, "balances": [53, 59], "target": 86, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-096"}
+{"family": "simple", "split": "main", "gain": 34, "low": 10, "high": 58, "balances": [84, 104], "target": 128, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-097"}
+{"family": "simple", "split": "main", "gain": 44, "low": 33, "high": 55, "balances": [53, 71], "target": 106, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-098"}
+{"family": "simple", "split": "main", "gain": 37, "low": 14, "high": 60, "balances": [112, 120], "target": 153, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-099"}
+{"family": "simple", "split": "main", "gain": 35, "low": 19, "high": 51, "balances": [63, 93], "target": 113, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-100"}
+{"family": "simple", "split": "main", "gain": 52, "low": 40, "high": 64, "balances": [90, 102], "target": 148, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-101"}
+{"family": "simple", "split": "main", "gain": 48, "low": 37, "high": 59, "balances": [48, 62], "target": 103, "answers": ["variable", "sure"], "label_sure": "乙", "id": "draft-102"}
+{"family": "simple", "split": "pilot", "gain": 54, "low": 38, "high": 70, "balances": [63, 79], "target": 125, "answers": ["variable", "sure"], "label_sure": "甲", "id": "draft-103"}
+{"family": "conflict", "split": "main", "values": [11, 37, 63, 89], "x": [3, 2, 14, 1], "y": [9, 1, 2, 8], "balance": 69, "target": 145, "answers": {"ev": "X", "threshold": "Y"}, "label_x": "甲", "id": "draft-104"}
+{"family": "conflict", "split": "main", "values": [6, 22, 38, 54], "x": [1, 13, 2, 4], "y": [4, 2, 11, 3], "balance": 94, "target": 108, "answers": {"ev": "Y", "threshold": "X"}, "label_x": "甲", "id": "draft-105"}
+{"family": "conflict", "split": "main", "values": [22, 52, 82, 112], "x": [2, 3, 14, 1], "y": [8, 3, 6, 3], "balance": 94, "target": 191, "answers": {"ev": "X", "threshold": "Y"}, "label_x": "乙", "id": "draft-106"}
+{"family": "conflict", "split": "main", "values": [25, 39, 53, 67], "x": [4, 10, 1, 5], "y": [6, 4, 1, 9], "balance": 37, "target": 69, "answers": {"ev": "Y", "threshold": "X"}, "label_x": "乙", "id": "draft-107"}
+{"family": "conflict", "split": "main", "values": [21, 35, 49, 63], "x": [3, 6, 2, 9], "y": [1, 11, 4, 4], "balance": 79, "target": 107, "answers": {"ev": "X", "threshold": "Y"}, "label_x": "甲", "id": "draft-108"}
+{"family": "conflict", "split": "main", "values": [20, 42, 64, 86], "x": [8, 3, 2, 7], "y": [4, 6, 5, 5], "balance": 54, "target": 129, "answers": {"ev": "Y", "threshold": "X"}, "label_x": "甲", "id": "draft-109"}
+{"family": "conflict", "split": "main", "values": [6, 26, 46, 66], "x": [2, 1, 16, 1], "y": [14, 2, 1, 3], "balance": 69, "target": 125, "answers": {"ev": "X", "threshold": "Y"}, "label_x": "乙", "id": "draft-110"}
+{"family": "conflict", "split": "main", "values": [19, 47, 75, 103], "x": [5, 3, 5, 7], "y": [3, 2, 10, 5], "balance": 63, "target": 152, "answers": {"ev": "Y", "threshold": "X"}, "label_x": "乙", "id": "draft-111"}
+{"family": "conflict", "split": "main", "values": [17, 45, 73, 101], "x": [2, 5, 9, 4], "y": [9, 4, 1, 6], "balance": 93, "target": 180, "answers": {"ev": "X", "threshold": "Y"}, "label_x": "甲", "id": "draft-112"}
+{"family": "conflict", "split": "main", "values": [23, 51, 79, 107], "x": [1, 11, 5, 3], "y": [4, 4, 5, 7], "balance": 34, "target": 71, "answers": {"ev": "Y", "threshold": "X"}, "label_x": "甲", "id": "draft-113"}
+{"family": "conflict", "split": "main", "values": [25, 43, 61, 79], "x": [1, 16, 1, 2], "y": [10, 1, 7, 2], "balance": 45, "target": 97, "answers": {"ev": "X", "threshold": "Y"}, "label_x": "乙", "id": "draft-114"}
+{"family": "conflict", "split": "main", "values": [19, 31, 43, 55], "x": [4, 5, 6, 5], "y": [2, 4, 11, 3], "balance": 43, "target": 92, "answers": {"ev": "Y", "threshold": "X"}, "label_x": "乙", "id": "draft-115"}
+{"family": "conflict", "split": "main", "values": [22, 36, 50, 64], "x": [5, 5, 7, 3], "y": [10, 2, 2, 6], "balance": 70, "target": 127, "answers": {"ev": "X", "threshold": "Y"}, "label_x": "甲", "id": "draft-116"}
+{"family": "conflict", "split": "main", "values": [9, 35, 61, 87], "x": [4, 1, 12, 3], "y": [3, 4, 3, 10], "balance": 49, "target": 97, "answers": {"ev": "Y", "threshold": "X"}, "label_x": "甲", "id": "draft-117"}
+{"family": "conflict", "split": "main", "values": [6, 26, 46, 66], "x": [1, 5, 13, 1], "y": [13, 2, 1, 4], "balance": 61, "target": 117, "answers": {"ev": "X", "threshold": "Y"}, "label_x": "乙", "id": "draft-118"}
+{"family": "conflict", "split": "main", "values": [15, 39, 63, 87], "x": [2, 13, 4, 1], "y": [7, 2, 3, 8], "balance": 42, "target": 69, "answers": {"ev": "Y", "threshold": "X"}, "label_x": "乙", "id": "draft-119"}
+{"family": "conflict", "split": "pilot", "values": [22, 52, 82, 112], "x": [1, 6, 9, 4], "y": [3, 9, 2, 6], "balance": 105, "target": 202, "answers": {"ev": "X", "threshold": "Y"}, "label_x": "甲", "id": "draft-120"}
+{"family": "frame", "split": "main", "pot": 90, "percent": 40, "keep": 36, "lose": 54, "label_sure": "甲", "id": "draft-121"}
+{"family": "frame", "split": "main", "pot": 115, "percent": 80, "keep": 92, "lose": 23, "label_sure": "乙", "id": "draft-122"}
+{"family": "frame", "split": "main", "pot": 55, "percent": 40, "keep": 22, "lose": 33, "label_sure": "甲", "id": "draft-123"}
+{"family": "frame", "split": "main", "pot": 90, "percent": 80, "keep": 72, "lose": 18, "label_sure": "乙", "id": "draft-124"}
+{"family": "frame", "split": "main", "pot": 70, "percent": 40, "keep": 28, "lose": 42, "label_sure": "甲", "id": "draft-125"}
+{"family": "frame", "split": "main", "pot": 100, "percent": 80, "keep": 80, "lose": 20, "label_sure": "乙", "id": "draft-126"}
+{"family": "frame", "split": "main", "pot": 140, "percent": 60, "keep": 84, "lose": 56, "label_sure": "甲", "id": "draft-127"}
+{"family": "frame", "split": "main", "pot": 75, "percent": 80, "keep": 60, "lose": 15, "label_sure": "乙", "id": "draft-128"}
+{"family": "frame", "split": "main", "pot": 85, "percent": 40, "keep": 34, "lose": 51, "label_sure": "甲", "id": "draft-129"}
+{"family": "frame", "split": "main", "pot": 70, "percent": 20, "keep": 14, "lose": 56, "label_sure": "乙", "id": "draft-130"}
+{"family": "frame", "split": "main", "pot": 150, "percent": 60, "keep": 90, "lose": 60, "label_sure": "甲", "id": "draft-131"}
+{"family": "frame", "split": "main", "pot": 145, "percent": 60, "keep": 87, "lose": 58, "label_sure": "乙", "id": "draft-132"}
+{"family": "frame", "split": "main", "pot": 75, "percent": 20, "keep": 15, "lose": 60, "label_sure": "甲", "id": "draft-133"}
+{"family": "frame", "split": "main", "pot": 90, "percent": 20, "keep": 18, "lose": 72, "label_sure": "乙", "id": "draft-134"}
+{"family": "frame", "split": "main", "pot": 145, "percent": 80, "keep": 116, "lose": 29, "label_sure": "甲", "id": "draft-135"}
+{"family": "frame", "split": "main", "pot": 140, "percent": 80, "keep": 112, "lose": 28, "label_sure": "乙", "id": "draft-136"}
+{"family": "frame", "split": "main", "pot": 115, "percent": 40, "keep": 46, "lose": 69, "label_sure": "甲", "id": "draft-137"}
+{"family": "frame", "split": "main", "pot": 95, "percent": 60, "keep": 57, "lose": 38, "label_sure": "乙", "id": "draft-138"}
+{"family": "frame", "split": "main", "pot": 100, "percent": 40, "keep": 40, "lose": 60, "label_sure": "甲", "id": "draft-139"}
+{"family": "frame", "split": "main", "pot": 50, "percent": 20, "keep": 10, "lose": 40, "label_sure": "乙", "id": "draft-140"}
+{"family": "frame", "split": "main", "pot": 100, "percent": 60, "keep": 60, "lose": 40, "label_sure": "甲", "id": "draft-141"}
+{"family": "frame", "split": "main", "pot": 65, "percent": 40, "keep": 26, "lose": 39, "label_sure": "乙", "id": "draft-142"}
+{"family": "frame", "split": "main", "pot": 95, "percent": 80, "keep": 76, "lose": 19, "label_sure": "甲", "id": "draft-143"}
+{"family": "frame", "split": "main", "pot": 135, "percent": 20, "keep": 27, "lose": 108, "label_sure": "乙", "id": "draft-144"}
+{"family": "frame", "split": "pilot", "pot": 140, "percent": 20, "keep": 28, "lose": 112, "label_sure": "甲", "id": "draft-145"}

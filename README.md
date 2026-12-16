@@ -1,5 +1,9 @@
 # CogSci 2027 · 能量预算与风险选择
 
+**合并复核**　[思考更久，能更准确地预测人群如何变化吗？](reports/dsf-human-01-audit/README.md) 共同四题中，低到高思考的比例预测误差下降，改选次数未减少。高胜率与低胜率题的人类冒险率相差 21.30 个百分点，高思考仅预测相差 1.50 个百分点。下一步先区分比较方向与数值估计，未新增付费采集。
+
+**最新试验 · [DS-F 自选和预测人类](reports/dsf-human-01/README.md)**　160 次已归档，零截断，157 条格式有效。共同四题上，高思考比低思考预测人类比例更准，但只换框架就改选的次数从 6/8 增至 7/8。逐题方向与总体平均给出不同印象。[英文原题、模型回答与人类数据](reports/dsf-human-01/questions.md) · [CSV](reports/dsf-human-01/items.csv) · [事前方案](experiments/dsf-human-01/README.md)
+
 **本轮结果**　[Caraco 经典预算任务的六配置报告](reports/caraco-01/README.md)已完成。6 × 112 条均已归档。给出结算总量后，六配置共 96/96 次判断正确。只有 Flash 低强度思考在两个情境中都随储备与门槛稳定反转。32B 的固定项加法全对，22 对完整的储备比较、13 对完整的门槛比较均未改选。14B 主选择全部不合格式。保留事后格式复核和待讨论的机制假设，未启动下一轮。
 
 [逐题数据](reports/caraco-01/items.csv) · [所有配对](reports/caraco-01/pairs.csv) · [事前判分](reports/caraco-01/summary.csv) · [事后复核](reports/caraco-01/exploratory_summary.csv) · [原始回答](results/caraco-01/) · [执行冻结](docs/caraco_01.md)
