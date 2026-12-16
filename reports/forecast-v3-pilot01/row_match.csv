@@ -1,0 +1,17 @@
+seq,id,arm,x,other_x,delta,same,complement,actual,match,all_matching_x
+6,F1-risk,low,35,65,12.0,62.0,80.0,62,same,35
+7,F4-number,high,65,35,-10.0,45.0,39.0,39,complement,35
+9,F2-risk,high,35,65,12.0,48.0,66.0,48,same,35
+11,F4-number,low,65,35,-10.0,45.0,39.0,39,complement,35
+14,F3-number,high,65,35,-10.0,57.0,27.0,27,complement,20 or 35
+15,F3-number,low,65,35,-10.0,57.0,27.0,27,complement,20 or 35
+16,F4-risk,low,65,35,-10.0,45.0,39.0,45,same,65
+17,F1-number,high,35,65,12.0,62.0,80.0,80,complement,65
+20,F3-risk,high,65,35,-10.0,57.0,27.0,27,complement,20 or 35
+21,F3-risk,low,65,35,-10.0,57.0,27.0,27,complement,20 or 35
+22,F2-number,low,35,65,12.0,48.0,66.0,66,complement,65
+24,F2-number,high,35,65,12.0,48.0,66.0,66,complement,65
+25,F1-number,low,35,65,12.0,62.0,80.0,62,same,35
+27,F2-risk,low,35,65,12.0,48.0,66.0,48,same,35
+28,F1-risk,high,35,65,12.0,62.0,80.0,80,complement,65
+30,F4-risk,high,65,35,-10.0,45.0,39.0,45,same,65

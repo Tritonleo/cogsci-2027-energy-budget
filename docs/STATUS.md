@@ -1,5 +1,11 @@
 # 进度与决策记录
 
+## 2026-12-16 · v3 技术试点 01 完成，正式采集暂缓
+
+从 f78772a 分出 pilot/forecast-v3-01。[事前规则](../experiments/forecast-v3-pilot01/README.md)和英文材料在 75c3961 固定，原始记录在 7cae572 独立提交。独立复核请求与评分后，32/32 正常结束，16/16 检查正确。16 次自由估计里有 6 次吻合按所问行平移，10 次吻合按互补行平移，后者有 4 次还能由其他行导出。换行是事后解释。按实际用量估算约 0.744932 元，保守高峰估算 1.489864 元。本次 5 元授权结束。临时授权的凭据轮换未确认。正式实验暂停，先审议[换序与等义描述对照](../reports/forecast-v3-pilot01/next.md)，未再调用。
+
+[完整报告](../reports/forecast-v3-pilot01/README.md) · [原题与回答](../reports/forecast-v3-pilot01/questions.md) · [有趣发现 20](interesting_findings.md)
+
 ## 2026-12-16 · v3 竞争模型与实验重设计，未采集
 
 [离线报告](../reports/forecast-v3/README.md) · [新提案](protocol_v3_proposal.md) · [相邻工作](forecast_v3_literature.md) · [研究范式](../AGENTS.md) · [有趣发现 19](interesting_findings.md)
