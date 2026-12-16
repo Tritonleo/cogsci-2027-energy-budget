@@ -1,6 +1,8 @@
 # CogSci 2027 · 能量预算与风险选择
 
-**合并复核**　[思考更久，能更准确地预测人群如何变化吗？](reports/dsf-human-01-audit/README.md) 共同四题中，低到高思考的比例预测误差下降，改选次数未减少。高胜率与低胜率题的人类冒险率相差 21.30 个百分点，高思考仅预测相差 1.50 个百分点。下一步先区分比较方向与数值估计，未新增付费采集。
+**v3 提案 · [预测他人时，模型怎么用群体均值和逐题差异？](docs/protocol_v3_proposal.md)**　[人类数据和三个竞争模型](reports/forecast-v3/README.md)显示四档曲线不足以锁定策略。原定八对比较被简单规则全部答对，暂撤。新方案比较风险预测与相同数字的表格任务，尚未采集。[文献与贡献](docs/forecast_v3_literature.md) · [研究范式](AGENTS.md) · [有趣发现 19](docs/interesting_findings.md)
+
+**合并复核**　[思考更久，能更准确地预测人群如何变化吗？](reports/dsf-human-01-audit/README.md) 共同四题中，低到高思考的比例预测误差下降，改选次数未减少。高胜率与低胜率题的人类冒险率相差 21.30 个百分点，高思考仅预测相差 1.50 个百分点。原比较计划已由 v3 离线复核更新。
 
 **最新试验 · [DS-F 自选和预测人类](reports/dsf-human-01/README.md)**　160 次已归档，零截断，157 条格式有效。共同四题上，高思考比低思考预测人类比例更准，但只换框架就改选的次数从 6/8 增至 7/8。逐题方向与总体平均给出不同印象。[英文原题、模型回答与人类数据](reports/dsf-human-01/questions.md) · [CSV](reports/dsf-human-01/items.csv) · [事前方案](experiments/dsf-human-01/README.md)
 
