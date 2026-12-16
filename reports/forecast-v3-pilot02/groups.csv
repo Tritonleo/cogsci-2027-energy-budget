@@ -1,0 +1,9 @@
+domain,wording,arm,A_original,A_swapped,B_original,B_swapped,n,specified_mae,specified_exact,complement_mae,complement_exact,position_mae,position_exact,mean_mae,mean_exact,best,swap_A,swap_B,change_original,change_swapped
+risk,opposite,low,54,54,54,40,4,3.5,3,21.5,0,21,0,7.5,0,specified,0,-14,0,-14
+risk,opposite,high,54,54,40,54,4,3.5,3,21.5,0,21,0,7.5,0,specified,0,14,-14,0
+risk,same,low,54,54,40,54,4,3.5,3,21.5,0,21,0,7.5,0,specified,0,14,-14,0
+risk,same,high,48,54,54,40,4,5,2,23,0,22.5,0,9,0,specified,6,-14,6,-14
+number,opposite,low,68,68,76,76,4,18,0,0,4,3.5,2,14,0,complement,0,0,8,8
+number,opposite,high,60,68,76,76,4,16,0,2,3,5.5,1,12,0,complement,8,0,16,8
+number,same,low,54,54,54,54,4,0,4,18,0,17.5,0,4,0,specified,0,0,0,0
+number,same,high,54,54,54,54,4,0,4,18,0,17.5,0,4,0,specified,0,0,0,0

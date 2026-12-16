@@ -1,5 +1,7 @@
 # CogSci 2027 · 能量预算与风险选择
 
+**[32 次换序复测已完成](reports/forecast-v3-pilot02/README.md)**　把 65% 挪到最后，16 次换序回答里没有一个吻合固定取倒数第二行再加 8。数字表以第二部分描述时 4/4 符合互补行，写成风险选择时 0/4。风险题仍有不稳定的改答，暂缓原版正式实验。[逐题问答](reports/forecast-v3-pilot02/questions.md) · [图解](reports/forecast-v3-pilot02/answers.png) · [下一步草案](reports/forecast-v3-pilot02/next.md)
+
 **[32 次技术试点已完成](reports/forecast-v3-pilot01/README.md)**　读表和计算 16/16 正确。自由预测时，题目问 35% 行，答案有时能用 65% 行算出来。暂缓正式实验，先区分按比例和按位置取行。[原题、中文译文和回答](reports/forecast-v3-pilot01/questions.md) · [图解](reports/forecast-v3-pilot01/example.png) · [下一步草案](reports/forecast-v3-pilot01/next.md)
 
 **v3 提案 · [预测他人时，模型怎么用群体均值和逐题差异？](docs/protocol_v3_proposal.md)**　[人类数据和三个竞争模型](reports/forecast-v3/README.md)显示四档曲线不足以锁定策略。原定八对比较被简单规则全部答对，暂撤。新方案比较风险预测与相同数字的表格任务，正式题库尚未采集。[文献与贡献](docs/forecast_v3_literature.md) · [研究范式](AGENTS.md) · [有趣发现 19](docs/interesting_findings.md)
