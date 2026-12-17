@@ -1,5 +1,7 @@
 # CogSci 2027 · 能量预算与风险选择
 
+**[等期望损失和风险溢价验证完成](reports/risk-perception-02/README.md)**　平均损失相同时，原版与改写版分别有 47/48 和 48/48 次把罕见大损失评为风险更大，选较稳方案却从 5/48 变为 38/48。原版未测到稳定的正溢价，暂缓正式实验。[一张图](reports/risk-perception-02/summary.png) · [全部 1,016 次问答与推理文本](reports/risk-perception-02/questions.md)
+
 **[480 次风险评价与决策验证](reports/risk-perception-01/README.md)**　192 对主测中，选择都落在另一条回答评为较安全的方案。平均损失可以解释全部主测，风险偏好变化未得到独立证据。概率检查有 3 条数字反序，未通过事前标准，暂缓正式实验。[问答及推理原文](reports/risk-perception-01/questions.md) · [一题图解](reports/risk-perception-01/summary.png)
 
 **[48 次重复复测已完成](reports/forecast-v3-pilot03/README.md)**　14/16 道原题重复时出现不同回答。相同题面平均相差 11.50 个百分点，换序 9.04，换说法 10.74。固定第二行解释没有得到支持，数字题有局部措辞线索。暂缓原版正式实验。[问答](reports/forecast-v3-pilot03/questions.md) · [图示](reports/forecast-v3-pilot03/answers.png) · [事后猜想](reports/forecast-v3-pilot03/next.md)
