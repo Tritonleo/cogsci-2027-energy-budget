@@ -1,5 +1,7 @@
 # CogSci 2027 · 能量预算与风险选择
 
+**[48 次重复复测已完成](reports/forecast-v3-pilot03/README.md)**　14/16 道原题重复时出现不同回答。相同题面平均相差 11.50 个百分点，换序 9.04，换说法 10.74。固定第二行解释没有得到支持，数字题有局部措辞线索。暂缓原版正式实验。[问答](reports/forecast-v3-pilot03/questions.md) · [图示](reports/forecast-v3-pilot03/answers.png) · [事后猜想](reports/forecast-v3-pilot03/next.md)
+
 **[32 次换序复测已完成](reports/forecast-v3-pilot02/README.md)**　把 65% 挪到最后，16 次换序回答里没有一个吻合固定取倒数第二行再加 8。数字表以第二部分描述时 4/4 符合互补行，写成风险选择时 0/4。风险题仍有不稳定的改答，暂缓原版正式实验。[逐题问答](reports/forecast-v3-pilot02/questions.md) · [图解](reports/forecast-v3-pilot02/answers.png) · [下一步草案](reports/forecast-v3-pilot02/next.md)
 
 **[32 次技术试点已完成](reports/forecast-v3-pilot01/README.md)**　读表和计算 16/16 正确。自由预测时，题目问 35% 行，答案有时能用 65% 行算出来。暂缓正式实验，先区分按比例和按位置取行。[原题、中文译文和回答](reports/forecast-v3-pilot01/questions.md) · [图解](reports/forecast-v3-pilot01/example.png) · [下一步草案](reports/forecast-v3-pilot01/next.md)

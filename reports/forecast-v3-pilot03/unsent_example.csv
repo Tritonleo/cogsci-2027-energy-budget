@@ -1,0 +1,4 @@
+offset,old_20,old_35,old_65,old_80,old_mean,new_mean,direct,complement,reflected_65,flip_65_then_shift
+-4,22,42,64,56,46,58,54,76,40,48
+0,26,46,68,60,50,58,54,76,40,40
+4,30,50,72,64,54,58,54,76,40,32
