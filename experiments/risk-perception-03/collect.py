@@ -25,10 +25,14 @@ def now():
     return datetime.now(timezone.utc).isoformat()
 
 def settle(rec):
-    # Discount only if the entire call was safely inside today's 12-14 Beijing window.
+    # Official DeepSeek pricing: Beijing Mon-Fri 09:00-12:00 and 14:00-18:00 are peak;
+    # all other hours, weekends and Chinese public holidays are idle. 2026-12-20 is Sunday.
     def inside(t):
         dt=datetime.fromisoformat(t).astimezone(timezone(timedelta(hours=8)))
-        return dt.date().isoformat()==IDLE_DATE and 12*60+5<=dt.hour*60+dt.minute<13*60+55
+        if dt.date().isoformat()!=IDLE_DATE:return False
+        if dt.weekday()>=5:return True
+        m=dt.hour*60+dt.minute
+        return not (9*60<=m<12*60 or 14*60<=m<18*60)
     peak=2*rec['prompt_tokens']+8*rec['completion_tokens']
     rec['peak_micro_cny']=peak
     rec['micro_cny']=peak//2 if all(inside(rec[k]) for k in ('start_utc','end_utc')) else peak
