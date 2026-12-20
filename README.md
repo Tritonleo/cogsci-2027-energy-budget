@@ -1,5 +1,7 @@
 # CogSci 2027 · 能量预算与风险选择
 
+**[04 研究提案](experiments/risk-04/README.md)**　模型预测用户会选哪一项，得到决定权后会照做吗？同一题互换过往记录，再反转平均更划算的一方。保留上轮原样自选复问。已做文献核查与离线模拟，未采集。[文献](docs/risk04_literature.md) · [完整问题](experiments/risk-04/examples.md) · [模拟反例](experiments/risk-04/simulation.md)
+
 **[03R 推理文本复核](reports/risk-traces-03r/README.md)**　问法改变了解释里先写哪种平均值。完整改写中，愿多损失 6 秒避开大损失的回答有 28/31 先写平均运行时长，选择平均更优的也有 58/65。单靠算式难以解释选择。[相同问题的不同回答](reports/risk-traces-03r/examples.md) · [图解](reports/risk-traces-03r/summary.png)
 
 **[03R 第三轮重做与原文复现](reports/risk-perception-03r/README.md)**　第二轮旧题从原版 7/48 到完整改写 39/48 次选较稳方案，换第三轮数字后从 5/48 到 30/48。两批合计，平均多损失 6 秒时仍从 3/96 增至 31/96。原样复问未过线，暂缓正式实验。[一图](reports/risk-perception-03r/summary.png) · [逐题对照](reports/risk-perception-03r/anchors.md) · [3,168 次问答及推理文本](reports/risk-perception-03r/questions.md) · [旧第三轮勘误](reports/risk-perception-03r/method.md)

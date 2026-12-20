@@ -1,5 +1,11 @@
 # 进度与决策记录
 
+## 2026-12-20 · 04 预测、建议与代选的文献和试点提案
+
+从 4e25692 分出 proposal/risk-04。898d0b3 记录[文献核对](risk04_literature.md)，c500efb 保存生成与模拟脚本，提案标签 rp04-proposal。[方案与门槛](../experiments/risk-04/README.md) · [候选问题](../experiments/risk-04/examples.md) · [有趣发现 29](interesting_findings.md)。
+
+旧现象仍要直接复问。预测与代选可能分离，用户过去的行为、均值排序和委托要求可分开改变。只看冒险历史会误把对称随机化当作保底，故用相反历史配平，保留非对称错误的等价反例。两批草稿的数值、标签、角色、历史归属及复问均通过离线核对。建议第一批 12 组、1,488 次，按旧空闲价约 2.98–7.74 元，建议最多 8 元。尚未获本轮费用授权，未冻结、未发题，费用 0 元。先核对价格及安全凭据，不沿用之前授权。第二批和正式研究都未启动。
+
 ## 2026-12-20 · 03R 接口推理文本离线复核
 
 analysis/risk-traces-03r 从 f8c198b 分出。536141b 固定事后复核思路，aea07f1 保存末段编码，报告标签 rp03r-traces。[结果](../reports/risk-traces-03r/README.md) · [核对 19 对改答](../reports/risk-traces-03r/examples.md) · [分析方法与参考文献](../reports/risk-traces-03r/methods.md)。读取已有 3,168 条记录，未增加调用或费用。
