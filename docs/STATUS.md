@@ -1,5 +1,11 @@
 # 进度与决策记录
 
+## 2026-12-20 UTC · 04B 以行动约束检验选择记录的作用
+
+在 cec7304 上分出 proposal/risk-04b。18ef31f 核查[逆向决策和代理决策文献](risk04b_cognitive_basis.md)，00991bf 生成并复核[候选题](../experiments/risk-04b/examples.md)与[模拟](../experiments/risk-04b/simulation.md)。[04B 方案](../experiments/risk-04b/README.md)，提案标签 rp04b-proposal。
+
+04B 与 04 为备选版本，只推荐下一步先做 04B。保持两次行为不动，更换发生临时停用的晚次，以及发生在作选择前或后。核心比较同一信息对预测和代选的影响，再检查保底、均值和随机收缩。保留明确按偏好代选及旧题复核。暂缓单独建议和缺失记录组。共 1,296 个不同题面，192 个原样复问，已核对受限晚次与当前选项位置。尚未获本轮授权，未冻结、未发送，新增费用 0 元。按上次空闲价假设首批约 3.12–7.89 元，建议硬上限 8 元，获授权后另行核价和冻结。
+
 ## 2026-12-20 · 04 预测、建议与代选的文献和试点提案
 
 从 4e25692 分出 proposal/risk-04。898d0b3 记录[文献核对](risk04_literature.md)，c500efb 保存生成与模拟脚本，提案标签 rp04-proposal。[方案与门槛](../experiments/risk-04/README.md) · [候选问题](../experiments/risk-04/examples.md) · [有趣发现 29](interesting_findings.md)。
