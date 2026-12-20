@@ -1,5 +1,7 @@
 # CogSci 2027 · 能量预算与风险选择
 
+**[03R 推理文本复核](reports/risk-traces-03r/README.md)**　问法改变了解释里先写哪种平均值。完整改写中，愿多损失 6 秒避开大损失的回答有 28/31 先写平均运行时长，选择平均更优的也有 58/65。单靠算式难以解释选择。[相同问题的不同回答](reports/risk-traces-03r/examples.md) · [图解](reports/risk-traces-03r/summary.png)
+
 **[03R 第三轮重做与原文复现](reports/risk-perception-03r/README.md)**　第二轮旧题从原版 7/48 到完整改写 39/48 次选较稳方案，换第三轮数字后从 5/48 到 30/48。两批合计，平均多损失 6 秒时仍从 3/96 增至 31/96。原样复问未过线，暂缓正式实验。[一图](reports/risk-perception-03r/summary.png) · [逐题对照](reports/risk-perception-03r/anchors.md) · [3,168 次问答及推理文本](reports/risk-perception-03r/questions.md) · [旧第三轮勘误](reports/risk-perception-03r/method.md)
 
 **[等期望损失和风险溢价验证完成](reports/risk-perception-02/README.md)**　平均损失相同时，原版与改写版分别有 47/48 和 48/48 次把罕见大损失评为风险更大，选较稳方案却从 5/48 变为 38/48。原版未测到稳定的正溢价，暂缓正式实验。[一张图](reports/risk-perception-02/summary.png) · [全部 1,016 次问答与推理文本](reports/risk-perception-02/questions.md)
