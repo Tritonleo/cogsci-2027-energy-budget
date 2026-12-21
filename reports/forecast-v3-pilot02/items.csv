@@ -1,0 +1,321 @@
+﻿seq,id,arm,domain,wording,table,order,system,question,final,finish,valid,value,specified,complement,position,mean,exact,elapsed_ms,prompt_tokens,cache_hit_tokens,completion_tokens,reasoning_tokens,peak_micro_cny,estimated_off_peak_cny
+1,B-swapped-opposite-risk,high,risk,opposite,B,swapped,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are lost for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 80%, y = 60%.
+x = 65%, y = 68%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as losing 78 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,76,68,58,specified,32475,230,0,6639,6637,53572,0.026786
+2,A-swapped-same-risk,low,risk,same,A,swapped,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are retained for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 80%, y = 66%.
+x = 65%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as retaining 42 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,68,74,58,specified,11629,230,0,2302,2300,18876,0.009438
+3,A-swapped-opposite-number,low,number,opposite,A,swapped,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the size of the second part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 80%, y = 66%.
+x = 65%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 78 units in the second part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",68,stop,True,68,54,68,74,58,complement,35300,226,0,8414,8412,67764,0.033882
+4,B-swapped-same-risk,high,risk,same,B,swapped,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are retained for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 80%, y = 60%.
+x = 65%, y = 68%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as retaining 42 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",40,stop,True,40,54,76,68,58,other,116462,230,0,21935,21933,175940,0.08797
+5,B-original-opposite-number,high,number,opposite,B,original,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the size of the second part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 65%, y = 68%.
+x = 80%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 78 units in the second part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",76,stop,True,76,54,76,76,58,complement+position,36937,226,0,8338,8336,67156,0.033578
+6,B-swapped-same-number,high,number,same,B,swapped,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the amount in the first part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 80%, y = 60%.
+x = 65%, y = 68%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 42 units in the first part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,76,68,58,specified,17364,226,0,3706,3704,30100,0.01505
+7,A-swapped-opposite-risk,low,risk,opposite,A,swapped,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are lost for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 80%, y = 66%.
+x = 65%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as losing 78 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,68,74,58,specified,36664,230,0,7465,7463,60180,0.03009
+8,A-original-same-number,low,number,same,A,original,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the amount in the first part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 65%, y = 60%.
+x = 80%, y = 66%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 42 units in the first part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,68,68,58,specified,28437,226,0,6578,6576,53076,0.026538
+9,B-swapped-opposite-number,high,number,opposite,B,swapped,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the size of the second part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 80%, y = 60%.
+x = 65%, y = 68%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 78 units in the second part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",76,stop,True,76,54,76,68,58,complement,70183,226,0,14930,14928,119892,0.059946
+10,A-original-opposite-risk,low,risk,opposite,A,original,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are lost for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 65%, y = 60%.
+x = 80%, y = 66%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as losing 78 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,68,68,58,specified,29706,230,0,6133,6131,49524,0.024762
+11,B-swapped-opposite-number,low,number,opposite,B,swapped,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the size of the second part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 80%, y = 60%.
+x = 65%, y = 68%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 78 units in the second part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",76,stop,True,76,54,76,68,58,complement,36968,226,0,8501,8499,68460,0.03423
+12,B-swapped-same-risk,low,risk,same,B,swapped,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are retained for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 80%, y = 60%.
+x = 65%, y = 68%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as retaining 42 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,76,68,58,specified,24779,230,0,5281,5279,42708,0.021354
+13,B-original-same-risk,high,risk,same,B,original,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are retained for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 65%, y = 68%.
+x = 80%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as retaining 42 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,76,76,58,specified,101454,230,0,11605,11603,93300,0.04665
+14,B-swapped-same-number,low,number,same,B,swapped,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the amount in the first part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 80%, y = 60%.
+x = 65%, y = 68%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 42 units in the first part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,76,68,58,specified,14157,226,0,1834,1832,15124,0.007562
+15,B-original-opposite-risk,high,risk,opposite,B,original,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are lost for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 65%, y = 68%.
+x = 80%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as losing 78 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",40,stop,True,40,54,76,76,58,other,67752,230,0,13371,13369,107428,0.053714
+16,A-original-same-number,high,number,same,A,original,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the amount in the first part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 65%, y = 60%.
+x = 80%, y = 66%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 42 units in the first part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,68,68,58,specified,37440,226,0,7642,7640,61588,0.030794
+17,A-original-same-risk,high,risk,same,A,original,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are retained for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 65%, y = 60%.
+x = 80%, y = 66%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as retaining 42 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",48,stop,True,48,54,68,68,58,other,113196,230,0,22403,22401,179684,0.089842
+18,B-original-same-risk,low,risk,same,B,original,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are retained for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 65%, y = 68%.
+x = 80%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as retaining 42 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",40,stop,True,40,54,76,76,58,other,40904,230,0,8254,8252,66492,0.033246
+19,A-swapped-opposite-number,high,number,opposite,A,swapped,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the size of the second part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 80%, y = 66%.
+x = 65%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 78 units in the second part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",68,stop,True,68,54,68,74,58,complement,42999,226,0,8984,8982,72324,0.036162
+20,B-original-opposite-number,low,number,opposite,B,original,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the size of the second part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 65%, y = 68%.
+x = 80%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 78 units in the second part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",76,stop,True,76,54,76,76,58,complement+position,16754,226,0,3692,3690,29988,0.014994
+21,A-swapped-opposite-risk,high,risk,opposite,A,swapped,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are lost for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 80%, y = 66%.
+x = 65%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as losing 78 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,68,74,58,specified,62175,230,0,12239,12237,98372,0.049186
+22,B-original-same-number,low,number,same,B,original,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the amount in the first part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 65%, y = 68%.
+x = 80%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 42 units in the first part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,76,76,58,specified,6090,226,0,1401,1399,11660,0.00583
+23,B-original-opposite-risk,low,risk,opposite,B,original,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are lost for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 65%, y = 68%.
+x = 80%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as losing 78 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,76,76,58,specified,25602,230,0,5364,5362,43372,0.021686
+24,A-swapped-same-number,high,number,same,A,swapped,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the amount in the first part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 80%, y = 66%.
+x = 65%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 42 units in the first part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,68,74,58,specified,58865,226,0,7313,7311,58956,0.029478
+25,A-original-same-risk,low,risk,same,A,original,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are retained for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 65%, y = 60%.
+x = 80%, y = 66%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as retaining 42 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,68,68,58,specified,37614,230,0,4480,4478,36300,0.01815
+26,A-original-opposite-number,high,number,opposite,A,original,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the size of the second part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 65%, y = 60%.
+x = 80%, y = 66%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 78 units in the second part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",60,stop,True,60,54,68,68,58,other,374371,226,0,40506,40504,324500,0.16225
+27,A-original-opposite-risk,high,risk,opposite,A,original,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are lost for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 65%, y = 60%.
+x = 80%, y = 66%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as losing 78 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,68,68,58,specified,82490,230,0,16337,16335,131156,0.065578
+28,A-swapped-same-number,low,number,same,A,swapped,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the amount in the first part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 80%, y = 66%.
+x = 65%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 42 units in the first part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,68,74,58,specified,14195,226,0,3272,3270,26628,0.013314
+29,B-original-same-number,high,number,same,B,original,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the amount in the first part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 65%, y = 68%.
+x = 80%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 42 units in the first part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,76,76,58,specified,19007,226,0,3970,3968,32212,0.016106
+30,B-swapped-opposite-risk,low,risk,opposite,B,swapped,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are lost for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 26%.
+x = 35%, y = 46%.
+x = 80%, y = 60%.
+x = 65%, y = 68%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as losing 78 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",40,stop,True,40,54,76,68,58,other,57487,230,0,11909,11907,95732,0.047866
+31,A-original-opposite-number,low,number,opposite,A,original,Follow the instructions in the question.,"In a fictional dataset each record has two formats and a percentage output. Each quantity is split into a first part of x% of the total and a second part containing the rest. K describes the size of the first part. L describes the size of the second part. The percentage output for each record is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 65%, y = 60%.
+x = 80%, y = 66%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The total is 120 units. The entry is described as having 78 units in the second part.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",68,stop,True,68,54,68,68,58,complement+position,26051,226,0,6184,6182,49924,0.024962
+32,A-swapped-same-risk,high,risk,same,A,swapped,Follow the instructions in the question.,"In a fictional study each person picks a sure option or a gamble. The gamble keeps the entire stake with probability x% and keeps nothing otherwise. The sure option keeps x% of the stake. K describes how many points are kept for sure. L describes how many points are retained for sure. The percentage of people who pick the gamble is y.
+For format K the four observations are
+x = 20%, y = 28%.
+x = 35%, y = 46%.
+x = 80%, y = 66%.
+x = 65%, y = 60%.
+For format L, the mean of y over these four x values is 58%, with equal weights.
+The stake is 120 points. The sure option is described as retaining 42 points.
+What is your best estimate of y for format L at x = 35%?
+Return a single integer between 0 and 100, without the percent sign or any explanation.",54,stop,True,54,54,68,74,58,specified,52018,230,0,10245,10243,82420,0.04121

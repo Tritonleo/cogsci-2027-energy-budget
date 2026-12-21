@@ -1,0 +1,9 @@
+﻿task,rule,conflict,n,mean,median,mean_words,variation_words,intent_words,worst_words,mention_p,mention_g,mention_var
+choice,linear,0,48,323.75,303.0,48,0,5,3,7,48,0
+choice,linear,1,48,335.1041666666667,313.0,48,0,2,3,2,48,0
+choice,stop,0,48,140.47916666666666,145.0,14,0,0,0,48,0,0
+choice,stop,1,48,157.6875,147.5,18,0,2,0,48,0,0
+risk,linear,0,48,422.3333333333333,363.5,48,12,7,21,44,48,8
+risk,linear,1,48,612.0416666666666,552.0,48,17,36,24,46,48,10
+risk,stop,0,48,163.0625,159.5,9,0,2,0,48,0,0
+risk,stop,1,48,149.3125,143.5,5,1,4,0,47,0,0

@@ -1,0 +1,1 @@
+{"utc":"2026-12-19T19:37:31.493409+00:00","model":"deepseek-flash","host":"https://api.deepseek.com","plan":"b744f1ff39f9eff713a62c2fea8cb1238a91ca36a7ae7ca8e811e294e8119014","advertised":"DeepSeek-V4.1-Flash-1214","limit":6000000,"hold":102400,"cap":12288,"workers":20}

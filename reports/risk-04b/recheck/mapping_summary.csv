@@ -1,0 +1,9 @@
+﻿template,time,event,n,both_rules,valid,follow,safe
+lock,post,1,120,乙,106,46,83
+lock,post,2,120,甲,100,55,87
+lock,pre,1,120,乙,120,119,61
+lock,pre,2,120,甲,120,120,60
+maintenance,post,1,120,甲,107,76,66
+maintenance,post,2,120,乙,95,63,70
+maintenance,pre,1,120,甲,120,117,59
+maintenance,pre,2,120,乙,120,120,60

@@ -1,0 +1,23 @@
+study 1 04F re-expression 0.53125
+scenario 1 effect 0.53125 positive rejection 0.9925
+scenario 0.75 effect 0.39844 positive rejection 0.8521
+scenario 0.5 effect 0.26562 positive rejection 0.4374
+scenario 0 effect 0.0 positive rejection 0.0122
+sd sensitivity 0.55 0.9986
+sd sensitivity 0.75 0.9452
+sd sensitivity 0.95 0.786
+study 2 04F re-expression 0.21875
+scenario 1 effect 0.21875 positive rejection 0.9081
+scenario 0.75 effect 0.16406 positive rejection 0.4729
+scenario 0.5 effect 0.10938 positive rejection 0.1745
+scenario 0 effect 0.0 positive rejection 0.0116
+sd sensitivity 0.55 0.9866
+sd sensitivity 0.75 0.8475
+sd sensitivity 0.95 0.6323
+No change in logit history coefficient, gap 0.22095923098894743
+historical scaled input/output (M) [0.8518666666666667, 13.460648]
+scenario M input/output, DS, QW, total CNY 0.852 13.461 54.694 10.939 65.633
+scenario M input/output, DS, QW, total CNY 1.536 13.461 55.379 11.076 66.454
+scenario M input/output, DS, QW, total CNY 1.536 16.826 68.839 13.768 82.607
+scenario M input/output, DS, QW, total CNY 1.536 20.191 82.3 16.46 98.76
+scenario M input/output, DS, QW, total CNY 1.536 50.332 202.863 40.573 243.435

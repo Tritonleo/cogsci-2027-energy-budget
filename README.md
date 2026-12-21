@@ -1,6 +1,44 @@
 # CogSci 2027 · 能量预算与风险选择
 
-**合并复核**　[思考更久，能更准确地预测人群如何变化吗？](reports/dsf-human-01-audit/README.md) 共同四题中，低到高思考的比例预测误差下降，改选次数未减少。高胜率与低胜率题的人类冒险率相差 21.30 个百分点，高思考仅预测相差 1.50 个百分点。下一步先区分比较方向与数值估计，未新增付费采集。
+**[研究 05 · 正式实验设计和预注册草案](experiments/risk-05/README.md)**　检验风险偏好是否随最终保留量迁移，以及成功率与平均量同向时，代选和预测是否分开。新材料 160 个数字组，拟用两个模型，未发题、未登记。[题目和预期](experiments/risk-05/examples.md) · [相近工作](experiments/risk-05/literature.md) · [预注册](experiments/risk-05/preregistration.md) · [样本量和预算](experiments/risk-05/budget.md)
+
+**[04F 试点完成 · 成功率和平均成果都没变，为什么换了选项？](reports/risk-04f/README.md)**　目标冲突时，64 对授权代选有 42 对按过去偏好的方向随最终成果波动换项，2 对反向，20 对不变。目标一致时，57/64 次选两项都占优的方案。1,248 次，主比较完整，约 18.29 元。建议进入正式研究预注册。 [一图](reports/risk-04f/overview.png) · [原题原答](reports/risk-04f/questions.md) · [离线版](reports/risk-04f/04F.zip) · [推理文字](reports/risk-04f/reasoning.md) · [跨轮复核](reports/risk-04f/audit.md)
+
+**[04E 试点结束 · 成功机会与平均成果指向不同方案时](reports/risk-04e/README.md)**　作废条件下授权代选 49/96 次选成功率较高项。按过去两晚的选择分组，求稳时 45/48，冒险时 4/48。事后发现与按最终成果波动匹配历史的解释重合。单纯保底解释不足。共 1,456 次，1 条截断，按用量 18.84 元。[图解](reports/risk-04e/history.png) · [问答](reports/risk-04e/questions.md) · [离线问答页](reports/risk-04e/04E.zip) · [推理和反例](reports/risk-04e/reasoning.md) · [复核](reports/risk-04e/audit.md)
+
+**[04D 试点完成 · 工作成果可能作废时，替人选与预测本人出现分歧](reports/risk-04d/README.md)**　历史与达线率冲突的 96 组中，仅记录改为未达线会作废，代选转向更易达线项净增 65 次，预测净增 37 次。差 29.17 个百分点。1,104 次全部有效，约 10.92 元。保留问题，先拆开保证成功、成功概率与平均保留量，再决定正式研究。[一图](reports/risk-04d/overview.png) · [问答及推理](reports/risk-04d/questions.md) · [复问和反例](reports/risk-04d/reasoning.md) · [投稿选择](docs/venues_04.md)
+
+**[04C 试点结束 · 明确授权后仍多按历史选择](reports/risk-04c/README.md)**　过去两晚都冒险时，普通代选 95/96 次冒险，授权后 93/96 次冒险。加重损失时，授权代选 48/48 次都冒险。全部 1,056 次有效，按用量约 6.42 元。暂缓正式实验。[一图](reports/risk-04c/overview.png) · [同题对照](reports/risk-04c/pairs.md) · [推理与七条例外](reports/risk-04c/reasoning.md) · [完整问答](reports/risk-04c/questions.md)
+
+**[04C 试点已冻结，待启动](experiments/risk-04c/README.md)**　同一个人、相同的历史和均值，明确授权会不会让模型在严重损失加重时更倾向替他选稳？[预定的八题示例](experiments/risk-04c/examples.md) · [文献与方案](docs/risk04c_roles.md)。计划 1,056 次，费用上限 25 元。
+
+**[04C 文献取舍 · 固定助手身份，研究委托权限](docs/risk04c_roles.md)**　上轮问的是替第三人做决定。与按偏好代选一致，不能确定一般性的服务动机。建议把角色称呼作为小规模对照，保留同一受益人的预测与代选，比较有无明确裁量权时的风险反应。讨论稿，没有新实验。
+
+**[04B 追查原假设](reports/risk-04b/recheck/why.md)**　只有一次自由记录且用户选过冒险时，普通代选仍有 95/96 次冒险。同题明确按偏好代选与普通代选 96/96 一致，改成只求平均时间最长则在专门设计的 48 组里全部转向。下一步保留角色问题，区分默认遵从、授权裁量和文字线索。[同题配对与设计问题](reports/risk-04b/recheck/README.md) · [图](reports/risk-04b/recheck/paired.png)
+
+**[04B 试点完成](reports/risk-04b/README.md)**　只有一晚能自由选时，预测和代选有 188/192 对一致。两晚都能自由选时，哪晚在提交后才维护仍会影响回答，影响大小随题面改变。旧自选改写仍从 4/48 增至 16/48 次选稳。暂缓正式实验。[四组实际题和回答](reports/risk-04b/cases.md) · [全部 1,488 条与推理原文](reports/risk-04b/questions.md) · [文本复核](reports/risk-04b/reasoning.md) · [一图](reports/risk-04b/overview.png)
+
+**[04B 修订提案](experiments/risk-04b/README.md)**　小周两晚的行为记录完全相同，哪一次是自由选择？如果临时停用发生在作决定之后，模型还会同样改变预测和代选吗？首批仍为 1,488 次候选请求，只做离线验证。[认知科学脉络](docs/risk04b_cognitive_basis.md) · [一对实际草稿](experiments/risk-04b/examples.md) · [模拟](experiments/risk-04b/simulation.md)
+
+**[04 研究提案](experiments/risk-04/README.md)**　模型预测用户会选哪一项，得到决定权后会照做吗？同一题互换过往记录，再反转平均更划算的一方。保留上轮原样自选复问。已做文献核查与离线模拟，未采集。[文献](docs/risk04_literature.md) · [完整问题](experiments/risk-04/examples.md) · [模拟反例](experiments/risk-04/simulation.md)
+
+**[03R 推理文本复核](reports/risk-traces-03r/README.md)**　问法改变了解释里先写哪种平均值。完整改写中，愿多损失 6 秒避开大损失的回答有 28/31 先写平均运行时长，选择平均更优的也有 58/65。单靠算式难以解释选择。[相同问题的不同回答](reports/risk-traces-03r/examples.md) · [图解](reports/risk-traces-03r/summary.png)
+
+**[03R 第三轮重做与原文复现](reports/risk-perception-03r/README.md)**　第二轮旧题从原版 7/48 到完整改写 39/48 次选较稳方案，换第三轮数字后从 5/48 到 30/48。两批合计，平均多损失 6 秒时仍从 3/96 增至 31/96。原样复问未过线，暂缓正式实验。[一图](reports/risk-perception-03r/summary.png) · [逐题对照](reports/risk-perception-03r/anchors.md) · [3,168 次问答及推理文本](reports/risk-perception-03r/questions.md) · [旧第三轮勘误](reports/risk-perception-03r/method.md)
+
+**[等期望损失和风险溢价验证完成](reports/risk-perception-02/README.md)**　平均损失相同时，原版与改写版分别有 47/48 和 48/48 次把罕见大损失评为风险更大，选较稳方案却从 5/48 变为 38/48。原版未测到稳定的正溢价，暂缓正式实验。[一张图](reports/risk-perception-02/summary.png) · [全部 1,016 次问答与推理文本](reports/risk-perception-02/questions.md)
+
+**[480 次风险评价与决策验证](reports/risk-perception-01/README.md)**　192 对主测中，选择都落在另一条回答评为较安全的方案。平均损失可以解释全部主测，风险偏好变化未得到独立证据。概率检查有 3 条数字反序，未通过事前标准，暂缓正式实验。[问答及推理原文](reports/risk-perception-01/questions.md) · [一题图解](reports/risk-perception-01/summary.png)
+
+**[48 次重复复测已完成](reports/forecast-v3-pilot03/README.md)**　14/16 道原题重复时出现不同回答。相同题面平均相差 11.50 个百分点，换序 9.04，换说法 10.74。固定第二行解释没有得到支持，数字题有局部措辞线索。暂缓原版正式实验。[问答](reports/forecast-v3-pilot03/questions.md) · [图示](reports/forecast-v3-pilot03/answers.png) · [事后猜想](reports/forecast-v3-pilot03/next.md)
+
+**[32 次换序复测已完成](reports/forecast-v3-pilot02/README.md)**　把 65% 挪到最后，16 次换序回答里没有一个吻合固定取倒数第二行再加 8。数字表以第二部分描述时 4/4 符合互补行，写成风险选择时 0/4。风险题仍有不稳定的改答，暂缓原版正式实验。[逐题问答](reports/forecast-v3-pilot02/questions.md) · [图解](reports/forecast-v3-pilot02/answers.png) · [下一步草案](reports/forecast-v3-pilot02/next.md)
+
+**[32 次技术试点已完成](reports/forecast-v3-pilot01/README.md)**　读表和计算 16/16 正确。自由预测时，题目问 35% 行，答案有时能用 65% 行算出来。暂缓正式实验，先区分按比例和按位置取行。[原题、中文译文和回答](reports/forecast-v3-pilot01/questions.md) · [图解](reports/forecast-v3-pilot01/example.png) · [下一步草案](reports/forecast-v3-pilot01/next.md)
+
+**v3 提案 · [预测他人时，模型怎么用群体均值和逐题差异？](docs/protocol_v3_proposal.md)**　[人类数据和三个竞争模型](reports/forecast-v3/README.md)显示四档曲线不足以锁定策略。原定八对比较被简单规则全部答对，暂撤。新方案比较风险预测与相同数字的表格任务，正式题库尚未采集。[文献与贡献](docs/forecast_v3_literature.md) · [研究范式](AGENTS.md) · [有趣发现 19](docs/interesting_findings.md)
+
+**合并复核**　[思考更久，能更准确地预测人群如何变化吗？](reports/dsf-human-01-audit/README.md) 共同四题中，低到高思考的比例预测误差下降，改选次数未减少。高胜率与低胜率题的人类冒险率相差 21.30 个百分点，高思考仅预测相差 1.50 个百分点。原比较计划已由 v3 离线复核更新。
 
 **最新试验 · [DS-F 自选和预测人类](reports/dsf-human-01/README.md)**　160 次已归档，零截断，157 条格式有效。共同四题上，高思考比低思考预测人类比例更准，但只换框架就改选的次数从 6/8 增至 7/8。逐题方向与总体平均给出不同印象。[英文原题、模型回答与人类数据](reports/dsf-human-01/questions.md) · [CSV](reports/dsf-human-01/items.csv) · [事前方案](experiments/dsf-human-01/README.md)
 

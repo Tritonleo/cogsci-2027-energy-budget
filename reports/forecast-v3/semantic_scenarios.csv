@@ -1,0 +1,6 @@
+scenario,delta_U,attraction,delta_B
+same_transfer,0.0,0.0,0.0
+less_shape,-0.5,0.0,0.0
+partial_pull,-0.5,0.5,0.0
+more_level_only,0.0,0.0,0.0
+risk_cap60,-0.9740741,0.5997687,0.0
