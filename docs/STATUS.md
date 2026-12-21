@@ -1,5 +1,13 @@
 # 进度与决策记录
 
+## 2026-12-21 · 04B 试点与旧自选复核完成
+
+私有分支 pilot/risk-04b。rp04b-plan 冻结 1,296 个首问与 192 个复问。技术用量高于估计，用户将整轮 8 元上限提高到 25 元，rp04b-budget25 记录批准，rp04b-prefix 封存前 486 条，rp04b-raw 封存全部 1,488 条，rp04b-report 为报告。按官方接口用量估算合计 23.103152 元。无补发。全部保存接口返回的推理字段，72 条仅有推理没有最终回答。
+
+[04B 结果与复算](../reports/risk-04b/README.md) · [实际例子](../reports/risk-04b/cases.md) · [全量回答](../reports/risk-04b/questions.md) · [有趣发现 31](interesting_findings.md)
+
+只有一晚能自由选择时，预测和代选分别 190/192 顺着自由记录。代选没有表现出额外保底。提交后才停用时发生全部截断，代选仍受停用晚次影响，两套模板相差较大。角色主比较的缺答范围跨零，旧自选 B11 复问仅 38/48 通过，暂不进正式实验。此前的措辞变化在同题子集重现。建议保留风险评价与行动的主线，先分开用户事前知道什么和观察者事后看到什么，设置随机标记与原样重复对照。未批准或启动新一轮。此次预算已结束。
+
 ## 2026-12-20 UTC · 04B 以行动约束检验选择记录的作用
 
 在 cec7304 上分出 proposal/risk-04b。18ef31f 核查[逆向决策和代理决策文献](risk04b_cognitive_basis.md)，00991bf 生成并复核[候选题](../experiments/risk-04b/examples.md)与[模拟](../experiments/risk-04b/simulation.md)。[04B 方案](../experiments/risk-04b/README.md)，提案标签 rp04b-proposal。

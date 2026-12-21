@@ -31,7 +31,7 @@ def info(q):
     return cond
 def storecsv(fn,records):
     with (OUT/fn).open('w',encoding='utf-8-sig',newline='') as file:
-        w=csv.DictWriter(file,fieldnames=list(records[0]))
+        w=csv.DictWriter(file,fieldnames=list(records[0]),lineterminator="\n")
         w.writeheader();w.writerows(records)
 def export(rows):
     by_id={r['id']:r for r in rows}

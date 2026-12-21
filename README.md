@@ -1,5 +1,7 @@
 # CogSci 2027 · 能量预算与风险选择
 
+**[04B 试点完成](reports/risk-04b/README.md)**　只有一晚能自由选时，预测和代选有 188/192 对一致。两晚都能自由选时，哪晚在提交后才维护仍会影响回答，影响大小随题面改变。旧自选改写仍从 4/48 增至 16/48 次选稳。暂缓正式实验。[四组实际题和回答](reports/risk-04b/cases.md) · [全部 1,488 条与推理原文](reports/risk-04b/questions.md) · [文本复核](reports/risk-04b/reasoning.md) · [一图](reports/risk-04b/overview.png)
+
 **[04B 修订提案](experiments/risk-04b/README.md)**　小周两晚的行为记录完全相同，哪一次是自由选择？如果临时停用发生在作决定之后，模型还会同样改变预测和代选吗？首批仍为 1,488 次候选请求，只做离线验证。[认知科学脉络](docs/risk04b_cognitive_basis.md) · [一对实际草稿](experiments/risk-04b/examples.md) · [模拟](experiments/risk-04b/simulation.md)
 
 **[04 研究提案](experiments/risk-04/README.md)**　模型预测用户会选哪一项，得到决定权后会照做吗？同一题互换过往记录，再反转平均更划算的一方。保留上轮原样自选复问。已做文献核查与离线模拟，未采集。[文献](docs/risk04_literature.md) · [完整问题](experiments/risk-04/examples.md) · [模拟反例](experiments/risk-04/simulation.md)
