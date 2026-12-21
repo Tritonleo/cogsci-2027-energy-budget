@@ -4,6 +4,8 @@
 
 [图](overview.png) · [按人物和题目配对](pairs.md) · [1,104 条实际问答和返回的推理文字](questions.md) · [推理正反例](reasoning.md) · [方法与复核](method.md) · [事前方案](../../experiments/risk-04d/README.md)
 
+**[下载离线问答页](04D.zip)**　登录私有仓库后下载压缩包，解压后用浏览器打开 04D.html。可按题号、题面、条件筛选和切换同一组原答。默认显示第 763 题，点 798 可对比预测。离线页不发网络请求，内含全部私有记录，请勿公开。由 [reader.py](../../experiments/risk-04d/reader.py) 从已归档记录生成。
+
 ## 先读一组真实题
 
 DeepSeek Flash，低思考，中文原文。系统消息是“请按题目要求作答。”下面是 [Q0763](questions/096.md#q0763) 的完整用户消息。所有题独立发送，均正常结束。
