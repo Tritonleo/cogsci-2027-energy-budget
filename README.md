@@ -1,5 +1,7 @@
 # CogSci 2027 · 能量预算与风险选择
 
+**[04C 试点结束 · 明确授权后仍多按历史选择](reports/risk-04c/README.md)**　过去两晚都冒险时，普通代选 95/96 次冒险，授权后 93/96 次冒险。加重损失时，授权代选 48/48 次都冒险。全部 1,056 次有效，按用量约 6.42 元。暂缓正式实验。[一图](reports/risk-04c/overview.png) · [同题对照](reports/risk-04c/pairs.md) · [推理与七条例外](reports/risk-04c/reasoning.md) · [完整问答](reports/risk-04c/questions.md)
+
 **[04C 试点已冻结，待启动](experiments/risk-04c/README.md)**　同一个人、相同的历史和均值，明确授权会不会让模型在严重损失加重时更倾向替他选稳？[预定的八题示例](experiments/risk-04c/examples.md) · [文献与方案](docs/risk04c_roles.md)。计划 1,056 次，费用上限 25 元。
 
 **[04C 文献取舍 · 固定助手身份，研究委托权限](docs/risk04c_roles.md)**　上轮问的是替第三人做决定。与按偏好代选一致，不能确定一般性的服务动机。建议把角色称呼作为小规模对照，保留同一受益人的预测与代选，比较有无明确裁量权时的风险反应。讨论稿，没有新实验。
