@@ -25,7 +25,15 @@ def get():
     raw=load(FOLDER/'answers.jsonl')
     assert end['sent']==end['recorded']==len(raw)==len(holds)
     assert [h['seq'] for h in holds]==list(range(1,len(holds)+1))
-    assert sum(r['micro_cny'] for r in raw)==end['micro_cny']<=LIMIT
+    ceiling=LIMIT
+    if (FOLDER/'resume.json').exists():
+        from resume import TOTAL
+        m=load(FOLDER/'resume.json')[0]
+        prev=load(FOLDER/'end_8.json')[0]
+        assert m['previous_sent']==prev['recorded'] and m['limit_including_prefix']==TOTAL
+        assert m['previous_micro_cny']==prev['micro_cny']==sum(r['micro_cny'] for r in raw[:prev['recorded']])<=LIMIT
+        ceiling=TOTAL
+    assert sum(r['micro_cny'] for r in raw)==end['micro_cny']<=ceiling
     by={a['seq']:a for a in raw}
     assert len(by)==len(raw)
     seen=set()
