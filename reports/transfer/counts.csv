@@ -1,7 +1,0 @@
-﻿size,mode,n,valid,exact,states,both_exact,direction_correct,direction_wrong,direction_tie,direction_missing
-1.5B,old_count,24,24,1,12,0,4,3,5,0
-1.5B,new_count,8,8,3,4,0,2,0,2,0
-3B,old_count,24,24,1,12,0,6,6,0,0
-3B,new_count,8,8,0,4,0,1,1,2,0
-7B,old_count,24,24,0,12,0,2,5,5,0
-7B,new_count,8,8,1,4,0,2,1,1,0

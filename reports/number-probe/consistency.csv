@@ -1,7 +1,0 @@
-﻿size,mode,valid,same,both_correct
-1.5B,yes_first,6,4,3
-1.5B,value_first,6,6,6
-3B,yes_first,6,6,6
-3B,value_first,6,6,6
-7B,yes_first,6,6,6
-7B,value_first,6,6,6

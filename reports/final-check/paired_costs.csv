@@ -1,9 +1,0 @@
-﻿model,crossing,n,complete,changed,both_correct
-Qwen2.5-32B,False,4,4,0,0
-Qwen2.5-32B,True,8,8,2,0
-deepseek-flash,False,4,4,1,0
-deepseek-flash,True,8,7,1,0
-deepseek-v4-pro,False,4,0,0,0
-deepseek-v4-pro,True,8,0,0,0
-deepseek-flash-low,False,4,4,0,4
-deepseek-flash-low,True,8,8,8,8

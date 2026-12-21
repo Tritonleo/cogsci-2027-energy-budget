@@ -1,7 +1,0 @@
-﻿model,mode,n,valid,same,energy_only_variable,points_only_variable
-1.5B,exploratory,32,32,26,3,3
-3B,exploratory,32,32,28,4,0
-7B,exploratory,32,32,27,0,5
-14B,exploratory,32,9,9,0,0
-32B,exploratory,32,28,20,0,8
-flash-low,exploratory,32,32,32,0,0

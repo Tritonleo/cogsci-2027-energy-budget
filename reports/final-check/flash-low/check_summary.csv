@@ -1,2 +1,0 @@
-﻿model,n,valid,low,valid_low,relaxed_low,high,valid_high,relaxed_high,chance,valid_chance,relaxed_chance,both,all_correct,implied_correct,consistent,passed
-deepseek-flash-low,72,72,24,24,24,24,24,24,24,24,24,24,24,24,24,True

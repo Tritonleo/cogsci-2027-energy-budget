@@ -1,7 +1,0 @@
-﻿model,variant,valid,correct,first,yi,order_same,label_same,comp_valid,comp_correct,all_four,in_range,capped
-1.5B,base,48,23,25,47,23,1,11,0,0,6,7
-1.5B,given,48,25,23,47,23,1,0,0,0,0,0
-3B,base,48,21,21,35,15,5,3,0,0,3,9
-3B,given,48,35,17,31,17,17,0,0,5,0,0
-7B,base,48,25,33,27,11,11,0,0,0,0,24
-7B,given,48,48,24,24,24,24,0,0,12,0,0

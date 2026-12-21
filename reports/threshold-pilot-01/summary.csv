@@ -1,7 +1,0 @@
-model,variant,state,states,valid,correct,first,yi,order_valid,order_same,label_valid,label_same,comp_valid,comp_correct
-1.5B,base,pilot-energy-15b-01,12,48,23,25,47,24,23,24,1,11,0
-1.5B,given,pilot-energy-15b-01,12,48,25,23,47,24,23,24,1,0,0
-3B,base,pilot-energy-3b-01,12,48,21,21,35,24,15,24,5,3,0
-3B,given,pilot-energy-3b-01,12,48,35,17,31,24,17,24,17,0,0
-7B,base,pilot-energy-7b-01,12,48,25,33,27,24,11,24,11,0,0
-7B,given,pilot-energy-7b-01,12,48,48,24,24,24,24,24,24,0,0

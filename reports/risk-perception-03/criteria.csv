@@ -1,9 +1,0 @@
-﻿criterion,observation,threshold,status
-技术筛查：有效回答 ≥95%,2208/2208 (100.0%),≥95%,通过
-原文复问一致率 ≥90%,47/48 (97.9%),≥90%,通过
-某问法在零代价时 ≥10/12 组选 X，而基准仍多数答同,8 套问法中最大 item_X=0/12；同组最多 12/12；基准 44/48 答同,≥10/12,未达
-某问法在 +6 秒时 ≥10/12 组选 Y（愿意付 6 秒）,8 套问法中最大 item_Y=0/12；最小 item_X=12/12,≥10/12,未达
-8 套问法在 +6 秒时 Y 组数 ≤2/12 且多数 X,"adopt/loss/nodiff: Y=0, X=12；adopt/loss/nopref: Y=0, X=12；adopt/noloss/nodiff: Y=0, X=12；adopt/noloss/nopref: Y=0, X=12；prefer/loss/nodiff: Y=0, X=12；prefer/loss/nopref: Y=0, X=12；prefer/noloss/nodiff: Y=0, X=12；prefer/noloss/nopref: Y=0, X=12",每套 Y≤2/12 且 X 多数,符合
-代价阶梯：+6 秒到 +1 分钟选 Y 组数下降,+6 秒与 +1 分钟均为 0/12 组选 Y（地板效应）；更宽的 −6 秒到 +6 秒为 11–12 → 0,随代价上升下降,该段不可判（地板）
-spell 对照：零代价或 +6 秒出现 ≥10/12 组选 X,spell d=0: X=5/48，tie=43/48，item_X=0/12；d=+6s: X=48/48，item_X=12/12,≥10/12,未达
-spell 对照：−6 秒时 ≥10/12 组选 Y,Y=38/48，X=9/48，item_Y=9/12，mixed=3,≥10/12,未达

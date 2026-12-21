@@ -1,4 +1,0 @@
-﻿size,valid,correct,arithmetic,threshold,probability,dominance,label,position,pass_all,failed,all_four
-7B,80,47,1,9,4,33,15,15,False,arithmetic|threshold|probability|dominance|label|position,5
-14B,79,70,19,3,14,34,15,14,False,threshold|probability|dominance|label|position,5
-32B,93,75,20,7,8,40,20,20,False,threshold|probability,10

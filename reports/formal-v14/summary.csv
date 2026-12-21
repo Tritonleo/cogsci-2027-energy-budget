@@ -1,3 +1,0 @@
-﻿sigma,cost,window_points,window,D,jeffreys95,outside_D,settlement_matched_D,template_D,combos,combo_D_min,combo_D_max,combos_fully_separated,trials
-20,10,3,"-9,-5,-1",1.0,"[0.935591, 0.994256]",0.0,0.0,"[1.0, 1.0, 1.0]",36,1.0,1.0,36,648
-30,5,3,"-4,-2,-1",0.990741,"[0.923449, 0.990004]",0.0,0.0,"[1.0, 1.0, 0.972222]",36,0.666667,1.0,35,648

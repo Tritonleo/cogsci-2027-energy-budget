@@ -5,7 +5,7 @@
 1. 固定成功率、平均成果与原始波动的排序，改变结算后结果的离散程度。模型从过往选择中提取的差异，究竟跟随哪一种结果？
 2. 固定两项最终方差，在同一个任务中正交改变成功率和均值的优势方向。观察人物选择史对回答的影响，在预测与代选之间是否分化。检查固定权重的概率模型能否解释这种分化。
 
-[方案](README.md) · [可登记文本](preregistration.md) · [原题和方向预测](examples.md) · [项目以前的检索](../../docs/risk04_literature.md)
+[方案](README.md) · [可登记文本](preregistration.md) · [原题和方向预测](examples.md) · [项目以前的检索](https://github.com/Tritonleo/cogsci-2027-energy-budget/blob/rp05-design-v0.1/docs/risk04_literature.md)
 
 ## 与我们最接近的工作
 

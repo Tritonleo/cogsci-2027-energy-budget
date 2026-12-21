@@ -1,9 +1,0 @@
-{
-  "outcome": "check_done",
-  "end_utc": "2026-12-15T06:30:23.248808+00:00",
-  "estimated_upper_micro_cny": 65768,
-  "sha256": {
-    "check.jsonl": "dda4c1ec41049f2d45838c7ca498943be42941a2e9a6362255ac6271d94ad9be",
-    "metadata.json": "61615f1ca029ec87ff3bc26843e1ce66db7f9241c644151095b6fb13a5c45dbb"
-  }
-}

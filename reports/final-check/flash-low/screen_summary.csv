@@ -1,2 +1,0 @@
-﻿size,valid,correct,arithmetic,threshold,probability,dominance,label,position,pass_all,failed,all_four
-deepseek-flash-low,100,99,19,20,20,40,20,20,True,,10

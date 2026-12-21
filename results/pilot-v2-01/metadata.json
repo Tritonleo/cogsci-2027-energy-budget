@@ -1,9 +1,0 @@
-{
-  "run": "pilot-v2-01",
-  "start_utc": "2026-12-16T06:00:24.661336+00:00",
-  "manifest": "4de5025c763b47a62a6a23aa3b8235ec582145f3ccfd84ea34d2312f9ad9bdc1",
-  "commit": "dddc9f677a17a91eb70ebcb9dea7d299df4f0f38",
-  "provider": "DeepSeek official API",
-  "snapshot_advertised": "V4.1-Flash-1214",
-  "quantization": "not disclosed"
-}

@@ -16,7 +16,7 @@
 
 ## 用旧试点估算检出能力
 
-[复算脚本](planning.py) · [逐情形输出](planning.txt) · [04F 逐题表](../../reports/risk-04f/items.csv)
+[复算脚本](planning.py) · [逐情形输出](planning.txt) · [04F 逐题表](https://github.com/Tritonleo/cogsci-2027-energy-budget/blob/rp04f-report/reports/risk-04f/items.csv)
 
 第一项沿用 04F 的 +53.125 个百分点。第二项把旧数据按新问题重算，用过去冒险和求稳时选择更高波动项的概率差 W。两目标冲突时，预测和代选 W 都是 62.50 个百分点。两目标同向时，预测 W 为 37.50，代选为 15.625。因此新指标 T2 为 **+21.875 个百分点**。它不同于 04F 复核中的 +41.94，那一项只取与原始时长历史冲突的题，比较未达线规则有无后果。04F 的同向与冲突题来自不同组，不能拿此重算值当正式验证。
 

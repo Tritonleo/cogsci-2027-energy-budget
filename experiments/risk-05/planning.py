@@ -1,18 +1,16 @@
 """Use 04F as planning data only. No network, no new model results."""
-from pathlib import Path
-import csv, math
+import math
 import numpy as np
 from scipy.stats import t, nct
 from scipy.special import expit
 from verify import read
 from collections import Counter
-ROOT=Path(__file__).resolve().parents[2]
 def rate(items,family,role,condition,variant,h,key):
-    v=[i for i in items if i['family']==family and i['role']==role and i['condition']==condition
-       and i['variant']==variant and i['history']==h and i['module']=='core']
-    assert all(i['status']=='valid' for i in v)
-    if key=='highvar':return np.mean([r['pick']!=r['V'] for r in v])
-    return np.mean([r['pick']==r[key] for r in v])
+    cells=[r for r in items['cells'] if r[:5]==[family,role,condition,variant,h]]
+    assert len(cells)==1
+    n,higher_s,higher_v=cells[0][5:]
+    assert n==(32 if family=='A' else 16)
+    return (higher_v if key=='highvar' else higher_s)/n
 
 def contrast_inputs(items,s):
     # E2 maps C/R in the pilot to the two signs of the high-variance option's success advantage.
@@ -45,19 +43,15 @@ def power(items):
     print('No change in logit history coefficient, gap', (W(.3,True)-W(1.1,True))-(W(.3,False)-W(1.1,False)))
 
 def budget(items):
-    a={r['seq']:r for r in read('../risk-04f/raw/answers.jsonl')}
     n=Counter(q['module'] for q in read('draft.jsonl'))
-    totals=[]
-    for k in ('prompt_tokens','completion_tokens'):
-        counts=Counter();tok=Counter()
-        for r in items:
-            counts[r['module']]+=1
-            tok[r['module']]+=a[int(r['seq'])][k]
-        totals.append(sum(n[g]*tok[g]/counts[g] for g in n)/1e6)
+    t0=items['totals']
+    totals=[sum(n[g]*t0[g][k]/t0[g]['n'] for g in n)/1e6 for k in ('prompt','output')]
     print('historical scaled input/output (M)',totals)
     for input_m,out_m in [(totals[0],totals[1]),(1.536,totals[1]),(1.536,totals[1]*1.25),(1.536,totals[1]*1.5),(1.536,sum(n.values())*16384/1e6)]:
         ds=input_m+4*out_m;qw=input_m*.2+out_m*.8
         print('scenario M input/output, DS, QW, total CNY',*[round(x,3) for x in [input_m,out_m,ds,qw,ds+qw]])
 if __name__=='__main__':
-    with (ROOT/'reports/risk-04f/items.csv').open(encoding='utf-8-sig') as f:items=list(csv.DictReader(f))
+    import json
+    from verify import BASE
+    items=json.loads((BASE/'pilot_summary.json').read_text())
     power(items);budget(items)

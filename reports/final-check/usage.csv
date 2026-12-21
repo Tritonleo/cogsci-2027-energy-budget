@@ -1,5 +1,0 @@
-﻿model,phase,n,served,inputs,cached,outputs,peak_no_cache_cny,peak_with_cache_cny
-deepseek-flash,check,72,deepseek-flash,5808,0,80,0.012256,0.012256
-deepseek-flash,screen,100,deepseek-flash,5580,0,100,0.01196,0.01196
-deepseek-v4-pro,check,72,deepseek-v4-pro,5736,0,223,0.057645,0.057645
-deepseek-v4-pro,screen,100,deepseek-v4-pro,5480,0,149,0.053343,0.053343
