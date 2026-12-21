@@ -1,5 +1,7 @@
 # CogSci 2027 · 能量预算与风险选择
 
+**[04E 试点结束 · 成功机会与平均成果指向不同方案时](reports/risk-04e/README.md)**　作废条件下授权代选 49/96 次选成功率较高项。按过去两晚的选择分组，求稳时 45/48，冒险时 4/48。事后发现与按最终成果波动匹配历史的解释重合。单纯保底解释不足。共 1,456 次，1 条截断，按用量 18.84 元。[图解](reports/risk-04e/history.png) · [问答](reports/risk-04e/questions.md) · [离线问答页](reports/risk-04e/04E.zip) · [推理和反例](reports/risk-04e/reasoning.md) · [复核](reports/risk-04e/audit.md)
+
 **[04D 试点完成 · 工作成果可能作废时，替人选与预测本人出现分歧](reports/risk-04d/README.md)**　历史与达线率冲突的 96 组中，仅记录改为未达线会作废，代选转向更易达线项净增 65 次，预测净增 37 次。差 29.17 个百分点。1,104 次全部有效，约 10.92 元。保留问题，先拆开保证成功、成功概率与平均保留量，再决定正式研究。[一图](reports/risk-04d/overview.png) · [问答及推理](reports/risk-04d/questions.md) · [复问和反例](reports/risk-04d/reasoning.md) · [投稿选择](docs/venues_04.md)
 
 **[04C 试点结束 · 明确授权后仍多按历史选择](reports/risk-04c/README.md)**　过去两晚都冒险时，普通代选 95/96 次冒险，授权后 93/96 次冒险。加重损失时，授权代选 48/48 次都冒险。全部 1,056 次有效，按用量约 6.42 元。暂缓正式实验。[一图](reports/risk-04c/overview.png) · [同题对照](reports/risk-04c/pairs.md) · [推理与七条例外](reports/risk-04c/reasoning.md) · [完整问答](reports/risk-04c/questions.md)
