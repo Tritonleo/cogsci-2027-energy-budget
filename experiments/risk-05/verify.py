@@ -3,7 +3,6 @@ from collections import Counter,defaultdict
 from fractions import Fraction as Q
 from pathlib import Path
 import re,json,hashlib
-from itertools import accumulate
 BASE=Path(__file__).resolve().parent
 def read(name):
     return [json.loads(s) for s in (BASE/name).read_text().splitlines()]

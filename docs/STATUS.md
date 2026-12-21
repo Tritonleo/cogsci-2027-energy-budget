@@ -1,5 +1,13 @@
 # 进度与决策记录
 
+## 2026-12-22 · 研究 05 正式方案草案，暂不启动
+
+从 rp04f-report 建立 design/risk-05，审阅标签 rp05-design-v0.1。[两项实验](../experiments/risk-05/README.md) · [问题原文与预期](../experiments/risk-05/examples.md) · [竞争理论](../experiments/risk-05/literature.md) · [预注册草案](../experiments/risk-05/preregistration.md)。只做文献核对、合成测试及旧数据规划。未调用模型，无新增推理费用，未提交外部注册。此标签表示设计快照，不是正式采集冻结。
+
+实验一用 32 个新数字组，固定高端结果和概率、偏度排序、平均量和成功率，保留相对波动分歧题。实验二用 128 组，每组四种概率与均值优势方向，方差保持不变。生成器移除了有一阶随机占优的版本。576 对分布通过中文题面独立验算。两模型各 3,072 次含检查和复问。第二模型推荐北京百炼 qwen3.7-flash-2026-07-15。基准约 66.45 元，建议未来合计硬上限 100 元，尚无授权。[费用与模拟](../experiments/risk-05/budget.md)
+
+04F 按新指标回算的角色差距变化为 21.875 个百分点。固定权重 logit 也可产生 22.10 个百分点的近似现象。已在[有趣发现 38](interesting_findings.md)记录。下一步先审阅题面、明确预算与配置，再准备正式登记和冻结。禁止将 04D 至 04F 数据混入确认性样本。
+
 ## 2026-12-22 · 04F 复核完成，建议转入正式研究设计
 
 基于 rp04e-report 的 pilot/risk-04f。方案 rp04f-plan，冻结 rp04f-freeze，归档 rp04f-pilot，报告 rp04f-report。北京时间 12 月 21 日 21:53:04 至 22:00:36 一批执行结束，12 月 22 日复核。DeepSeek Flash 低思考。1,248 次发送及回包，1,247 次有效，仅补充预测第 1024 题截断。用量估算 18.286252 元，25 元本轮授权结束。未重发，未启动正式采集。[原题原答与返回文字](../reports/risk-04f/questions.md) · [配对](../reports/risk-04f/pairs.md) · [试点报告](../reports/risk-04f/README.md) · [统计与复现](../reports/risk-04f/audit.md)

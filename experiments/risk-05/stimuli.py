@@ -62,7 +62,7 @@ def first():
             used.add((a,z,s,j,l))
             bins[key].append(dict(cut=cap,cells={'C':[c,ref],'R':[r,ref]}))
             break
-        
+
     print('eligible strata', {k:len(v) for k,v in bins.items()})
     return bins
 
