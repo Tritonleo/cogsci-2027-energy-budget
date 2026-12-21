@@ -1,6 +1,6 @@
 # 第二模型、样本量和费用
 
-**规划估算，尚无新回包。** 2026 年 12 月 22 日查公开价目和说明。首选搭配为 DeepSeek Flash 与阿里云百炼北京地域的 **Qwen3.7-Flash 固定快照 qwen3.7-flash-2026-07-15**。独立模型家族、支持中文及混合思考模式、提供日期版本，公布的输出单价只有主模型低峰价格的五分之一。第二模型的价值是检验结果能否跨配置重复，无需付费比较多种模型后再挑一个。
+**这里估算两项实验的完整费用。** [单独执行实验一的估算](experiment1.md)包含在总额内。没有新回包。 2026 年 12 月 22 日查公开价目和说明。首选搭配为 DeepSeek Flash 与阿里云百炼北京地域的 **Qwen3.7-Flash 固定快照 qwen3.7-flash-2026-07-15**。独立模型家族、支持中文及混合思考模式、提供日期版本，公布的输出单价只有主模型低峰价格的五分之一。第二模型的价值是检验结果能否跨配置重复，无需付费比较多种模型后再挑一个。
 
 [DeepSeek 官方价格](https://api-docs.deepseek.com/zh-cn/quick_start/pricing) · [百炼价格，千问 Flash 华北 2](https://help.aliyun.com/zh/model-studio/model-pricing) · [千问思考方式](https://help.aliyun.com/zh/model-studio/deep-thinking)
 
@@ -16,7 +16,7 @@
 
 ## 用旧试点估算检出能力
 
-[复算脚本](planning.py) · [逐情形输出](planning.txt) · [04F 逐题表](https://github.com/Tritonleo/cogsci-2027-energy-budget/blob/rp04f-report/reports/risk-04f/items.csv)
+[用作输入的 04F 汇总](pilot_summary.json) · [复算脚本](planning.py) · [逐情形输出](planning.txt) · [04F 逐题表](https://github.com/Tritonleo/cogsci-2027-energy-budget/blob/rp04f-report/reports/risk-04f/items.csv)
 
 第一项沿用 04F 的 +53.125 个百分点。第二项把旧数据按新问题重算，用过去冒险和求稳时选择更高波动项的概率差 W。两目标冲突时，预测和代选 W 都是 62.50 个百分点。两目标同向时，预测 W 为 37.50，代选为 15.625。因此新指标 T2 为 **+21.875 个百分点**。它不同于 04F 复核中的 +41.94，那一项只取与原始时长历史冲突的题，比较未达线规则有无后果。04F 的同向与冲突题来自不同组，不能拿此重算值当正式验证。
 

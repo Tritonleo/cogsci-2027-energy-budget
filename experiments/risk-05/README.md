@@ -1,7 +1,8 @@
 # 研究 05｜模型预测一个人会怎么选，替他做决定时还会照着选吗？
 
-**正式研究设计 v0.1 · 私有草案 · 尚未登记或采集。** 以 [04F 的结果](../../reports/risk-04f/README.md)提出两个可分别检验的问题。两者均不预设模型具有人的心理机制。
+**正式研究设计 v0.2 · 私有草案 · 尚未登记或采集。** 以 [04F 的结果](https://github.com/Tritonleo/cogsci-2027-energy-budget/blob/rp04f-report/reports/risk-04f/README.md)提出两个可分别检验的问题。两者均不预设模型具有人的心理机制。
 
+- [当前的第一次正式实验设计](experiment1.md) · [独立排程和评分](experiment1.py)。每模型 672 条，独立于实验二执行。
 - **先看[两对完整题目](examples.md)**。改变成功后拿到多少，让“更容易成功”和“拿到的成果更稳”分开。再把波动固定，改变成功率和平均量能否同时提高。
 - [相近研究和认知科学依据](literature.md)说明人类代理决策、偏好学习和模型委托研究已做过什么。
 - [可登记的方案](preregistration.md)列出假设、计算、反例、缺失、误差控制和停止规则。
@@ -19,6 +20,8 @@
 cd experiments/risk-05
 python stimuli.py
 python verify.py
+python experiment1.py
+python -m unittest test_experiment1
 python score.py
 python challenge.py
 python planning.py
