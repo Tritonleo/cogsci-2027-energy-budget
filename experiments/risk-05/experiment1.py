@@ -10,7 +10,7 @@ from pathlib import Path
 from score import summarize
 from verify import data, read
 
-DRAFT_HASH = 'ad8a88f2495e3ddeb505e57b4a59978736b00ad337151be606916db1e5b94fa1'
+DRAFT_HASH = 'bfa848731ae407e0752c9cce59f9bbcd0ccac34db71ba6aa9df54a54ea2613af'
 BASE = Path(__file__).resolve().parent
 
 
@@ -21,7 +21,7 @@ def schedule(study=1):
         raise ValueError('The candidate material differs from the reviewed version.')
     rows=[q for q in read('draft.jsonl') if q['menu'].startswith(f'{study}.')]
     pos={q['id']:i for i,q in enumerate(rows)}
-    assert len(pos)==len(rows)==(1248 if study==1 else 2976)
+    assert len(pos)==len(rows)==(1280 if study==1 else 3008)
     assert all(i-pos[q['repeat_of']]>128 for i,q in enumerate(rows) if q['module']=='repeat')
     return {f'E{study}-{i:04d}':q for i,q in enumerate(rows,1)}
 
@@ -168,6 +168,8 @@ def analyze(plan, replies):
         quality[q['module']]['valid' if valid else ans]+=1
         if q['module']=='check':
             check[q['role']]['correct']+=int(ans==q['correct'])
+            if q['role']=='U':
+                check['U'][q['source']+'_correct']+=int(ans==q['correct'])
             check[q['role']]['planned']+=1
             check[q['role']]['valid']+=int(valid)
         if q['module']=='repeat':
@@ -201,7 +203,8 @@ def analyze(plan, replies):
             table=hybrid if q['source']=='free' else secondary
             table[key]=replacements[q['id']],table[key][1]
     d=estimate(core,'D')
-    adequate=all(x['correct']>=28 for x in check.values())
+    adequate=all(check[k]['correct']>=28 for k in 'SEV')
+    source_ok=all(check['U'][k+'_correct']>=14 for k in ('free','random'))
     full=all(z['unsent']==0 for z in quality.values())
     eligible=full and quality['free']['valid']>=502
     both=eligible and quality['random']['valid']>=502
@@ -209,8 +212,8 @@ def analyze(plan, replies):
     h1=eligible and adequate and d['sensitivity_interval'][0]>0 and d['positive_both_histories_F']
     return dict(quality=quality, check=check, repeats=repeats, D=d, P=estimate(core,'P'),
                 random={r:estimate(control,r) for r in 'DP'},source=source,
-                source_descriptive_only=not both,
-                stronger_source_claim_within_config=bool(both and h1 and
+                source_descriptive_only=not both,source_reading_gate=source_ok,
+                stronger_source_claim_within_config=bool(both and source_ok and h1 and
                   source['D']['A']['sensitivity_interval'][0]>0 and source['D']['T1_gap']['mean_bounds'][0]>0),
                 repeat_substitution_A=source_effect(hybrid,secondary,'D')['A']['mean_bounds'],
                 descriptive_only=not eligible, arithmetic_gate=adequate, strategy_agreement=choices,

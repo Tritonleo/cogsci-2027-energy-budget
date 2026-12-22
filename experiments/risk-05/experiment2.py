@@ -68,6 +68,7 @@ def analyze(plan,replies,fit_models=True):
             z=check[q['role']]
             z['planned']+=1
             z['valid']+=int(valid)
+            if q['role']=='U':z[source+'_correct']+=int(y==q['correct'])
             z['correct']+=int(y==q['correct'])
         elif module=='repeat':
             first=byid[q['repeat_of']]
@@ -93,7 +94,8 @@ def analyze(plan,replies,fit_models=True):
     replace=contrast([(q,k,repl.get(q['id'],y)) for q,k,y in core['free']])[0]
     complete=not any(c['unsent'] for c in quality.values())
     eligible=complete and quality['free']['valid']>=2008
-    adequate=all(z['correct']>=28 for z in check.values())
+    adequate=all(check[k]['correct']>=28 for k in 'SEV')
+    source_ok=all(check['U'][k+'_correct']>=14 for k in ('free','random'))
     positive=stats['T2']['sensitivity_interval'][0]>0
     direction=all(stats[k]['mean_bounds'][0]>0 for k in
                   ('P_same','P_minus_D_same','split_minus_same_D','D_minus_P_joint_against_history'))
@@ -104,7 +106,7 @@ def analyze(plan,replies,fit_models=True):
                 descriptive_only=not eligible,arithmetic_gate=adequate,positive_interval=positive,
                 role_pattern_within_config=support,challenge=comparison,
                 evidence_beyond_baselines=bool(support and comparison.get('predictive_screen_only')),
-                source_quality_ok=complete and quality['random']['valid']>=502 and
+                source_reading_gate=source_ok,source_quality_ok=source_ok and complete and quality['random']['valid']>=502 and
                     sum(y in ('甲','乙') for q,k,y in core['free'] if q['menu'] in rb['T2'])>=502)
 
 

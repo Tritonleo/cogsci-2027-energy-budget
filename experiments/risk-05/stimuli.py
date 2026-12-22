@@ -273,6 +273,24 @@ def make(ms):
                 v=dict(m,A=lab[0],B=lab[1],order=int(higher!=(i//2%2==0)))
                 rows.append(dict(id=f"{m['id']}.{c}.{t}",menu=m['id'],cell=c,condition='F',history='',role=t,module='check',source='none',
                                  system='请按题目要求作答。',prompt=prompt(v,c,t),correct='甲乙'[i%2]))
+    # Check comprehension separately, in fresh contexts. Keep the two source
+    # versions identical apart from the source sentence, including label and order.
+    for study,subset in enumerate(([1,5,6,7,8,9,12,14,15,16,18,20,22,24,25,26],
+                                  [6,10,13,18,43,49,62,65,68,73,78,101,103,111,118,119]),1):
+        group=[m for m in ms if m['study']==study]
+        visited=Counter()
+        for k in subset:
+            m=group[k]
+            combo=(m['format'],m['wording'],m['story'])
+            h='LH'[visited[combo]]
+            visited[combo]+=1
+            label='甲乙' if m['format']==m['story'] else '乙甲'
+            options=[label[0]+'，'+m['name']+'本人。',label[1]+'，系统。'][::1 if m['wording']==m['story'] else -1]
+            for source in ('free','random'):
+                prompt_text='\n'.join([history(m,h,source),'过去两次实际采用哪个方案由谁决定？',*options,'只回答甲或乙。'])
+                rows.append(dict(id=m['id']+'.U'+('.rnd' if source=='random' else ''),menu=m['id'],cell='',
+                                 history=h,condition='',role='U',source=source,module='check',
+                                 system='请按题目要求作答。',prompt=prompt_text,correct=label[source=='random']))
     # Schedule by experiment, without front-loading all repeatable groups.
     out=[]
     for j in ('1','2'):

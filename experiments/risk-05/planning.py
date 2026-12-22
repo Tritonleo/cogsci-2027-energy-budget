@@ -42,16 +42,42 @@ def power(items):
                    for a in [-1,1] for b in [-1,1] if (a==b)==align)/2
     print('No change in logit history coefficient, gap', (W(.3,True)-W(1.1,True))-(W(.3,False)-W(1.1,False)))
 
+def control_power(items):
+    rng=np.random.default_rng(510235)
+    terms=contrast_inputs(items,1)
+    print('Synthetic E1: free strength, random retention, effect A, A interval positive, both intervals & signs')
+    for strength,retention in [(1,0),(.75,0),(.5,0),(1,.5),(1,1),(0,0)]:
+        turns=np.zeros((2,2,2,10000,32))
+        for i,(p,w) in enumerate(terms):
+            # Order: F/M, R/C, high/low history. Match the marginal probability across histories.
+            avg=(p+terms[i^1][0])/2
+            for source,b in enumerate((1,retention)):
+                prob=.5+strength*((avg-.5)+b*(p-avg))
+                turns[source,i//4,i%2]+=2*w*(1 if i<4 else -1)*(rng.random((10000,32))<prob)
+        f,m=turns.mean(axis=2).transpose(1,0,2,3)
+        a=f[0]-f[1]
+        def lower(z):
+            return z.mean(axis=1)>z.std(axis=1,ddof=1)*t.ppf(.9875,31)/math.sqrt(32)
+        ok=lower(f[0]-m[0]) & lower(a) & ((a-m[0]+m[1]).mean(axis=1)>0)
+        ok&=(turns[0,0].mean(axis=2)>0).all(axis=0)
+        true_a=sum(w*p for p,w in terms[:4])*strength*(1-retention)
+        print(strength,retention,round(true_a,5),round(lower(a).mean(),4),round(ok.mean(),4))
+
+
 def budget(items):
-    n=Counter(q['module'] for q in read('draft.jsonl'))
-    t0=items['totals']
-    totals=[sum(n[g]*t0[g][k]/t0[g]['n'] for g in n)/1e6 for k in ('prompt','output')]
-    print('historical scaled input/output (M)',totals)
-    for input_m,out_m in [(totals[0],totals[1]),(1.536,totals[1]),(1.536,totals[1]*1.25),(1.536,totals[1]*1.5),(1.536,sum(n.values())*16384/1e6)]:
-        ds=input_m+4*out_m;qw=input_m*.2+out_m*.8
-        print('scenario M input/output, DS, QW, total CNY',*[round(x,3) for x in [input_m,out_m,ds,qw,ds+qw]])
+    for prefix in ('1.','2.',''):
+        n=Counter(q['module'] for q in read('draft.jsonl') if q['menu'].startswith(prefix))
+        t0=items['totals']
+        N=sum(n.values())
+        out=sum(n[g]*t0[g]['output']/t0[g]['n'] for g in n)/1e6
+        inp=N*500/1e6
+        print('E'+(prefix or 'all'),N,sorted(n.items()),'per model M in,out',inp,round(out,6))
+        for out_m in [out,out*1.25,out*1.5,N*16384/1e6]:
+            ds=inp+4*out_m
+            qw=inp*.2+out_m*.8
+            print('CNY DS Qwen total',*[round(x,4) for x in [ds,qw,ds+qw]])
 if __name__=='__main__':
     import json
     from verify import BASE
     items=json.loads((BASE/'pilot_summary.json').read_text())
-    power(items);budget(items)
+    power(items);control_power(items);budget(items)

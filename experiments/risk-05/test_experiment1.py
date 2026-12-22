@@ -68,6 +68,13 @@ class TestE1(unittest.TestCase):
         self.assertTrue(aware['stronger_source_claim_within_config'])
         self.assertEqual(aware['source']['D']['A']['mean_bounds'],[1,1])
         self.assertEqual(aware['strategy_agreement']['D_gini']['disagree_with_variance'],32)
+        wrong={k:dict(v) for k,v in r.items()}
+        for k in [k for k,v in self.plan.items() if v['role']=='U' and v['source']=='random'][:3]:
+            wrong[k]['answer']='?'
+        failure=analyze(self.plan,wrong)
+        self.assertFalse(failure['source_reading_gate'])
+        self.assertFalse(failure['stronger_source_claim_within_config'])
+        self.assertTrue(failure['bidirectional_support_within_config'])
         keys=[k for k,v in self.plan.items() if v['module']=='core' and v['source']=='random'
               and v['condition']=='F' and v['role']=='D']
         for k in keys[:11]:r[k]['finish']='length'

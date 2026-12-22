@@ -31,8 +31,8 @@ def data(q):
 def main():
     ms={m['id']:m for m in read('menus.jsonl')}
     rows=read('draft.jsonl')
-    assert len(ms)==160 and len(set(q['prompt'] for q in rows))==3776
-    assert Counter(q['module'] for q in rows)=={'check':192,'core':3584,'repeat':448}
+    assert len(ms)==160 and len(set(q['prompt'] for q in rows))==3840
+    assert Counter(q['module'] for q in rows)=={'check':256,'core':3584,'repeat':448}
     lookup={q['id']:q for q in rows}
     controls=Counter()
     ids={}; checks=Counter(); repetitions=Counter(); menus=defaultdict(dict); layout=Counter()
@@ -47,6 +47,22 @@ def main():
             assert i-t>128 and orig['prompt']==p and orig['module']=='core'
             assert q['source']==orig['source'] and q['menu']==orig['menu']
             repetitions[study]+=1
+            continue
+        if q['role']=='U':
+            assert q['module']=='check' and not q['condition'] and '这次' not in p
+            lines=p.splitlines()
+            assert ('系统随机' in p)==(q['source']=='random')
+            assert ('自由选择' in p or '自愿选定' in p)==(q['source']=='free')
+            assert set(x[0] for x in lines[-3:-1])==set('甲乙')
+            winner=next(x[0] for x in lines[-3:-1] if ('系统' in x)==(q['source']=='random'))
+            assert winner==q['correct']
+            if q['source']=='random':
+                assert lines[1:]==lookup[mid+'.U']['prompt'].splitlines()[1:]
+                assert mid+'.U' in lookup
+            c='C' if study==1 else '++'
+            key=f'{mid}.{c}.F.{h}.D'+('.rnd' if q['source']=='random' else '')
+            assert lines[:3]==lookup[key]['prompt'].splitlines()[1:4]
+            checks[study,3,winner,winner==lines[-3][0]]+=1
             continue
         d=data(q)
         if q['module']=='check':
@@ -94,7 +110,7 @@ def main():
     assert len(random2)==32 and all(mid in controls for mid in ms if mid[0]=='1')
     assert len({(m['A'],m['order'],(int(m['id'][2:])-1)%8) for m in random2})==32
     assert set(Counter((m['wording'],m['story'],m['format']) for m in random2).values())=={4}
-    assert repetitions=={1:128,2:320} and len(checks)==24 and set(checks.values())=={8}
+    assert repetitions=={1:128,2:320} and len(checks)==32 and set(checks.values())=={8}
     cvdiff=gdiff=0
     tail=Counter()
     for mid,m in ms.items():
@@ -142,7 +158,7 @@ def main():
     assert tail=={5:256,6:256}
     print('E2 top two vs variance:',tail,'E1 Gini reversals:',gdiff)
     assert gdiff==16 and cvdiff==16 and all(n=={1:8,2:32}[s] for (s,*_),n in layout.items()) and len(layout)==8
-    print('Verified from literal strings: 160 families, 3584 core (1024 paired random controls), 192 checks, 448 repeats.')
+    print('Verified from literal strings: 160 families, 3584 core (1024 paired random controls), 256 checks, 448 repeats.')
     print('Final distribution crossings: 576/576. Relative vs absolute variance disagree: 16/64 E1.')
     for file in ('menus.jsonl','draft.jsonl'):print(file,hashlib.sha256((BASE/file).read_bytes()).hexdigest())
 if __name__=='__main__':main()

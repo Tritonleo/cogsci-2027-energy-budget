@@ -15,9 +15,25 @@ sd sensitivity 0.55 0.9866
 sd sensitivity 0.75 0.8475
 sd sensitivity 0.95 0.6323
 No change in logit history coefficient, gap 0.22095923098894743
-historical scaled input/output (M) [0.8518666666666667, 13.460648]
-scenario M input/output, DS, QW, total CNY 0.852 13.461 54.694 10.939 65.633
-scenario M input/output, DS, QW, total CNY 1.536 13.461 55.379 11.076 66.454
-scenario M input/output, DS, QW, total CNY 1.536 16.826 68.839 13.768 82.607
-scenario M input/output, DS, QW, total CNY 1.536 20.191 82.3 16.46 98.76
-scenario M input/output, DS, QW, total CNY 1.536 50.332 202.863 40.573 243.435
+Synthetic E1: free strength, random retention, effect A, A interval positive, both intervals & signs
+1 0 0.625 0.9985 0.9898
+0.75 0 0.46875 0.9387 0.8208
+0.5 0 0.3125 0.5839 0.3315
+1 0.5 0.3125 0.7117 0.7015
+1 1 0.0 0.0135 0.013
+0 0 0.0 0.0118 0.0019
+E1. 1280 [('check', 128), ('core', 1024), ('repeat', 128)] per model M in,out 0.64 5.398204
+CNY DS Qwen total 22.2328 4.4466 26.6794
+CNY DS Qwen total 27.631 5.5262 33.1572
+CNY DS Qwen total 33.0292 6.6058 39.6351
+CNY DS Qwen total 84.5261 16.9052 101.4313
+E2. 3008 [('check', 128), ('core', 2560), ('repeat', 320)] per model M in,out 1.504 13.443216
+CNY DS Qwen total 55.2769 11.0554 66.3322
+CNY DS Qwen total 68.7201 13.744 82.4641
+CNY DS Qwen total 82.1633 16.4327 98.596
+CNY DS Qwen total 198.6363 39.7273 238.3635
+Eall 4288 [('check', 256), ('core', 3584), ('repeat', 448)] per model M in,out 2.144 18.841421
+CNY DS Qwen total 77.5097 15.5019 93.0116
+CNY DS Qwen total 96.3511 19.2702 115.6213
+CNY DS Qwen total 115.1925 23.0385 138.231
+CNY DS Qwen total 283.1624 56.6325 339.7948

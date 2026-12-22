@@ -101,9 +101,11 @@ def evaluate(responses):
             gain=losses[ref]-losses[target]
             wins=int(np.sum(gain>0))
             b=report['fits'][ref]
-            report['against'][target+' vs '+ref]=dict(mean_delta=float(gain.mean()),
+            # Descriptive noise scale only. Training folds overlap so this is not an inferential SE.
+            margin=float(np.std(gain,ddof=1)/np.sqrt(len(ids)))
+            report['against'][target+' vs '+ref]=dict(mean_delta=float(gain.mean()),margin=margin,
                 wins=wins,by_group=dict(zip(ids.tolist(),gain.tolist())))
-            passed &= gain.mean()>0 and wins>len(ids)/2 and a['D_loss']<b['D_loss'] and a['brier']<b['brier']
+            passed &= gain.mean()>margin and wins>len(ids)/2 and a['D_loss']<b['D_loss'] and a['brier']<b['brier']
     report['predictive_screen_only']=bool(passed)
     return report
 
