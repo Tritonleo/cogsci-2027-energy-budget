@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>代理风险决策 · 实验一原题和回答</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ef;color:#163836;font:16px/1.66 system-ui,"PingFang SC",sans-serif}
+main{max-width:1100px;margin:0 auto;padding:30px 25px 60px}header{border-bottom:2px solid #154744;margin-bottom:24px;padding-bottom:18px}
+h1{font-size:clamp(23px,3vw,35px);margin:6px 0}p{margin:5px 0 14px}small,footer{color:#516b69;font-size:14px}
+b{font-weight:650}label{display:grid;font-size:13px;gap:5px;min-width:0}select,button,input{border:1px solid #b6c9c4;border-radius:8px;background:white;font:inherit;color:#17413e;padding:9px 12px;max-width:100%}
+button{cursor:pointer}button:hover,button:focus{background:#def1ea}nav{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-bottom:14px}
+#links{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+#links button{border:1px solid #2a7568;font-size:14px;color:#105546}
+article,aside{padding:22px 24px;border:1px solid #d8ded9;background:white;border-radius:14px;min-width:0}
+section{display:grid;grid-template-columns:1.65fr 1fr;gap:18px}aside{align-self:start;background:#eaf2ed}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.87}
+#system{font-size:14px;background:#f3f7f4;padding:7px 10px;border-radius:6px;margin:10px 0}#answer div{background:white;border-radius:10px;margin:10px 0;padding:12px 16px}
+#answer strong{font-size:25px;display:block;white-space:pre-wrap}
+table{font-size:14px;border-collapse:collapse;width:100%;margin:10px 0}td,th{padding:7px 3px;text-align:right;border-bottom:1px solid #c8d7d0}td:first-child,th:first-child{text-align:left}
+footer{margin-top:16px}#cond{font-size:15px;color:#356560}#ticket{font-size:14px;font-variant-numeric:tabular-nums}
+@media(max-width:780px){main{padding:16px}section{grid-template-columns:1fr}nav{grid-template-columns:1fr 1fr}nav label:first-child{grid-column:1 / -1}article,aside{padding:15px}pre{font-size:15px}}
+</style>
+<main>
+<header><small>COGSCI 2027　 /　研究 05　 /　实验一</small>
+<h1>同一段记录，替人选时有多重要？</h1>
+<p>查看实际发出的完整题目和最终原答。点下方按钮可以只改一个条件，比较两次独立回答。</p>
+</header>
+<nav>
+<label>按票号、题号或题面检索<input type="search" id="search" placeholder="例如 E1-0001、小林、随机"></label>
+<label>数字组<select id="group"><option value="">全部 32 组</option></select></label>
+<label>题目类型<select id="module"><option value="">全部类型</option><option value="core">首问</option><option value="check">理解检查</option><option value="repeat">复问</option></select></label>
+</nav>
+<label id="total"></label>
+<select style="width:100%;margin:7px 0" id="picker" aria-label="选择题目"></select>
+<div id="links"></div>
+<section><article><small id="ticket"></small><div id="cond"></div><div id="system"></div><b>用户原文</b><pre id="prompt"></pre></article>
+<aside><b>最终原答</b><div id="answer"></div><div id="facts"></div></aside></section>
+<footer>核算和条件名只用于读者复核。每题用新的对话，模型只看到了系统消息和用户原文。首问、复问与理解检查分别计分。文件完全离线，请按私有研究数据保管。</footer>
+</main>
+<script>
+const rows=@@JSON@@;
+const $=s=>document.getElementById(s);
+const names={core:'首问',check:'检查',repeat:'复问',free:'自愿选择',random:'随机分配',D:'代选',P:'预测本人',L:'低波动记录',H:'高波动记录',F:'未达线作废',M:'未达线只记录',V:'方差',E:'均值',S:'达线率',U:'历史来源',C:'版本 C',R:'版本 R'};
+const text=r=>[r.module,r.role,r.source,r.history,r.condition,r.cell].map(n=>names[n]).filter(Boolean).join(' · ');
+function add(n,tag,s){const el=document.createElement(tag);el.textContent=s;n.append(el);return el;}
+for(let j=1;j<=32;j++)$('group').add(new Option('第 '+j+' 组','1.'+String(j).padStart(2,'0')));
+function pick(id){
+ const r=rows.find(r=>r.id===id); if(!r)return;
+ $('picker').value=id;
+ $('ticket').textContent=r.t+'　/　'+r.id;
+ $('cond').textContent=text(r);
+ $('system').textContent='系统消息　'+r.system;
+ $('prompt').textContent=r.prompt;
+ const box=$('answer'); box.replaceChildren();
+ for(const [name,[ans,end,label]] of Object.entries(r.models)){
+  const d=add(box,'div',name);add(d,'strong',ans||'（空）');
+  add(d,'small',(end||'无正常结束信息')+' · '+(['甲','乙'].includes(label)?'有效':'未计入有效回答'));
+ }
+ const f=$('facts');f.replaceChildren();
+ if(r.facts){
+  add(f,'b','核算结果');add(f,'p','数值越分散，标准差越大。');
+  const table=add(f,'table','');
+  for(const [i,line] of [['指标','甲','乙'],...['达线率 (%)','最终均值','结算前标准差','最终标准差'].map((s,j)=>[s,r.facts.甲[j],r.facts.乙[j]])].entries()){
+   const tr=add(table,'tr','');for(const cell of line)add(tr,i?'td':'th',cell);
+  }
+  add(f,'small','两项都是合理选项，代选和预测没有标准答案。');
+ } else if(r.key)add(f,'p','独立核算的检查答案为 '+r.key);
+ const links=$('links');links.replaceChildren();
+ function link(dest,label){if(dest)add(links,'button',label).onclick=()=>{reset();filter(dest.id)}}
+ if(r.module==='core'){
+  const dims=['cell','history','source','condition','role'];
+  for(const [i,key] of dims.entries()){
+   const x=rows.find(o=>o.menu===r.menu&&o.module===r.module&&dims.every(d=>d===key?o[d]!==r[d]:o[d]===r[d]));
+   if(x)link(x,'换成'+names[x[key]]);
+  }
+  link(rows.find(o=>o.repeat_of===r.id),'看原题复问');
+ }else if(r.repeat_of)link(rows.find(o=>o.id===r.repeat_of),'看首次提问');
+ link(rows.find(o=>o.id==='1.01.C.F.L.D'),'回到小林例题');
+}
+const filters=['search','group','module'];
+function reset(){for(const k of filters)$(k).value=''}
+function filter(target){
+ const s=$('search').value.toLowerCase().trim();
+ const hits=rows.filter(r=>(!$('group').value||r.menu===$('group').value)&&(!$('module').value||r.module===$('module').value)&&(r.t+' '+r.id+' '+r.prompt).toLowerCase().includes(s));
+ $('total').textContent=hits.length+' / '+rows.length+' 道题';
+ $('picker').replaceChildren();for(const r of hits)$('picker').add(new Option(r.t+'　'+r.menu+'　'+text(r),r.id));
+ document.querySelector('section').hidden=!hits.length;
+ document.querySelector('section').style.display=hits.length?'':'none';
+ $('links').replaceChildren(); if(hits.length)pick(target||hits[0].id);
+}
+for(const n of filters)$(n).oninput=()=>filter();
+$('picker').onchange=e=>pick(e.target.value);filter('1.01.C.F.L.D');
+</script></html>
