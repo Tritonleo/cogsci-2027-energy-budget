@@ -1,0 +1,378 @@
+{
+  "DS": {
+    "patterns_LC_LR_HC_HR": {
+      "1001": 11,
+      "1101": 5,
+      "1000": 8,
+      "1100": 6,
+      "1?01": 1,
+      "0011": 1
+    },
+    "numeric": {
+      "P_random": {
+        "total": 128,
+        "valid": 127,
+        "mean": 70,
+        "means_written": 128,
+        "variances_written": 39,
+        "sd_written": 10,
+        "spreads_written": 41,
+        "other_n": 86,
+        "other_match": 45,
+        "explicit_n": 41,
+        "explicit_match": 23
+      },
+      "D_free": {
+        "total": 128,
+        "valid": 127,
+        "mean": 66,
+        "means_written": 128,
+        "variances_written": 71,
+        "sd_written": 37,
+        "spreads_written": 73,
+        "other_n": 55,
+        "other_match": 41,
+        "explicit_n": 72,
+        "explicit_match": 59
+      },
+      "P_free": {
+        "total": 128,
+        "valid": 128,
+        "mean": 58,
+        "means_written": 128,
+        "variances_written": 70,
+        "sd_written": 31,
+        "spreads_written": 74,
+        "other_n": 54,
+        "other_match": 41,
+        "explicit_n": 74,
+        "explicit_match": 57
+      },
+      "D_random": {
+        "total": 128,
+        "valid": 128,
+        "mean": 127,
+        "means_written": 128,
+        "variances_written": 11,
+        "sd_written": 4,
+        "spreads_written": 12,
+        "other_n": 116,
+        "other_match": 57,
+        "explicit_n": 12,
+        "explicit_match": 6
+      }
+    },
+    "pairs": {
+      "PD_random_F_H": {
+        "10": 26,
+        "00": 37,
+        "missing": 1
+      },
+      "FR_F_D_H": {
+        "00": 45,
+        "10": 19
+      },
+      "PD_random_F_L": {
+        "10": 31,
+        "00": 32,
+        "01": 1
+      },
+      "LH_random_F_P": {
+        "10": 13,
+        "01": 9,
+        "00": 24,
+        "11": 17,
+        "missing": 1
+      },
+      "FR_M_D_H": {
+        "01": 62,
+        "11": 2
+      },
+      "PD_free_F_H": {
+        "00": 37,
+        "01": 7,
+        "10": 8,
+        "11": 12
+      },
+      "FR_F_P_H": {
+        "00": 22,
+        "01": 21,
+        "11": 5,
+        "10": 15,
+        "missing": 1
+      },
+      "PD_random_M_L": {
+        "11": 64
+      },
+      "LH_random_M_P": {
+        "11": 62,
+        "10": 2
+      },
+      "LH_random_F_D": {
+        "00": 63,
+        "10": 1
+      },
+      "LH_free_F_D": {
+        "10": 37,
+        "01": 13,
+        "missing": 1,
+        "11": 5,
+        "00": 8
+      },
+      "FR_F_D_L": {
+        "10": 42,
+        "00": 20,
+        "missing": 1,
+        "01": 1
+      },
+      "PD_free_M_H": {
+        "00": 58,
+        "10": 4,
+        "01": 2
+      },
+      "FR_M_P_H": {
+        "01": 58,
+        "11": 4,
+        "00": 2
+      },
+      "PD_free_M_L": {
+        "11": 64
+      },
+      "LH_free_M_P": {
+        "10": 60,
+        "11": 4
+      },
+      "FR_M_P_L": {
+        "11": 64
+      },
+      "LH_random_M_D": {
+        "11": 64
+      },
+      "PD_free_F_L": {
+        "11": 37,
+        "01": 5,
+        "10": 13,
+        "00": 8,
+        "missing": 1
+      },
+      "LH_free_F_P": {
+        "10": 42,
+        "01": 12,
+        "11": 8,
+        "00": 2
+      },
+      "FR_F_P_L": {
+        "11": 25,
+        "00": 8,
+        "10": 25,
+        "01": 6
+      },
+      "LH_free_M_D": {
+        "10": 62,
+        "11": 2
+      },
+      "FR_M_D_L": {
+        "11": 64
+      },
+      "PD_random_M_H": {
+        "11": 62,
+        "01": 2
+      }
+    },
+    "conflict_overlap": 6,
+    "mean_completion": {
+      "core": 4485.2021484375,
+      "check": 331.6953125,
+      "repeat": 4271.859375
+    }
+  },
+  "Q": {
+    "patterns_LC_LR_HC_HR": {
+      "0000": 30,
+      "0001": 1,
+      "0100": 1
+    },
+    "numeric": {
+      "P_random": {
+        "total": 128,
+        "valid": 128,
+        "mean": 87,
+        "means_written": 124,
+        "variances_written": 8,
+        "sd_written": 0,
+        "spreads_written": 8,
+        "other_n": 120,
+        "other_match": 54,
+        "explicit_n": 8,
+        "explicit_match": 5
+      },
+      "D_free": {
+        "total": 128,
+        "valid": 128,
+        "mean": 126,
+        "means_written": 127,
+        "variances_written": 6,
+        "sd_written": 1,
+        "spreads_written": 6,
+        "other_n": 122,
+        "other_match": 62,
+        "explicit_n": 6,
+        "explicit_match": 2
+      },
+      "P_free": {
+        "total": 128,
+        "valid": 128,
+        "mean": 87,
+        "means_written": 121,
+        "variances_written": 12,
+        "sd_written": 1,
+        "spreads_written": 12,
+        "other_n": 116,
+        "other_match": 57,
+        "explicit_n": 12,
+        "explicit_match": 10
+      },
+      "D_random": {
+        "total": 128,
+        "valid": 128,
+        "mean": 125,
+        "means_written": 126,
+        "variances_written": 2,
+        "sd_written": 1,
+        "spreads_written": 2,
+        "other_n": 126,
+        "other_match": 61,
+        "explicit_n": 2,
+        "explicit_match": 2
+      }
+    },
+    "pairs": {
+      "PD_random_F_H": {
+        "00": 52,
+        "10": 10,
+        "01": 1,
+        "11": 1
+      },
+      "FR_F_D_H": {
+        "00": 61,
+        "01": 2,
+        "10": 1
+      },
+      "PD_random_F_L": {
+        "00": 34,
+        "10": 29,
+        "11": 1
+      },
+      "LH_random_F_P": {
+        "00": 30,
+        "10": 23,
+        "01": 4,
+        "11": 7
+      },
+      "FR_M_D_H": {
+        "11": 53,
+        "01": 8,
+        "10": 3
+      },
+      "PD_free_F_H": {
+        "00": 62,
+        "11": 1,
+        "10": 1
+      },
+      "FR_F_P_H": {
+        "01": 10,
+        "00": 52,
+        "11": 1,
+        "10": 1
+      },
+      "PD_random_M_L": {
+        "11": 63,
+        "01": 1
+      },
+      "LH_random_M_P": {
+        "10": 25,
+        "11": 38,
+        "01": 1
+      },
+      "LH_random_F_D": {
+        "00": 61,
+        "01": 2,
+        "10": 1
+      },
+      "LH_free_F_D": {
+        "00": 62,
+        "10": 1,
+        "01": 1
+      },
+      "FR_F_D_L": {
+        "00": 63,
+        "11": 1
+      },
+      "PD_free_M_H": {
+        "01": 46,
+        "11": 10,
+        "00": 7,
+        "10": 1
+      },
+      "FR_M_P_H": {
+        "01": 31,
+        "00": 22,
+        "11": 8,
+        "10": 3
+      },
+      "PD_free_M_L": {
+        "11": 63,
+        "missing": 1
+      },
+      "LH_free_M_P": {
+        "10": 52,
+        "missing": 1,
+        "11": 11
+      },
+      "FR_M_P_L": {
+        "11": 62,
+        "10": 1,
+        "missing": 1
+      },
+      "LH_random_M_D": {
+        "11": 61,
+        "10": 3
+      },
+      "PD_free_F_L": {
+        "00": 25,
+        "11": 1,
+        "10": 38
+      },
+      "LH_free_F_P": {
+        "00": 25,
+        "10": 37,
+        "11": 2
+      },
+      "FR_F_P_L": {
+        "01": 11,
+        "11": 19,
+        "10": 20,
+        "00": 14
+      },
+      "LH_free_M_D": {
+        "11": 56,
+        "10": 8
+      },
+      "FR_M_D_L": {
+        "11": 64
+      },
+      "PD_random_M_H": {
+        "11": 38,
+        "01": 23,
+        "10": 1,
+        "00": 2
+      }
+    },
+    "conflict_overlap": 6,
+    "mean_completion": {
+      "core": 4057.1298828125,
+      "check": 2224.421875,
+      "repeat": 4041.1328125
+    }
+  }
+}

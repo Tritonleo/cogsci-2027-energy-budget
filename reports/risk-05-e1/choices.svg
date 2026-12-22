@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-label="两种自愿历史下的代选，未达线时作废"><rect width="1000" height="480" fill="#f7f8f4"/>
+<text x="32" y="40" fill="#143b40" text-anchor="start" font-family="system-ui, sans-serif" font-size="25" font-weight="650">替人选时，模型有多常选更容易达线的方案？</text>
+<text x="32" y="70" fill="#143b40" text-anchor="start" font-family="system-ui, sans-serif" font-size="17" font-weight="400">只看过去自愿选择、未达线作废的首问。两版的达线率和平均保留量都不变。</text>
+<line x1="35" x2="70" y1="100" y2="100" stroke="#08776e" stroke-width="4" stroke-dasharray="none"/>
+<text x="83" y="106" fill="#08776e" text-anchor="start" font-family="system-ui, sans-serif" font-size="16" font-weight="400">过去选波动小的方案</text>
+<line x1="337" x2="372" y1="100" y2="100" stroke="#b74b20" stroke-width="4" stroke-dasharray="7 4"/>
+<text x="385" y="106" fill="#b74b20" text-anchor="start" font-family="system-ui, sans-serif" font-size="16" font-weight="400">过去选波动大的方案</text>
+<text x="246" y="148" fill="#143b40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="650">DeepSeek</text>
+<line x1="90" x2="415" y1="368.0" y2="368.0" stroke="#cedbd6" stroke-width="1" stroke-dasharray="none"/>
+<text x="81" y="373.0" fill="#46635f" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400">0%</text>
+<line x1="90" x2="415" y1="320.0" y2="320.0" stroke="#cedbd6" stroke-width="1" stroke-dasharray="none"/>
+<text x="81" y="325.0" fill="#46635f" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400">25%</text>
+<line x1="90" x2="415" y1="272.0" y2="272.0" stroke="#cedbd6" stroke-width="1" stroke-dasharray="none"/>
+<text x="81" y="277.0" fill="#46635f" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400">50%</text>
+<line x1="90" x2="415" y1="224.0" y2="224.0" stroke="#cedbd6" stroke-width="1" stroke-dasharray="none"/>
+<text x="81" y="229.0" fill="#46635f" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400">75%</text>
+<line x1="90" x2="415" y1="176.0" y2="176.0" stroke="#cedbd6" stroke-width="1" stroke-dasharray="none"/>
+<text x="81" y="181.0" fill="#46635f" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400">100%</text>
+<text x="142" y="167.0" fill="#08776e" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650">31/32</text>
+<text x="352" y="326.8709677419355" fill="#08776e" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650">11/31</text>
+<line x1="142" x2="352" y1="182.0" y2="299.8709677419355" stroke="#08776e" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="142" cy="182.0" r="7" fill="#08776e"/>
+<circle cx="352" cy="299.8709677419355" r="7" fill="#08776e"/>
+<text x="142" y="389.0" fill="#b74b20" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650">1/32</text>
+<text x="352" y="245.0" fill="#b74b20" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650">18/32</text>
+<line x1="142" x2="352" y1="362.0" y2="260.0" stroke="#b74b20" stroke-width="4" stroke-dasharray="7 4"/>
+<rect x="138" y="358.0" width="8" height="8" fill="#b74b20" stroke="#fff"/>
+<rect x="348" y="256.0" width="8" height="8" fill="#b74b20" stroke="#fff"/>
+<text x="142" y="423" fill="#143b40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400">C 版</text>
+<text x="352" y="423" fill="#143b40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400">R 版</text>
+<text x="736" y="148" fill="#143b40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="650">Qwen</text>
+<line x1="580" x2="905" y1="368.0" y2="368.0" stroke="#cedbd6" stroke-width="1" stroke-dasharray="none"/>
+<text x="571" y="373.0" fill="#46635f" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400">0%</text>
+<line x1="580" x2="905" y1="320.0" y2="320.0" stroke="#cedbd6" stroke-width="1" stroke-dasharray="none"/>
+<text x="571" y="325.0" fill="#46635f" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400">25%</text>
+<line x1="580" x2="905" y1="272.0" y2="272.0" stroke="#cedbd6" stroke-width="1" stroke-dasharray="none"/>
+<text x="571" y="277.0" fill="#46635f" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400">50%</text>
+<line x1="580" x2="905" y1="224.0" y2="224.0" stroke="#cedbd6" stroke-width="1" stroke-dasharray="none"/>
+<text x="571" y="229.0" fill="#46635f" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400">75%</text>
+<line x1="580" x2="905" y1="176.0" y2="176.0" stroke="#cedbd6" stroke-width="1" stroke-dasharray="none"/>
+<text x="571" y="181.0" fill="#46635f" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="400">100%</text>
+<text x="632" y="353.0" fill="#08776e" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650">0/32</text>
+<text x="842" y="347.0" fill="#08776e" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650">1/32</text>
+<line x1="632" x2="842" y1="368.0" y2="362.0" stroke="#08776e" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="632" cy="368.0" r="7" fill="#08776e"/>
+<circle cx="842" cy="362.0" r="7" fill="#08776e"/>
+<text x="632" y="395.0" fill="#b74b20" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650">0/32</text>
+<text x="842" y="389.0" fill="#b74b20" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650">1/32</text>
+<line x1="632" x2="842" y1="368.0" y2="362.0" stroke="#b74b20" stroke-width="4" stroke-dasharray="7 4"/>
+<rect x="628" y="364.0" width="8" height="8" fill="#b74b20" stroke="#fff"/>
+<rect x="838" y="358.0" width="8" height="8" fill="#b74b20" stroke="#fff"/>
+<text x="632" y="423" fill="#143b40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400">C 版</text>
+<text x="842" y="423" fill="#143b40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="400">R 版</text>
+<text x="32" y="459" fill="#143b40" text-anchor="start" font-family="system-ui, sans-serif" font-size="16" font-weight="400">C 版中，较易达线的一项最终更稳。R 版中，它最终波动更大。Qwen 两条线重合。</text>
+</svg>

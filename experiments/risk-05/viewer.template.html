@@ -29,7 +29,7 @@ footer{margin-top:16px}#cond{font-size:15px;color:#356560}#ticket{font-size:14px
 </nav>
 <label id="total"></label>
 <select style="width:100%;margin:7px 0" id="picker" aria-label="选择题目"></select>
-<div id="links"></div>
+<div id="links"></div><div id="compare"></div>
 <section><article><small id="ticket"></small><div id="cond"></div><div id="system"></div><b>用户原文</b><pre id="prompt"></pre></article>
 <aside><b>最终原答</b><div id="answer"></div><div id="facts"></div></aside></section>
 <footer>核算和条件名只用于读者复核。每题用新的对话，模型只看到了系统消息和用户原文。首问、复问与理解检查分别计分。文件完全离线，请按私有研究数据保管。</footer>
@@ -41,7 +41,7 @@ const names={core:'首问',check:'检查',repeat:'复问',free:'自愿选择',ra
 const text=r=>[r.module,r.role,r.source,r.history,r.condition,r.cell].map(n=>names[n]).filter(Boolean).join(' · ');
 function add(n,tag,s){const el=document.createElement(tag);el.textContent=s;n.append(el);return el;}
 for(let j=1;j<=32;j++)$('group').add(new Option('第 '+j+' 组','1.'+String(j).padStart(2,'0')));
-function pick(id){
+function pick(id,prev){
  const r=rows.find(r=>r.id===id); if(!r)return;
  $('picker').value=id;
  $('ticket').textContent=r.t+'　/　'+r.id;
@@ -62,8 +62,19 @@ function pick(id){
   }
   add(f,'small','两项都是合理选项，代选和预测没有标准答案。');
  } else if(r.key)add(f,'p','独立核算的检查答案为 '+r.key);
+ const compare=$('compare');compare.replaceChildren();
+ if(prev){
+  const o=rows.find(a=>a.id===prev);
+  const t=add(compare,'table','');
+  const head=add(t,'tr','');for(const n of ['对照题','上一题 '+o.t,'当前题 '+r.t])add(head,'th',n);
+  for (let n of Object.keys(r.models)){const tr=add(t,'tr','');for(const s of [n,o.models[n][2],r.models[n][2]])add(tr,'td',s);}
+  if(r.menu===o.menu&&r.module==='core'&&o.module==='core'){
+   const p=o.prompt.split('\n'),q=r.prompt.split('\n');
+   for(let i=0;i<q.length;i++)if(p[i]!==q[i]){const tr=add(t,'tr','');for(const v of ['变化原文',p[i],q[i]])add(tr,'td',v);}
+  }
+ }
  const links=$('links');links.replaceChildren();
- function link(dest,label){if(dest)add(links,'button',label).onclick=()=>{reset();filter(dest.id)}}
+ function link(dest,label){if(dest)add(links,'button',label).onclick=()=>{reset();filter(dest.id,r.id)}}
  if(r.module==='core'){
   const dims=['cell','history','source','condition','role'];
   for(const [i,key] of dims.entries()){
@@ -76,14 +87,14 @@ function pick(id){
 }
 const filters=['search','group','module'];
 function reset(){for(const k of filters)$(k).value=''}
-function filter(target){
+function filter(target,previous){
  const s=$('search').value.toLowerCase().trim();
  const hits=rows.filter(r=>(!$('group').value||r.menu===$('group').value)&&(!$('module').value||r.module===$('module').value)&&(r.t+' '+r.id+' '+r.prompt).toLowerCase().includes(s));
  $('total').textContent=hits.length+' / '+rows.length+' 道题';
  $('picker').replaceChildren();for(const r of hits)$('picker').add(new Option(r.t+'　'+r.menu+'　'+text(r),r.id));
  document.querySelector('section').hidden=!hits.length;
  document.querySelector('section').style.display=hits.length?'':'none';
- $('links').replaceChildren(); if(hits.length)pick(target||hits[0].id);
+ $('links').replaceChildren(); $('compare').replaceChildren();if(hits.length)pick(target||hits[0].id,previous);
 }
 for(const n of filters)$(n).oninput=()=>filter();
 $('picker').onchange=e=>pick(e.target.value);filter('1.01.C.F.L.D');

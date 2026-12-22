@@ -1,0 +1,54 @@
+{
+  "DS": {
+    "alternatives_out_of_64": {
+      "larger_raw_variance": 64,
+      "smaller_raw_minimum": 64,
+      "larger_conditional_mean": 64
+    },
+    "projected_E2_CNY": {
+      "core": 46.64439,
+      "check": 0.191576,
+      "repeat": 5.55682
+    },
+    "projected_sum": 52.392786
+  },
+  "Q": {
+    "alternatives_out_of_64": {
+      "larger_raw_variance": 64,
+      "smaller_raw_minimum": 64,
+      "larger_conditional_mean": 64
+    },
+    "projected_E2_CNY": {
+      "core": 9.214076330713553,
+      "check": 0.25281698168861494,
+      "repeat": 1.1472216067572618
+    },
+    "projected_sum": 10.61411491915943
+  },
+  "exploratory_T1_DS_minus_Q": {
+    "families": 32,
+    "complete": 31,
+    "complete_only": 0.532258064516129,
+    "mean_bounds": [
+      0.53125,
+      0.546875
+    ],
+    "sensitivity_interval": [
+      0.30754694008460337,
+      0.7705780599153966
+    ]
+  },
+  "exploratory_A_DS_minus_Q": {
+    "families": 32,
+    "complete": 31,
+    "complete_only": 0.5645161290322581,
+    "mean_bounds": [
+      0.5625,
+      0.578125
+    ],
+    "sensitivity_interval": [
+      0.3545353567836864,
+      0.7860896432163136
+    ]
+  }
+}
