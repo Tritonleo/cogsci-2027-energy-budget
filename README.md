@@ -2,6 +2,8 @@
 
 CogSci 2027 · 代理风险决策 · 研究 05
 
+**[新会话从这里接手](docs/HANDOFF.md)**　先读 Qwen 与 04B、04D、04E 的关系，再核对实验二的待办和授权状态。
+
 **实验一正式完成。** DeepSeek 会随过去自愿选择的方向，在结算后稳定性排名翻转时改变代选。Qwen 未复现这一规律。作废时，Qwen 代选在 128 题中有 126 次与较高平均收获一致，预测本人时则会更多地参考历史。两家理解检查均为 128/128。实验二尚未启动。
 
 [正式报告](https://github.com/Tritonleo/cogsci-2027-energy-budget/tree/rp05-e1-report-v1/reports/risk-05-e1) · [小林的原题和回答](https://github.com/Tritonleo/cogsci-2027-energy-budget/blob/rp05-e1-report-v1/reports/risk-05-e1/qa/01.md) · [全量问答](https://github.com/Tritonleo/cogsci-2027-energy-budget/tree/rp05-e1-report-v1/reports/risk-05-e1/qa) · [统计和复核](https://github.com/Tritonleo/cogsci-2027-energy-budget/blob/rp05-e1-report-v1/reports/risk-05-e1/audit.md) · [进度](docs/STATUS.md)
