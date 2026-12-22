@@ -37,7 +37,7 @@ def score(responses):
     ms={m['id']:m for m in read('menus.jsonl')}
     blocks=defaultdict(lambda:[0.,0.])
     for q in read('draft.jsonl'):
-        if q['module']!='core':continue
+        if q['module']!='core' or q['source']!='free':continue
         m=ms[q['menu']]
         term=terms(m,q)
         if term is None:continue
@@ -53,7 +53,7 @@ def fixtures():
     ms={m['id']:m for m in read('menus.jsonl')}
     out=defaultdict(dict)
     for q in read('draft.jsonl'):
-        if q['module']!='core':continue
+        if q['module']!='core' or q['source']!='free':continue
         m=ms[q['menu']];s,e,v=keys(m,q)
         pair=m['cells'][q['cell']]
         raw=m['A'] if moments(pair[0],0)[2]>moments(pair[1],0)[2] else m['B']

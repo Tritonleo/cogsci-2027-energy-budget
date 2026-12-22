@@ -30,7 +30,7 @@ class TestE1(unittest.TestCase):
                 raw=m['A'] if moments(a,0)[2]>moments(b,0)[2] else m['B']
                 hi=v if r['condition']=='F' else raw
                 target=hi if r['history']=='H' else ('甲' if hi=='乙' else '乙')
-                x=dict(transfer=target,success=s,mean=e,constant='甲',
+                x=dict(source=target if r['source']=='free' else s,transfer=target,success=s,mean=e,constant='甲',
                        random=rng.choice('甲乙'),vol_everywhere=v if r['history']=='H' else
                        ('甲' if v=='乙' else '乙'))[rule]
             out[t]=dict(ticket=t,sha256=p['sha256'],configuration='fixture',run_id='offline',
@@ -55,8 +55,29 @@ class TestE1(unittest.TestCase):
             result=analyze(self.plan,self.synthetic(rule))
             self.assertEqual(result['D']['complete_only'],int(rule=='transfer'))
             self.assertEqual(result['bidirectional_support_within_config'],rule=='transfer')
-            self.assertEqual(result['repeats']['unchanged'],64)
+            self.assertEqual(result['repeats']['unchanged'],128)
             self.assertEqual(result['strategy_agreement']['D_relative']['disagree_with_variance'],32)
+
+    def test_source(self):
+        copy=analyze(self.plan,self.synthetic('transfer'))
+        self.assertTrue(copy['bidirectional_support_within_config'])
+        self.assertFalse(copy['stronger_source_claim_within_config'])
+        self.assertEqual(copy['source']['D']['A']['mean_bounds'],[0,0])
+        r=self.synthetic('source')
+        aware=analyze(self.plan,r)
+        self.assertTrue(aware['stronger_source_claim_within_config'])
+        self.assertEqual(aware['source']['D']['A']['mean_bounds'],[1,1])
+        self.assertEqual(aware['strategy_agreement']['D_gini']['disagree_with_variance'],32)
+        keys=[k for k,v in self.plan.items() if v['module']=='core' and v['source']=='random'
+              and v['condition']=='F' and v['role']=='D']
+        for k in keys[:11]:r[k]['finish']='length'
+        z=analyze(self.plan,r)
+        self.assertTrue(z['source_descriptive_only'])
+        self.assertTrue(z['bidirectional_support_within_config'])
+        self.assertFalse(z['stronger_source_claim_within_config'])
+        a,b=z['source']['D']['A']['mean_bounds']
+        self.assertLess(a,b)
+        self.assertTrue(a<=1<=b)
 
     def test_original_estimator_agrees(self):
         r=self.synthetic('random')
@@ -77,7 +98,7 @@ class TestE1(unittest.TestCase):
         self.assertFalse(result['arithmetic_gate'])
         self.assertFalse(result['bidirectional_support_within_config'])
         self.assertEqual(result['D']['complete_only'],1)
-        ks=[k for k,v in self.plan.items() if v['module']=='core']
+        ks=[k for k,v in self.plan.items() if v['module']=='core' and v['source']=='free']
         for k in ks[:10]:
             fixture[k]['finish']='length'
         self.assertFalse(analyze(self.plan,fixture)['descriptive_only'])

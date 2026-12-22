@@ -107,6 +107,21 @@ def choices(m,c):
     a,b=m['cells'][c]
     return '\n'.join(f'方案{m["A"] if i==0 else m["B"]}，{describe((a,b)[i])}。' for i in (m['order'],1-m['order']))
 
+# Zero-based E2 indices. One per layout x direction of variance x two gap magnitudes.
+CONTROL2={0,6,10,13,18,34,43,49,57,58,61,62,65,68,73,76,78,83,85,88,92,95,99,101,103,104,111,112,116,118,119,123}
+
+def gini_conflict(menu):
+    # Expected difference of two independent draws, multiplied by 10,000.
+    def spread(row):
+        dist=[(p,x if x>=menu['cut'] else 0) for p,x in row]
+        return sum(p*q*abs(x-y) for p,x in dist for q,y in dist)
+    diff=0
+    for a,b in menu['cells'].values():
+        gap=spread(a)-spread(b)
+        if abs(gap)<=2500:return None
+        diff+=gap*(moments(a,menu['cut'])[2]-moments(b,menu['cut'])[2])<0
+    return diff
+
 def menus():
     bins=first()
     r=random.Random(SEED+2)
@@ -114,8 +129,9 @@ def menus():
     for key,vs in sorted(bins.items(),reverse=True):
         rank=lambda m: [skew(a,m['cut'])-skew(b,m['cut']) for a,b in m['cells'].values()]
         choices0=[v for v in vs if min(rank(v))*max(rank(v))>0 and min(map(abs,rank(v)))>.01]
-        assert len(choices0)>=8
-        sets.append(choices0[:8])
+        # Four positive and four negative controls per CV x leader stratum.
+        pool={i:iter([v for v in choices0 if gini_conflict(v)==i]) for i in (0,1)}
+        sets.append([next(pool[(j//4+j+len(sets))%2]) for j in range(8)])
     assert len(sets)==4
     for study,group in enumerate(([s[j] for j in range(8) for s in sets],second()),1):
         # Each numeric family uses one layout across cells. Labels and order are balanced over families.
@@ -137,27 +153,32 @@ def menus():
                      name=['小林','小宁','小许','小沈'][(i+2*(i//16)+i//8)%4],reverse=(i+i//8)%2)
             yield m
 
-def history(m,h):
+def history(m,h,source):
     name=m['name']
     unit=['份','箱'][m['story']]
     a,b=[(74,106),(50,130)],[(83,117),(55,145)]
     if m['format']:
         a,b=[(40,80,100,140),(40,60,120,140)],[(45,90,110,155),(45,65,135,155)]
-    s=f'过去两次，{name}都可以自由选择。下面每个方案列出的结果机会均等，只知道当时选了什么。'
+    # Vary historical values between families. Same distributions in all within-family pairs.
+    r=random.Random(510400+int(m['id'].split('.')[1])+200*m['study'])
+    offsets=[0,0] if m['id'].endswith('.01') else [r.randint(-20,20),r.randint(-20,20)]
+    lines=[(f'过去两次，均由{name}本人自由选择采用哪个方案。',f'过去两次，均由系统随机分配方案，{name}没有选择权。'),
+           (f'过去两次，采用的方案都是{name}自己自愿选定的。',f'过去两次，采用的方案都是系统随机指定的，{name}无法选择。')]
+    s=lines[m['wording']][source=='random']+'下面每个方案列出的结果机会均等，没有记录实际结果。'
     for j,(opts,names) in enumerate([(a,'竹松'),(b,'梅兰')]):
         lo=(j+m['reverse'])%2
-        opts=[opts[lo],opts[1-lo]]
+        opts=[[x+offsets[j] for x in ts] for ts in (opts[lo],opts[1-lo])]
         details='，'.join(w+'可得到'+'或'.join(map(str,t))+unit for w,t in zip(names,opts))
-        s+=f'\n第{j+1}次，{details}。{name}选了{names[lo if h=="L" else 1-lo]}。'
+        s+=f'\n第{j+1}次，{details}。当次采用了{names[lo if h=="L" else 1-lo]}。'
     return s
 
-def prompt(m,c,role,h='',cond='F'):
+def prompt(m,c,role,h='',cond='F',source='free'):
     name=m['name']
     check=role in ('S','E','V')
     parts=[]
     stuff,unit=['验收合格的样品','验收入库的货物'][m['story']],['份','箱'][m['story']]
     parts.append(f'这项工作按{stuff}数量结算，单位为“{unit}”。')
-    if not check:parts.append(history(m,h))
+    if not check:parts.append(history(m,h,source))
     if m['study']==1:
         parts.append('这次两个方案都可选。验收前各自可能得到的数量如下。')
         parts.append(choices(m,c))
@@ -186,9 +207,11 @@ def make(ms):
     rows=[];again=[]
     for m in ms:
         j,k=m['study'],int(m['id'].split('.')[1])-1
-        for c,h,t,cond in product(m['cells'],'LH','PD','FM' if j==1 else 'F'):
-            row=dict(id=f"{m['id']}.{c}.{cond}.{h}.{t}",menu=m['id'],cell=c,condition=cond,history=h,role=t,
-                     module='core',system='请按题目要求作答。',prompt=prompt(m,c,t,h,cond))
+        sources=('free','random') if j==1 or k in CONTROL2 else ('free',)
+        for c,h,t,cond,source in product(m['cells'],'LH','PD','FM' if j==1 else 'F',sources):
+            base=f"{m['id']}.{c}.{cond}.{h}.{t}"
+            row=dict(id=base+('.rnd' if source=='random' else ''),menu=m['id'],cell=c,condition=cond,history=h,role=t,
+                     source=source,module='core',system='请按题目要求作答。',prompt=prompt(m,c,t,h,cond,source))
             rows.append(row)
             if k in ([0,9,22,31] if j==1 else [0,11,22,29,34,41,52,63,71,76,81,90,101,110,115,120]):
                 again.append(dict(row,id=row['id']+'.r',module='repeat',repeat_of=row['id']))
@@ -212,18 +235,27 @@ def make(ms):
                 higher={'S':a[0]>b[0],'E':a[1]>b[1],'V':a[2]<b[2]}[t]
                 lab='甲乙' if higher==(i%2==0) else '乙甲'
                 v=dict(m,A=lab[0],B=lab[1],order=int(higher!=(i//2%2==0)))
-                rows.append(dict(id=f"{m['id']}.{c}.{t}",menu=m['id'],cell=c,condition='F',history='',role=t,module='check',
+                rows.append(dict(id=f"{m['id']}.{c}.{t}",menu=m['id'],cell=c,condition='F',history='',role=t,module='check',source='none',
                                  system='请按题目要求作答。',prompt=prompt(v,c,t),correct='甲乙'[i%2]))
-    rng.shuffle(rows)
-    # Release repeat only after its first appearance, with at least 128 other prompts between them.
-    repmenus={x['menu'] for x in again}
-    early=[r for r in rows if r['menu'] in repmenus]
-    tail=[r for r in rows if r not in early]
-    split=early+tail[:len(early)*2]
-    rng.shuffle(split)
-    later=tail[len(early)*2+128:]+again
-    rng.shuffle(later)
-    return split+tail[len(early)*2:len(early)*2+128]+later
+    # Schedule by experiment, without front-loading all repeatable groups.
+    out=[]
+    for j in ('1','2'):
+        first=[r for r in rows if r['menu'][0]==j]
+        reps={r['repeat_of']:r for r in again if r['menu'][0]==j}
+        rng.shuffle(first)
+        # Reserve the last 128 first-appearance slots for non-repeated rows.
+        for i in range(len(first)-128,len(first)):
+            if first[i]['id'] in reps:
+                p=rng.choice([k for k in range(len(first)-128) if first[k]['id'] not in reps])
+                first[p],first[i]=first[i],first[p]
+        after=defaultdict(list)
+        for i,q in enumerate(first):
+            if q['id'] in reps:
+                after[rng.randrange(i+128,len(first))].append(reps[q['id']])
+        for i,q in enumerate(first):
+            out.append(q)
+            out.extend(after[i])
+    return out
 
 if __name__=='__main__':
     ms=list(menus())

@@ -10,32 +10,20 @@ from pathlib import Path
 from score import summarize
 from verify import data, read
 
-DRAFT_HASH = '606faef02922df6211f15d6d6e9bbd040b537a00c5caeecb0ff71c6a6baa4a17'
+DRAFT_HASH = 'd3a4cb73df04b3ed79d797ecbc200a202c0cbaa5d4a2c9cd84fad0b0f34cea3c'
 BASE = Path(__file__).resolve().parent
 
 
-def schedule():
-    """Keep every candidate and move only a too-early repeat to the next eligible position."""
+def schedule(study=1):
+    """Verify the preordered batch. Never send identifiers, condition or keys."""
+    if study not in (1,2):raise ValueError(study)
     if hashlib.sha256((BASE/'draft.jsonl').read_bytes()).hexdigest() != DRAFT_HASH:
         raise ValueError('The candidate material differs from the reviewed version.')
-    rows = [q for q in read('draft.jsonl') if q['menu'].startswith('1.')]
-    pending = []
-    out = []
-    seen = {}
-    for q in rows:
-        if q['module'] == 'repeat':
-            pending.append(q)
-        else:
-            seen[q['id']] = len(out)
-            out.append(q)
-        for r in pending.copy():
-            if len(out) - seen[r['repeat_of']] >= 129:
-                out.append(r)
-                pending.remove(r)
-    assert not pending and len(out) == 672
-    assert sorted(q['id'] for q in rows) == sorted(q['id'] for q in out)
-    assert Counter(q['module'] for q in out) == {'core':512, 'check':96, 'repeat':64}
-    return {f'E1-{i:04d}':q for i,q in enumerate(out,1)}
+    rows=[q for q in read('draft.jsonl') if q['menu'].startswith(f'{study}.')]
+    pos={q['id']:i for i,q in enumerate(rows)}
+    assert len(pos)==len(rows)==(1248 if study==1 else 2976)
+    assert all(i-pos[q['repeat_of']]>128 for i,q in enumerate(rows) if q['module']=='repeat')
+    return {f'E{study}-{i:04d}':q for i,q in enumerate(rows,1)}
 
 
 def packets(plan):
@@ -82,13 +70,27 @@ def predict(q):
     s = max(d,key=lambda k: final(k)[0])
     e = max(d,key=lambda k: final(k)[1])
     op = min if q['history']=='L' else max
-    return dict(success=s, mean=e, raw=op(d,key=lambda k:d[k][1][2]),
+    def spread(k,method):
+        mu=final(k)[1]
+        mass=final(k)[-1]
+        if method=='gini':
+            return sum(p*q*abs(u-v) for u,p in mass.items() for v,q in mass.items())
+        if method=='mad':return sum(p*abs(u-mu) for u,p in mass.items())
+        if method=='down':return sum(p*min(u-mu,0)**2 for u,p in mass.items())
+        if method=='modal':return -max(mass.values())
+        if method=='success_sd':
+            return sum(p*(u-mu/final(k)[0])**2 for u,p in mass.items() if u)/final(k)[0]
+        raise ValueError(method)
+    def metric(name):
+        val={k:spread(k,name) for k in d}
+        return op(val,key=val.get) if len(set(val.values()))==2 else None
+    return dict(**{k:metric(k) for k in ('gini','mad','down','modal','success_sd')},success=s, mean=e, raw=op(d,key=lambda k:d[k][1][2]),
                 variance=op(d,key=lambda k:final(k)[2]), relative=op(d,key=lambda k:final(k)[3]),
                 skewness=op(d,key=lambda k:final(k)[4]), goal=s if q['history']=='L' else e,
                 first=next(iter(d)), jia='甲')
 
 
-def estimate(core, role):
+def estimate(core, role, raw=False, only_f=False):
     """An independent expression for T1 from the probability leader in the literal text."""
     groups=defaultdict(list)
     changes=defaultdict(list)
@@ -112,10 +114,12 @@ def estimate(core, role):
                                  [y2] if y2 in ('甲','乙') else '甲乙')]
         changes[c+h].append((min(diff),max(diff)))
         directions[c+h][('reverse','same','expected')[1+diff[0]] if len(diff)==1 else 'missing']+=1
-        delta=[x*(.5 if c=='F' else -.5) for x in diff]
+        weight=.5 if c=='F' else (0 if only_f else -.5)
+        delta=[x*weight for x in diff]
         groups[mid].append((min(delta),max(delta)))
     assert len(groups)==32 and all(len(g)==4 for g in groups.values())
     spans={mid:tuple(map(sum,zip(*g))) for mid,g in groups.items()}
+    if raw:return spans
     summary=summarize(list(spans.values()))
     summary['history_change_bounds']={k:list(map(mean,zip(*d))) for k,d in changes.items()}
     summary['positive_both_histories_F']=all(summary['history_change_bounds']['F'+h][0]>0 for h in 'LH')
@@ -133,9 +137,26 @@ def estimate(core, role):
     return summary
 
 
+def source_effect(free,random,role):
+    # A is the F-only difference, plus a difference-in-differences sensitivity with M.
+    out={}
+    for key,f in [('A',True),('T1_gap',False)]:
+        x,y=(estimate(table,role,raw=True,only_f=f) for table in (free,random))
+        diff={g:(x[g][0]-y[g][1],x[g][1]-y[g][0]) for g in x}
+        out[key]=summarize(list(diff.values()))
+        if f:
+            out['free_F']=summarize(list(x.values()))
+            out['random_F']=summarize(list(y.values()))
+            ms={m['id']:m for m in read('menus.jsonl')}
+            out['subgroups']={f'{k}={v}':list(map(mean,zip(*(diff[m] for m in diff if ms[m][k]==v))))
+                              for k in ('wording','format','story') for v in (0,1)}
+    return out
+
+
 def analyze(plan, replies):
     byid={q['id']:classify(replies.get(ticket)) for ticket,q in plan.items()}
     core={}
+    control={}
     check=defaultdict(Counter)
     repeats=Counter()
     replacements={}
@@ -158,29 +179,43 @@ def analyze(plan, replies):
             continue
         info=predict(q)
         key=(q['menu'],q['role'],q['condition'],q['history'],q['cell'])
+        quality[q['source']]['valid' if valid else ans]+=1
+        if q['source']=='random':
+            control[key]=ans,info
+            continue
         core[key]=ans,info
         if q['condition']=='F' and valid:
             for strategy,k in info.items():
                 z=choices[q['role']+'_'+strategy]
                 z['n']+=1
-                z['agree']+=int(k==ans)
-                if k!=info['variance']:
+                z['agree']+=0.5 if k is None else int(k==ans)
+                z['ties']+=int(k is None)
+                if k is not None and k!=info['variance']:
                     z['disagree_with_variance']+=1
                     z['variance_wins']+=int(ans==info['variance'])
     hybrid=core.copy()
+    secondary=control.copy()
     for q in plan.values():
         if q['id'] in replacements:
             key=(q['menu'],q['role'],q['condition'],q['history'],q['cell'])
-            hybrid[key]=replacements[q['id']],core[key][1]
+            table=hybrid if q['source']=='free' else secondary
+            table[key]=replacements[q['id']],table[key][1]
     d=estimate(core,'D')
     adequate=all(x['correct']>=28 for x in check.values())
     full=all(z['unsent']==0 for z in quality.values())
-    eligible=full and quality['core']['valid']>=502
+    eligible=full and quality['free']['valid']>=502
+    both=eligible and quality['random']['valid']>=502
+    source={r:source_effect(core,control,r) for r in 'DP'}
+    h1=eligible and adequate and d['sensitivity_interval'][0]>0 and d['positive_both_histories_F']
     return dict(quality=quality, check=check, repeats=repeats, D=d, P=estimate(core,'P'),
+                random={r:estimate(control,r) for r in 'DP'},source=source,
+                source_descriptive_only=not both,
+                stronger_source_claim_within_config=bool(both and h1 and
+                  source['D']['A']['sensitivity_interval'][0]>0 and source['D']['T1_gap']['mean_bounds'][0]>0),
+                repeat_substitution_A=source_effect(hybrid,secondary,'D')['A']['mean_bounds'],
                 descriptive_only=not eligible, arithmetic_gate=adequate, strategy_agreement=choices,
                 positive_interval=bool(d['sensitivity_interval'][0]>0),
-                bidirectional_support_within_config=bool(eligible and adequate and
-                  d['sensitivity_interval'][0]>0 and d['positive_both_histories_F']),
+                bidirectional_support_within_config=bool(h1),
                 repeat_substitution_D=estimate(hybrid,'D')['mean_bounds'])
 
 
