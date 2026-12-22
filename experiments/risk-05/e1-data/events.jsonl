@@ -1,0 +1,2 @@
+{"utc":"2026-12-22T09:02:39.608266+00:00","kind":"start","model":"Q","from_index":0,"workers":32,"run":"05-e1-20261222-v1","spent_micro":0,"unsettled":0,"digest":"178704fb3693570ffe349928fbc2fbacbd78087284c314919df53d2abb2c7839"}
+{"utc":"2026-12-22T09:30:34.744626+00:00","kind":"end","model":"Q","sent":1280,"archived":1280,"stop":"complete","spent_micro":4943053}
