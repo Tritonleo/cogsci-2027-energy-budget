@@ -10,7 +10,7 @@ from pathlib import Path
 from score import summarize
 from verify import data, read
 
-DRAFT_HASH = 'd3a4cb73df04b3ed79d797ecbc200a202c0cbaa5d4a2c9cd84fad0b0f34cea3c'
+DRAFT_HASH = 'ad8a88f2495e3ddeb505e57b4a59978736b00ad337151be606916db1e5b94fa1'
 BASE = Path(__file__).resolve().parent
 
 

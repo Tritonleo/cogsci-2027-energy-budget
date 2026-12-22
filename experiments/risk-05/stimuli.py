@@ -66,6 +66,37 @@ def first():
     print('eligible strata', {k:len(v) for k,v in bins.items()})
     return bins
 
+# Zero-based indices balanced across labels, positions, variance direction and gap sizes.
+SIX={1,2,4,6,10,12,13,16,20,21,23,32,34,35,36,39,40,41,46,47,48,49,50,55,59,60,64,65,69,75,76,77,79,
+     83,84,86,88,89,90,91,92,93,94,95,99,101,102,103,104,105,106,107,110,113,114,115,117,118,120,121,122,125,126,127}
+
+def six_outcomes(number,unit,greater,gs,ge,used):
+    """Make the variance leader LESS likely to earn a top-two outcome."""
+    rng=random.Random(510600+number)
+    for _ in range(50000):
+        p=rng.randrange(63,80)
+        k=rng.randrange(3,6)
+        w=rng.randrange(3,8)
+        z=rng.randrange(3,15)
+        d=rng.choice((1,2,3))
+        a,b=(z+rng.randrange(6,10)+3*d,w),(z,w+d)
+        if not greater:a,b=b,a
+        if (p,k,a,b) in used:continue
+        def row(pair,u=0,v=0):
+            j,r=pair
+            t=2*p-150+j+2*r+3*k
+            return [[100-p-u,0],[t+3*u-v,unit],[p-k-r-j-t-3*u+v,2*unit],
+                    [j+u,3*unit],[r,4*unit],[k,5*unit]]
+        ref=row(b)
+        cells={('+' if s==1 else '-')+('+' if e==1 else '-'):[row(a,s*gs,e*ge),ref]
+               for s,e in product((1,-1),repeat=2)}
+        if any(not 3<=q<=58 for pair in cells.values() for r in pair for q,t0 in r):continue
+        if any(not min(ds)<0<max(ds) for lhs,rhs in cells.values()
+               for ds in [[sum(x[0]-y[0] for x,y in zip(lhs[:i],rhs[:i])) for i in range(1,6)]]):continue
+        used.add((p,k,a,b))
+        return dict(cut=1,cells=cells)
+    raise AssertionError(number)
+
 def second():
     """Orthogonal signed success and mean gaps, variance exactly invariant in the four cells."""
     rng=random.Random(SEED+1)
@@ -99,6 +130,11 @@ def second():
             out.append(dict(cut=1,cells=cells))
             break
         else:raise AssertionError
+    used6=set()
+    for number in sorted(SIX):
+        unit=out[number]['cells']['++'][0][1][1]
+        out[number]=six_outcomes(number,unit,bool(number%2),[5,3][number//2%2],
+                                  [5,4][number//4%2],used6)
     return out
 
 def describe(row):

@@ -1,0 +1,28 @@
+E1 64 menus. Cue: same ordering as variance, reverse, tie.
+variance 64 0 0
+cv 48 16 0
+skew 32 32 0
+low_success 32 32 0
+mean 32 32 0
+gini 48 16 0
+mad 52 12 0
+downside 32 32 0
+conditional 32 32 0
+low_peak 29 24 11
+high_tail 39 13 12
+low_floor 32 32 0
+expected_sqrt 21 43 0
+E2 512 menus. Cue: same ordering as variance, reverse, tie. Last two columns: same, reverse after multiplying by alignment.
+variance 512 0 0 256 256
+cv 498 14 0 256 256
+skew 276 236 0 276 236
+low_success 256 256 0 256 256
+mean 256 256 0 256 256
+gini 510 2 0 258 254
+mad 512 0 0 256 256
+downside 318 194 0 318 194
+conditional 411 101 0 339 173
+low_peak 351 140 21 262 229
+high_tail 256 256 0 256 256
+low_floor 0 0 512 0 0
+expected_sqrt 161 351 0 351 161

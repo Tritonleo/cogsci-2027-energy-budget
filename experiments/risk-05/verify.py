@@ -15,8 +15,8 @@ def data(q):
     for line in s.splitlines():
         if not line.startswith('方案'):continue
         row=[(int(p),int(t)) for p,t in re.findall(r'(\d+)% 得(\d+)',line)]
-        assert len(row)==5 and sum(p for p,t in row)==100 and min(p for p,t in row)>0
-        assert len(set(t for p,t in row))==5 and row==sorted(row,key=lambda x:x[1])
+        assert len(row) in (5,6) and sum(p for p,t in row)==100 and min(p for p,t in row)>0
+        assert len(set(t for p,t in row))==len(row) and row==sorted(row,key=lambda x:x[1])
         def stats(c):
             mass=Counter()
             for p,t in row:mass[t if t>=c else 0]+=Q(p,100)
@@ -96,6 +96,7 @@ def main():
     assert set(Counter((m['wording'],m['story'],m['format']) for m in random2).values())=={4}
     assert repetitions=={1:128,2:320} and len(checks)==24 and set(checks.values())=={8}
     cvdiff=gdiff=0
+    tail=Counter()
     for mid,m in ms.items():
         a,b=m['A'],m['B'];s=m['study']
         layout[s,a,m['order']]+=1
@@ -127,8 +128,19 @@ def main():
                 const=(x[:2],d[b],d[a][2][0],[t for p,t in d[a][2]],d[a][1][2]<d[b][1][2],x[4]<y[4])
             else:
                 assert ''.join('+' if x[i]>y[i] else '-' for i in (0,1))==c
+                size=len(d[a][2])
+                assert size==len(d[b][2])
+                assert [t for p,t in d[a][2]]==[t for p,t in d[b][2]]
+                unit=d[a][2][1][1]
+                assert abs(x[0]-y[0]) in (Q(3,100),Q(5,100))
+                assert abs(x[1]-y[1])/unit in (Q(4,100),Q(5,100))
+                gap=sum(p for p,t in d[a][2][-2:])-sum(p for p,t in d[b][2][-2:])
+                assert gap and ((x[2]-y[2])*gap>0)==(size==5)
+                tail[size]+=1
                 const=(abs(x[0]-y[0]),abs(x[1]-y[1]),x[2],d[b],[t for p,t in d[a][2]])
             assert const==base.setdefault('fixed',const)
+    assert tail=={5:256,6:256}
+    print('E2 top two vs variance:',tail,'E1 Gini reversals:',gdiff)
     assert gdiff==16 and cvdiff==16 and all(n=={1:8,2:32}[s] for (s,*_),n in layout.items()) and len(layout)==8
     print('Verified from literal strings: 160 families, 3584 core (1024 paired random controls), 192 checks, 448 repeats.')
     print('Final distribution crossings: 576/576. Relative vs absolute variance disagree: 16/64 E1.')
