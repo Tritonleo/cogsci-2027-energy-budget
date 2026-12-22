@@ -51,6 +51,8 @@ def matrix(rows,model):
     if model!='none':
         b=np.column_stack((b,h,h*(2*b[:,13]-1),h*(2*b[:,17]-1)))
     if model.startswith('cues'):
+        # Keep the v0.3 simulation encoding. Both cue models repeat the base
+        # skew difference, reducing its effective L2 penalty in both models.
         b=np.column_stack((b,c,c*h[:,None]))
     x=np.column_stack((b*(r=='P')[:,None],b*(r=='D')[:,None]))
     if model in ('shared','cues'):
@@ -66,6 +68,7 @@ def fit(x,y):
         return np.sum(np.logaddexp(0,z)-y*z)+.5*(b@b),x.T@(expit(z)-y)+b
     est=minimize(loss,np.zeros(x.shape[1]),jac=True,method='L-BFGS-B',options={'maxiter':900,'ftol':1e-10})
     if not est.success:raise RuntimeError(est.message)
+    if not np.all(np.isfinite(est.x)):raise RuntimeError('nonfinite coefficients')
     return est.x
 
 
@@ -73,31 +76,42 @@ def evaluate(responses):
     # 'responses' maps draft ID to a validated final letter, after binding run and message.
     bad={m for q,m,*_ in design() if responses.get(q) not in ('甲','乙')}
     rows=[z for z in design() if z[1] not in bad]
-    if len(rows)<16*96:return {'skip':'less than 96 complete families','complete':len(rows)//16}
+    if len(rows)<16*96:
+        return {'skip':'less than 96 complete families','complete':len(rows)//16,
+                'skipped_ids':sorted(bad)}
     m,k,r,y=map(np.asarray,zip(*[(m,k,r,float(responses[q]==v)) for q,m,k,r,v,*_ in rows]))
     ids,idx=np.unique(m,return_inverse=True)
     losses={}
-    report={'complete':len(ids),'skipped_ids':sorted(bad),'fits':{},'against':{}}
+    report={'complete':len(ids),'skipped_ids':sorted(bad),'fits':{},'against':{},
+            'fit_failures':{},'unavailable':{}}
     for name in MODELS:
         X=matrix(rows,name)
         z=np.full(len(y),np.nan)
-        for j in range(8):
-            test=k==j
-            if test.any():z[test]=X[test]@fit(X[~test],y[~test])
-        assert np.all(np.isfinite(z))
+        try:
+            for j in range(8):
+                test=k==j
+                if test.any():z[test]=X[test]@fit(X[~test],y[~test])
+            if not np.all(np.isfinite(z)):raise RuntimeError('nonfinite predictions')
+            if name in ('role','cues_role'):coef=fit(X,y)
+        except (RuntimeError,ArithmeticError,np.linalg.LinAlgError) as exc:
+            report['fit_failures'][name]=str(exc)
+            continue
         ell=np.logaddexp(0,z)-z*y
         losses[name]=np.bincount(idx,ell)/16
         stats={'log_loss':float(ell.mean()),'brier':float(np.mean((expit(z)-y)**2)),
                'D_loss':float(ell[r=='D'].mean()),'P_loss':float(ell[r=='P'].mean())}
         if name in ('role','cues_role'):
-            coef=fit(X,y)
             stats.update(P_change=float(coef[-2]),D_change=float(coef[-1]))
         report['fits'][name]=stats
     passed=True
     for target,benchmarks in (('role',('none','fixed','shared')),('cues_role',('cues','fixed'))):
-        a=report['fits'][target]
-        passed &= a['D_change']<min(0,a['P_change'])
+        a=report['fits'].get(target)
+        passed &= a is not None and a['D_change']<min(0,a['P_change'])
         for ref in benchmarks:
+            if a is None or ref not in report['fits']:
+                report['unavailable'][target+' vs '+ref]=[n for n in (target,ref) if n in report['fit_failures']]
+                passed=False
+                continue
             gain=losses[ref]-losses[target]
             wins=int(np.sum(gain>0))
             b=report['fits'][ref]
