@@ -1,5 +1,21 @@
 # 进度与决定
 
+## 2026-12-22 · 实验一正式完成
+
+共 2,560 个独立响应，每家 1,280。最终答有效 2,557，全部有服务返回的推理文字。无截断、无重发。DeepSeek 约 21.02 元，OpenRouter 上的 Qwen 约 4.40 元，合计约 25.42 元，保守账本 25.97 元，授权硬上限 40 元。OpenRouter 原凭据过期，恢复认证后未更换配置。此次登记为私有 Git 事前登记，无外部公开。
+
+|阶段|锁定记录|
+|---|---|
+|事前登记与冻结|[登记](https://github.com/Tritonleo/cogsci-2027-energy-budget/blob/rp05-e1-register-v1/experiments/risk-05/registration-e1.md) · [代码与材料](https://github.com/Tritonleo/cogsci-2027-energy-budget/tree/rp05-e1-freeze-v1/experiments/risk-05)|
+|两家数据|[含原始响应和推理文字](https://github.com/Tritonleo/cogsci-2027-energy-budget/tree/rp05-e1-data-v1/experiments/risk-05/e1-data) · [执行日志与读取方法](https://github.com/Tritonleo/cogsci-2027-energy-budget/blob/rp05-e1-data-v1/experiments/risk-05/execution-e1.md)|
+|结果|[报告](https://github.com/Tritonleo/cogsci-2027-energy-budget/tree/rp05-e1-report-v1/reports/risk-05-e1) · [全量问答](https://github.com/Tritonleo/cogsci-2027-energy-budget/tree/rp05-e1-report-v1/reports/risk-05-e1/qa) · [检验与费用](https://github.com/Tritonleo/cogsci-2027-energy-budget/blob/rp05-e1-report-v1/reports/risk-05-e1/audit.md) · [全部分格和配对](https://github.com/Tritonleo/cogsci-2027-energy-budget/blob/rp05-e1-report-v1/reports/risk-05-e1/tables.md)|
+|主结果|DeepSeek 自愿 T1 为 +53.13 至 +54.69 点，来源 A 为 +57.81 至 +59.38 点，均通过。Qwen 自愿 T1 为零，未通过，A 只作描述。|
+|下一步|保留两个配置。实验二另行登记和冻结，按原计划每家 3,008 次，估约 63 元，建议另限 85 元。未授权，未采集。先验问题是成功率和均值同向时，角色差距是否比冲突时更大。|
+
+为保持主线简洁，正式数据和程序保存在 [formal/risk-05-e1](https://github.com/Tritonleo/cogsci-2027-energy-budget/tree/formal/risk-05-e1) 及上述标签。main 的 experiments/risk-05 是 v0.3 设计基线，其“未采集”、百炼北京版本和预算是当时状态。执行时依授权使用官方 deepseek-flash 低思考与锁定 Alibaba 的 OpenRouter qwen/qwen3.7-flash。两套配置均不能保证后台权重永远不变。下方记录按时间保留。
+
+## 此前的设计审阅
+
 **2026-12-22 · 研究 05 v0.3 审阅版。** 两项实验的题目、次序、缺失判定和留组预测已离线核验。正式采集 0 次，新增模型费用 0 元，未授权，未对外登记。上一版保留在 [rp05-e1-design-v0.2](https://github.com/Tritonleo/cogsci-2027-energy-budget/tree/rp05-e1-design-v0.2)。
 
 |事项|决定|
