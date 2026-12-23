@@ -1,0 +1,28 @@
+{
+  "run": "05-q1-20261223-v1",
+  "model": "qwen/qwen3.7-flash",
+  "provider": "Alibaba",
+  "start": "2026-12-23T14:32:40.923814+00:00",
+  "end": "2026-12-23T14:58:14.404325+00:00",
+  "segments": 3,
+  "count": 1024,
+  "distinct_checked": 1022,
+  "status": {
+    "valid": 1018,
+    "redacted": 2,
+    "format": 4
+  },
+  "usage": {
+    "completion_tokens": 4140685,
+    "prompt_tokens": 306866,
+    "reasoning_texts": 1022,
+    "unknown": 2
+  },
+  "known_usd": "0.54749503",
+  "reference_cny": 3.6705228582665548,
+  "unknown_hold_cny": 0.04,
+  "upper_cny": 4.165137,
+  "max_cny": 5.0,
+  "files": 35,
+  "order": "e9b8646b47298175b847f087644686c6aefe1e3beea667ae53c27e90e1f47b49"
+}
