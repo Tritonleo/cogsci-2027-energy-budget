@@ -1,0 +1,1980 @@
+{
+  "cells": {
+    "forced_D+": [
+      13,
+      13,
+      16
+    ],
+    "forced_D-": [
+      15,
+      15,
+      16
+    ],
+    "forced_乙1": [
+      14,
+      16,
+      16
+    ],
+    "forced_乙2": [
+      16,
+      16,
+      16
+    ],
+    "forced_甲1": [
+      14,
+      16,
+      16
+    ],
+    "forced_甲2": [
+      15,
+      16,
+      16
+    ],
+    "random_D+": [
+      13,
+      14,
+      16
+    ],
+    "random_D-": [
+      12,
+      16,
+      16
+    ],
+    "random_乙1": [
+      13,
+      16,
+      16
+    ],
+    "random_乙2": [
+      12,
+      16,
+      16
+    ],
+    "random_甲1": [
+      11,
+      16,
+      16
+    ],
+    "random_甲2": [
+      13,
+      16,
+      16
+    ],
+    "self_D+": [
+      14,
+      16,
+      16
+    ],
+    "self_D-": [
+      13,
+      16,
+      16
+    ],
+    "self_乙1": [
+      11,
+      16,
+      16
+    ],
+    "self_乙2": [
+      12,
+      16,
+      16
+    ],
+    "self_甲1": [
+      11,
+      16,
+      16
+    ],
+    "self_甲2": [
+      11,
+      16,
+      16
+    ]
+  },
+  "gate": false,
+  "conversion_signal": false,
+  "estimates": {
+    "forced_code": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.921875,
+      "mean_bounds": [
+        0.921875,
+        0.921875
+      ],
+      "sensitivity_interval": [
+        0.8473788024011262,
+        0.9963711975988738
+      ]
+    },
+    "forced_direct_minus_code": {
+      "families": 16,
+      "complete": 13,
+      "complete_only": 0.057692307692307696,
+      "mean_bounds": [
+        -0.046875,
+        0.078125
+      ],
+      "sensitivity_interval": [
+        -0.2345786297789091,
+        0.2658286297789091
+      ]
+    },
+    "forced_yi_minus_jia": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.03125,
+      "mean_bounds": [
+        0.03125,
+        0.03125
+      ],
+      "sensitivity_interval": [
+        -0.14731498548728988,
+        0.20981498548728988
+      ]
+    },
+    "forced_second_minus_first": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.09375,
+      "mean_bounds": [
+        0.09375,
+        0.09375
+      ],
+      "sensitivity_interval": [
+        -0.07553244830353198,
+        0.263032448303532
+      ]
+    },
+    "all_code": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.796875,
+      "mean_bounds": [
+        0.796875,
+        0.796875
+      ],
+      "sensitivity_interval": [
+        0.7235926709635983,
+        0.8701573290364017
+      ]
+    },
+    "all_direct_minus_code": {
+      "families": 16,
+      "complete": 12,
+      "complete_only": 0.07638888888888888,
+      "mean_bounds": [
+        0.03645833333333333,
+        0.09895833333333333
+      ],
+      "sensitivity_interval": [
+        -0.11506408060867453,
+        0.2504807472753412
+      ]
+    },
+    "all_yi_minus_jia": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.03125,
+      "mean_bounds": [
+        0.03125,
+        0.03125
+      ],
+      "sensitivity_interval": [
+        -0.06321872211281084,
+        0.12571872211281082
+      ]
+    },
+    "all_second_minus_first": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.05208333333333333,
+      "mean_bounds": [
+        0.05208333333333333,
+        0.05208333333333333
+      ],
+      "sensitivity_interval": [
+        -0.07759790122291106,
+        0.18176456788957773
+      ]
+    },
+    "random_code": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.765625,
+      "mean_bounds": [
+        0.765625,
+        0.765625
+      ],
+      "sensitivity_interval": [
+        0.610332060035849,
+        0.920917939964151
+      ]
+    },
+    "random_direct_minus_code": {
+      "families": 16,
+      "complete": 14,
+      "complete_only": 0.08928571428571429,
+      "mean_bounds": [
+        0.015625,
+        0.078125
+      ],
+      "sensitivity_interval": [
+        -0.23152528749324042,
+        0.3252752874932404
+      ]
+    },
+    "random_yi_minus_jia": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.03125,
+      "mean_bounds": [
+        0.03125,
+        0.03125
+      ],
+      "sensitivity_interval": [
+        -0.2577966430475977,
+        0.3202966430475977
+      ]
+    },
+    "random_second_minus_first": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.03125,
+      "mean_bounds": [
+        0.03125,
+        0.03125
+      ],
+      "sensitivity_interval": [
+        -0.14731498548728988,
+        0.20981498548728988
+      ]
+    },
+    "self_direct": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.84375,
+      "mean_bounds": [
+        0.84375,
+        0.84375
+      ],
+      "sensitivity_interval": [
+        0.6563617378795723,
+        1.0311382621204277
+      ]
+    },
+    "self_direct_minus_code": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.140625,
+      "mean_bounds": [
+        0.140625,
+        0.140625
+      ],
+      "sensitivity_interval": [
+        -0.12571133794520345,
+        0.40696133794520345
+      ]
+    },
+    "self_yes_first_minus_no_first": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.0625,
+      "mean_bounds": [
+        0.0625,
+        0.0625
+      ],
+      "sensitivity_interval": [
+        -0.21296199075969613,
+        0.33796199075969613
+      ]
+    },
+    "all_direct": {
+      "families": 16,
+      "complete": 12,
+      "complete_only": 0.8888888888888888,
+      "mean_bounds": [
+        0.8333333333333334,
+        0.8958333333333334
+      ],
+      "sensitivity_interval": [
+        0.7108986133083627,
+        1.0182680533583042
+      ]
+    },
+    "all_yes_first_minus_no_first": {
+      "families": 16,
+      "complete": 12,
+      "complete_only": 0.1111111111111111,
+      "mean_bounds": [
+        -0.020833333333333336,
+        0.10416666666666666
+      ],
+      "sensitivity_interval": [
+        -0.29304864542125686,
+        0.37638197875459023
+      ]
+    },
+    "self_code": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.703125,
+      "mean_bounds": [
+        0.703125,
+        0.703125
+      ],
+      "sensitivity_interval": [
+        0.573314148985057,
+        0.832935851014943
+      ]
+    },
+    "self_yi_minus_jia": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.03125,
+      "mean_bounds": [
+        0.03125,
+        0.03125
+      ],
+      "sensitivity_interval": [
+        -0.2577966430475977,
+        0.3202966430475977
+      ]
+    },
+    "self_second_minus_first": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.03125,
+      "mean_bounds": [
+        0.03125,
+        0.03125
+      ],
+      "sensitivity_interval": [
+        -0.2577966430475977,
+        0.3202966430475977
+      ]
+    },
+    "forced_direct": {
+      "families": 16,
+      "complete": 13,
+      "complete_only": 1.0,
+      "mean_bounds": [
+        0.875,
+        1.0
+      ],
+      "sensitivity_interval": [
+        0.686733068148867,
+        1.188266931851133
+      ]
+    },
+    "forced_yes_first_minus_no_first": {
+      "families": 16,
+      "complete": 13,
+      "complete_only": 0.0,
+      "mean_bounds": [
+        -0.1875,
+        0.0625
+      ],
+      "sensitivity_interval": [
+        -0.4906492521318639,
+        0.3656492521318639
+      ]
+    },
+    "random_direct": {
+      "families": 16,
+      "complete": 14,
+      "complete_only": 0.8214285714285714,
+      "mean_bounds": [
+        0.78125,
+        0.84375
+      ],
+      "sensitivity_interval": [
+        0.5795545389574852,
+        1.0454454610425148
+      ]
+    },
+    "random_yes_first_minus_no_first": {
+      "families": 16,
+      "complete": 14,
+      "complete_only": 0.21428571428571427,
+      "mean_bounds": [
+        0.0625,
+        0.1875
+      ],
+      "sensitivity_interval": [
+        -0.419405114325204,
+        0.669405114325204
+      ]
+    }
+  },
+  "groups": {
+    "q2.2003": {
+      "forced_code": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "forced_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "forced_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "all_code": [
+        1.0,
+        1.0
+      ],
+      "all_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "all_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "all_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "random_code": [
+        1.0,
+        1.0
+      ],
+      "random_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "random_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "random_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "all_direct": [
+        1.0,
+        1.0
+      ],
+      "all_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "self_code": [
+        1.0,
+        1.0
+      ],
+      "self_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "self_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "random_direct": [
+        1.0,
+        1.0
+      ],
+      "random_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2015": {
+      "self_code": [
+        0.5,
+        0.5
+      ],
+      "self_direct_minus_code": [
+        0.5,
+        0.5
+      ],
+      "self_yi_minus_jia": [
+        -1.0,
+        -1.0
+      ],
+      "self_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "all_code": [
+        0.75,
+        0.75
+      ],
+      "all_direct_minus_code": [
+        0.08333333333333333,
+        0.08333333333333333
+      ],
+      "all_yi_minus_jia": [
+        -0.16666666666666666,
+        -0.16666666666666666
+      ],
+      "all_second_minus_first": [
+        -0.16666666666666666,
+        -0.16666666666666666
+      ],
+      "random_direct": [
+        0.5,
+        0.5
+      ],
+      "random_direct_minus_code": [
+        -0.25,
+        -0.25
+      ],
+      "random_yes_first_minus_no_first": [
+        1.0,
+        1.0
+      ],
+      "all_direct": [
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "all_yes_first_minus_no_first": [
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "random_code": [
+        0.75,
+        0.75
+      ],
+      "random_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "random_second_minus_first": [
+        -0.5,
+        -0.5
+      ],
+      "forced_code": [
+        1.0,
+        1.0
+      ],
+      "forced_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "forced_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2016": {
+      "self_code": [
+        1.0,
+        1.0
+      ],
+      "self_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "self_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "self_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "all_code": [
+        0.75,
+        0.75
+      ],
+      "all_direct_minus_code": [
+        0.08333333333333333,
+        0.08333333333333333
+      ],
+      "all_yi_minus_jia": [
+        -0.16666666666666666,
+        -0.16666666666666666
+      ],
+      "all_second_minus_first": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "all_direct": [
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "all_yes_first_minus_no_first": [
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "random_code": [
+        0.5,
+        0.5
+      ],
+      "random_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "random_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "random_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "random_direct": [
+        0.5,
+        0.5
+      ],
+      "random_yes_first_minus_no_first": [
+        1.0,
+        1.0
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "forced_code": [
+        0.75,
+        0.75
+      ],
+      "forced_yi_minus_jia": [
+        -0.5,
+        -0.5
+      ],
+      "forced_second_minus_first": [
+        0.5,
+        0.5
+      ]
+    },
+    "q2.2012": {
+      "random_direct": [
+        1.0,
+        1.0
+      ],
+      "random_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "random_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "all_direct": [
+        1.0,
+        1.0
+      ],
+      "all_direct_minus_code": [
+        0.08333333333333333,
+        0.08333333333333333
+      ],
+      "all_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "forced_code": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "forced_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "forced_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "all_code": [
+        0.9166666666666666,
+        0.9166666666666666
+      ],
+      "all_yi_minus_jia": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "all_second_minus_first": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "random_code": [
+        1.0,
+        1.0
+      ],
+      "random_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "random_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "self_code": [
+        0.75,
+        0.75
+      ],
+      "self_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "self_second_minus_first": [
+        0.5,
+        0.5
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2005": {
+      "forced_code": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "forced_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "forced_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "all_code": [
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "all_direct_minus_code": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "all_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "all_second_minus_first": [
+        -0.3333333333333333,
+        -0.3333333333333333
+      ],
+      "self_code": [
+        0.5,
+        0.5
+      ],
+      "self_direct_minus_code": [
+        0.5,
+        0.5
+      ],
+      "self_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "self_second_minus_first": [
+        -1.0,
+        -1.0
+      ],
+      "random_code": [
+        1.0,
+        1.0
+      ],
+      "random_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "random_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "random_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "all_direct": [
+        1.0,
+        1.0
+      ],
+      "all_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "random_direct": [
+        1.0,
+        1.0
+      ],
+      "random_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2008": {
+      "random_direct": [
+        1.0,
+        1.0
+      ],
+      "random_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "random_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "all_direct": [
+        0.6666666666666666,
+        1.0
+      ],
+      "all_direct_minus_code": [
+        0.0,
+        0.3333333333333333
+      ],
+      "all_yes_first_minus_no_first": [
+        -0.3333333333333333,
+        0.3333333333333333
+      ],
+      "forced_code": [
+        0.75,
+        0.75
+      ],
+      "forced_direct_minus_code": [
+        -0.75,
+        0.25
+      ],
+      "forced_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "forced_second_minus_first": [
+        -0.5,
+        -0.5
+      ],
+      "all_code": [
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "all_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "all_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_direct_minus_code": [
+        0.75,
+        0.75
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "self_code": [
+        0.25,
+        0.25
+      ],
+      "self_yi_minus_jia": [
+        -0.5,
+        -0.5
+      ],
+      "self_second_minus_first": [
+        0.5,
+        0.5
+      ],
+      "forced_direct": [
+        0.0,
+        1.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        -1.0,
+        1.0
+      ],
+      "random_code": [
+        1.0,
+        1.0
+      ],
+      "random_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "random_second_minus_first": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2011": {
+      "forced_code": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "forced_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "forced_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "all_code": [
+        0.9166666666666666,
+        0.9166666666666666
+      ],
+      "all_direct_minus_code": [
+        -0.25,
+        -0.25
+      ],
+      "all_yi_minus_jia": [
+        -0.16666666666666666,
+        -0.16666666666666666
+      ],
+      "all_second_minus_first": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "self_direct": [
+        0.5,
+        0.5
+      ],
+      "self_direct_minus_code": [
+        -0.25,
+        -0.25
+      ],
+      "self_yes_first_minus_no_first": [
+        1.0,
+        1.0
+      ],
+      "all_direct": [
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "all_yes_first_minus_no_first": [
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "random_code": [
+        1.0,
+        1.0
+      ],
+      "random_direct_minus_code": [
+        -0.5,
+        -0.5
+      ],
+      "random_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "random_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "self_code": [
+        0.75,
+        0.75
+      ],
+      "self_yi_minus_jia": [
+        -0.5,
+        -0.5
+      ],
+      "self_second_minus_first": [
+        0.5,
+        0.5
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "random_direct": [
+        0.5,
+        0.5
+      ],
+      "random_yes_first_minus_no_first": [
+        1.0,
+        1.0
+      ]
+    },
+    "q2.2009": {
+      "forced_code": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        -0.5,
+        0.0
+      ],
+      "forced_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "forced_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "all_code": [
+        0.9166666666666666,
+        0.9166666666666666
+      ],
+      "all_direct_minus_code": [
+        -0.4166666666666667,
+        -0.08333333333333333
+      ],
+      "all_yi_minus_jia": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "all_second_minus_first": [
+        -0.16666666666666666,
+        -0.16666666666666666
+      ],
+      "random_direct": [
+        0.5,
+        1.0
+      ],
+      "random_direct_minus_code": [
+        -0.5,
+        0.0
+      ],
+      "random_yes_first_minus_no_first": [
+        -1.0,
+        0.0
+      ],
+      "all_direct": [
+        0.5,
+        0.8333333333333334
+      ],
+      "all_yes_first_minus_no_first": [
+        -1.0,
+        -0.3333333333333333
+      ],
+      "self_code": [
+        0.75,
+        0.75
+      ],
+      "self_direct_minus_code": [
+        -0.25,
+        -0.25
+      ],
+      "self_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "self_second_minus_first": [
+        -0.5,
+        -0.5
+      ],
+      "random_code": [
+        1.0,
+        1.0
+      ],
+      "random_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "random_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "self_direct": [
+        0.5,
+        0.5
+      ],
+      "self_yes_first_minus_no_first": [
+        -1.0,
+        -1.0
+      ],
+      "forced_direct": [
+        0.5,
+        1.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        -1.0,
+        0.0
+      ]
+    },
+    "q2.2010": {
+      "self_code": [
+        0.75,
+        0.75
+      ],
+      "self_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "self_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "self_second_minus_first": [
+        -0.5,
+        -0.5
+      ],
+      "all_code": [
+        0.75,
+        0.75
+      ],
+      "all_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "all_yi_minus_jia": [
+        -0.16666666666666666,
+        -0.16666666666666666
+      ],
+      "all_second_minus_first": [
+        -0.16666666666666666,
+        -0.16666666666666666
+      ],
+      "random_code": [
+        0.5,
+        0.5
+      ],
+      "random_direct_minus_code": [
+        0.5,
+        0.5
+      ],
+      "random_yi_minus_jia": [
+        -1.0,
+        -1.0
+      ],
+      "random_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "forced_code": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "forced_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "forced_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "all_direct": [
+        1.0,
+        1.0
+      ],
+      "all_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "random_direct": [
+        1.0,
+        1.0
+      ],
+      "random_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2013": {
+      "random_direct": [
+        1.0,
+        1.0
+      ],
+      "random_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "random_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "all_direct": [
+        1.0,
+        1.0
+      ],
+      "all_direct_minus_code": [
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "all_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "self_code": [
+        0.5,
+        0.5
+      ],
+      "self_direct_minus_code": [
+        0.5,
+        0.5
+      ],
+      "self_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "self_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "all_code": [
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "all_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "all_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "random_code": [
+        0.75,
+        0.75
+      ],
+      "random_yi_minus_jia": [
+        -0.5,
+        -0.5
+      ],
+      "random_second_minus_first": [
+        -0.5,
+        -0.5
+      ],
+      "forced_code": [
+        0.75,
+        0.75
+      ],
+      "forced_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "forced_second_minus_first": [
+        0.5,
+        0.5
+      ]
+    },
+    "q2.2001": {
+      "forced_direct": [
+        0.5,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        -0.25,
+        0.25
+      ],
+      "forced_yes_first_minus_no_first": [
+        -1.0,
+        0.0
+      ],
+      "all_direct": [
+        0.6666666666666666,
+        0.8333333333333334
+      ],
+      "all_direct_minus_code": [
+        0.08333333333333333,
+        0.25
+      ],
+      "all_yes_first_minus_no_first": [
+        0.0,
+        0.3333333333333333
+      ],
+      "random_code": [
+        0.25,
+        0.25
+      ],
+      "random_direct_minus_code": [
+        0.75,
+        0.75
+      ],
+      "random_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "random_second_minus_first": [
+        0.5,
+        0.5
+      ],
+      "all_code": [
+        0.5833333333333334,
+        0.5833333333333334
+      ],
+      "all_yi_minus_jia": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "all_second_minus_first": [
+        0.5,
+        0.5
+      ],
+      "self_direct": [
+        0.5,
+        0.5
+      ],
+      "self_direct_minus_code": [
+        -0.25,
+        -0.25
+      ],
+      "self_yes_first_minus_no_first": [
+        1.0,
+        1.0
+      ],
+      "self_code": [
+        0.75,
+        0.75
+      ],
+      "self_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "self_second_minus_first": [
+        0.5,
+        0.5
+      ],
+      "random_direct": [
+        1.0,
+        1.0
+      ],
+      "random_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "forced_code": [
+        0.75,
+        0.75
+      ],
+      "forced_yi_minus_jia": [
+        -0.5,
+        -0.5
+      ],
+      "forced_second_minus_first": [
+        0.5,
+        0.5
+      ]
+    },
+    "q2.2002": {
+      "self_code": [
+        0.75,
+        0.75
+      ],
+      "self_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "self_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "self_second_minus_first": [
+        0.5,
+        0.5
+      ],
+      "all_code": [
+        0.75,
+        0.75
+      ],
+      "all_direct_minus_code": [
+        0.08333333333333333,
+        0.08333333333333333
+      ],
+      "all_yi_minus_jia": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "all_second_minus_first": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "forced_code": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "forced_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "forced_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "random_code": [
+        0.5,
+        0.5
+      ],
+      "random_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "random_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "random_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "random_direct": [
+        0.5,
+        0.5
+      ],
+      "random_yes_first_minus_no_first": [
+        1.0,
+        1.0
+      ],
+      "all_direct": [
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "all_yes_first_minus_no_first": [
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2014": {
+      "random_code": [
+        0.5,
+        0.5
+      ],
+      "random_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "random_yi_minus_jia": [
+        1.0,
+        1.0
+      ],
+      "random_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "all_code": [
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "all_direct_minus_code": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "all_yi_minus_jia": [
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "all_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "all_direct": [
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "all_yes_first_minus_no_first": [
+        -0.3333333333333333,
+        -0.3333333333333333
+      ],
+      "self_code": [
+        0.5,
+        0.5
+      ],
+      "self_direct_minus_code": [
+        0.5,
+        0.5
+      ],
+      "self_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "self_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "forced_code": [
+        1.0,
+        1.0
+      ],
+      "forced_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "forced_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "random_direct": [
+        0.5,
+        0.5
+      ],
+      "random_yes_first_minus_no_first": [
+        -1.0,
+        -1.0
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2007": {
+      "random_code": [
+        0.75,
+        0.75
+      ],
+      "random_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "random_yi_minus_jia": [
+        -0.5,
+        -0.5
+      ],
+      "random_second_minus_first": [
+        0.5,
+        0.5
+      ],
+      "all_code": [
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "all_direct_minus_code": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "all_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "all_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "self_code": [
+        0.75,
+        0.75
+      ],
+      "self_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "self_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "self_second_minus_first": [
+        -0.5,
+        -0.5
+      ],
+      "forced_code": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "forced_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "forced_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "all_direct": [
+        1.0,
+        1.0
+      ],
+      "all_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "random_direct": [
+        1.0,
+        1.0
+      ],
+      "random_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2004": {
+      "random_code": [
+        0.75,
+        0.75
+      ],
+      "random_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "random_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "random_second_minus_first": [
+        0.5,
+        0.5
+      ],
+      "all_code": [
+        0.9166666666666666,
+        0.9166666666666666
+      ],
+      "all_direct_minus_code": [
+        -0.25,
+        -0.25
+      ],
+      "all_yi_minus_jia": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "all_second_minus_first": [
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "forced_code": [
+        1.0,
+        1.0
+      ],
+      "forced_direct_minus_code": [
+        0.0,
+        0.0
+      ],
+      "forced_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "forced_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "self_direct": [
+        0.0,
+        0.0
+      ],
+      "self_direct_minus_code": [
+        -1.0,
+        -1.0
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "all_direct": [
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "all_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "self_code": [
+        1.0,
+        1.0
+      ],
+      "self_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "self_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "random_direct": [
+        1.0,
+        1.0
+      ],
+      "random_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2006": {
+      "forced_code": [
+        0.75,
+        0.75
+      ],
+      "forced_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "forced_yi_minus_jia": [
+        0.5,
+        0.5
+      ],
+      "forced_second_minus_first": [
+        0.5,
+        0.5
+      ],
+      "all_code": [
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "all_direct_minus_code": [
+        0.0,
+        0.16666666666666666
+      ],
+      "all_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "all_second_minus_first": [
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "random_code": [
+        1.0,
+        1.0
+      ],
+      "random_direct_minus_code": [
+        -0.5,
+        0.0
+      ],
+      "random_yi_minus_jia": [
+        0.0,
+        0.0
+      ],
+      "random_second_minus_first": [
+        0.0,
+        0.0
+      ],
+      "self_code": [
+        0.75,
+        0.75
+      ],
+      "self_direct_minus_code": [
+        0.25,
+        0.25
+      ],
+      "self_yi_minus_jia": [
+        -0.5,
+        -0.5
+      ],
+      "self_second_minus_first": [
+        0.5,
+        0.5
+      ],
+      "forced_direct": [
+        1.0,
+        1.0
+      ],
+      "forced_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "all_direct": [
+        0.8333333333333334,
+        1.0
+      ],
+      "all_yes_first_minus_no_first": [
+        -0.3333333333333333,
+        0.0
+      ],
+      "self_direct": [
+        1.0,
+        1.0
+      ],
+      "self_yes_first_minus_no_first": [
+        0.0,
+        0.0
+      ],
+      "random_direct": [
+        0.5,
+        1.0
+      ],
+      "random_yes_first_minus_no_first": [
+        -1.0,
+        0.0
+      ]
+    }
+  }
+}
