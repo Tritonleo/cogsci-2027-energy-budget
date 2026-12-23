@@ -1,5 +1,7 @@
 # 模型猜到一个人会怎么选，替他做决定时还会照着选吗？
 
+**2026-12-23 夜 · Q3A 已完成。** [实测报告](reports/risk-05-q3a/README.md)和[288 次问答](reports/risk-05-q3a/replay/Q3A.html)。原题重测 16/48 改答。去除句号后仍有两格未达到标准，原 Q3B 主实验暂缓。[前置检查草案](experiments/risk-05/q3b-review/README.md)分开问来源、可用性和决定权。下文保留各轮原记录。
+
 **本地最新进度 · 2026-12-23 夜**　[Q2 选择机会对照](reports/risk-05-q2/README.md)与[1,072 题逐题查看](reports/risk-05-q2/replay/Q2.html)已完成。改变自愿、抽签、受限记录，预期本人选择的高波动比例分别移动 62.5、17.2、34.4 个百分点。两项理解题不达标，仅作描述。代选 420/447 次选高均值。[Q3 离线草案](experiments/risk-05/q3-proposal/README.md)先查甲乙编码，再分开本人登记与实际采用。未启动其他付费实验。下文按历史状态保存。
 
 **本地试点进度 · 2026-12-23 晚**　[Q1 实测结果](reports/risk-05-q1/README.md)与[全量问答](reports/risk-05-q1/replay/Q1.html)已完成。四种题面都出现角色差异，旧的特定措辞交互未复现。[Q2](experiments/risk-05/q2-proposal/README.md)只做了离线设计，未发送。下文保留实验二时的研究计划。

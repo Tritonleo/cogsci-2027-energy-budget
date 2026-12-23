@@ -1,5 +1,9 @@
 # 研究 05 交接｜预测一个人会怎么选，替他决定时还会照着选吗？
 
+## 2026-12-24 凌晨 · Q3A 完成，下一步仅限前置检查
+
+先读 [Q3A 报告](../reports/risk-05-q3a/README.md)、[复算](../experiments/risk-05/q3a/README.md)与[后续调整](../experiments/risk-05/q3b-review/README.md)。本地 pilot/risk-05-q3a-20261223 的冻结、报告、草案提交为 fc67cfe、170971b、bd9765e。288 个位置均已归档，不得重发。直接回答门槛未通过，不改变 Q2 判定。用户另行批准只执行 16 组 Qwen 前置检查共 192 答，单独限 1 元。原 Q3B 主实验与其他付费任务仍暂停。不得重启旧批次。
+
 ## 2026-12-23 夜 · Q2 预实验完成
 
 最新本地分支 pilot/risk-05-q2-20261223，基于 Q1 本地版本 abb0671。先读 [Q2 报告](../reports/risk-05-q2/README.md)、[复核方法](../experiments/risk-05/q2/README.md)和 [Q3 草案](../experiments/risk-05/q3-proposal/README.md)。冻结、报告与新草案标签依次是 rp05-q2-pilot-freeze-v1、rp05-q2-pilot-report-v1、rp05-q3-proposal-v1。原 PR #4 保持不变，未合并。
