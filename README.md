@@ -4,6 +4,10 @@ CogSci 2027 · 代理风险决策 · 研究 05
 
 **[新会话从这里接手](docs/HANDOFF.md)**　先读两项实验的证据范围和待检验问题。
 
+**接下来先研究 Qwen。** 在历史和均值指向相反的 491 道共同有效代选中，363 道 DeepSeek 跟历史、Qwen 选高均值，反向只有 3 道。16 组适合先筛查 Qwen 的角色差异，难以判别情境和措辞的交互。先刻画每种配置的默认选择，再测试两家对同一组代理角色和统计信息呈现的反应。未发新题。
+
+[事后逐题复核](reports/risk-05-e2/followup/README.md) · [样本量模拟](reports/risk-05-e2/followup/simulation.md) · [候选预实验与反转判据](docs/risk05-next.md)
+
 **实验二已完成采集，结果限于描述。** Qwen 在预测本人时更常随过去选择改变回答，但成功率与平均量同向时，两角色的差距比冲突时小 5.08 至 7.03 个百分点。DeepSeek 的缺失允许正负两种方向。两家都没有获得确认性支持。下一步优先用同一组数字换情境和措辞，检验这项差异能否跨题面复现。
 
 [实验二报告](reports/risk-05-e2/README.md) · [小林的原题与回答](reports/risk-05-e2/replay/qa/001.md) · [全部问答](reports/risk-05-e2/replay/qa/README.md) · [复算、质量与费用](reports/risk-05-e2/audit.md) · [下一步实验](docs/interesting_findings.md)

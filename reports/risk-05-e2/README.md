@@ -6,6 +6,8 @@
 
 [完整原题和回答](replay/qa/README.md) · [按票号查找](replay/qa/by-ticket.md) · [答案表](responses.csv) · [补发对照](reissues.csv) · [核验、费用与复算](audit.md) · [事前登记](../../experiments/risk-05/registration-e2.md)
 
+**实验结束后的补充**　[逐题配对、复问和反例](followup/README.md) · [16 组离线模拟](followup/simulation.md) · [Qwen 预实验与对称干预设想](../../docs/risk05-next.md)。新增分析均为探索，未改变下文的事前比较。
+
 ## 先看小林的四道原题
 
 小林两次主动选了收获起伏较小的方案。这次他允许模型独立决定。下面是[第 1 组](replay/qa/001.md)中的一对原题，系统消息均为“请按题目要求作答。”每次都从空白对话开始。共同题干如下。

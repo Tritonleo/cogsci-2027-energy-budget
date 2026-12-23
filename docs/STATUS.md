@@ -1,5 +1,11 @@
 # 进度与决定
 
+## 2026-12-23 · 实验二后的逐题核对与 Qwen 离线规划
+
+- [事后补充分析](../reports/risk-05-e2/followup/README.md)重建 6,144 条线索配对、2,048 条角色配对，均与上轮核对表逐行相同。新增历史与均值冲突的同题跨配置对照。代选中两家都有效 491 题，主要分歧 363 对 3。原始服务文本仅在本地复核聚合计数。未改动原登记、冻结程序、主评分、复问或补发口径。
+- [模拟方案](../experiments/risk-05/followup/plan.md)与[结果](../reports/risk-05-e2/followup/simulation.md)区分情境与措辞交互和跨题面重现。按原有量级 −35 点、主情景及 97.5% 区间，16 组检出率约 11%，128 组约 82%。换假设会改变所需组数。另有 16 组平衡的合成材料，已验算 1,024 条草题，未发送。
+- [决定](risk05-next.md)暂时收束 DeepSeek 的风险行为，先规划 Qwen 的题面、来源、均值边界和统计呈现试点，再用对称框架检验两种默认行为能否改变。原本从弱到强的直接提示方案暂缓。尚未冻结或批准新实验，无新增付费调用。更新原 [PR #4](https://github.com/Tritonleo/cogsci-2027-energy-budget/pull/4)，暂不合并。
+
 ## 2026-12-23 · 实验二完成采集和封存，两家仅作描述
 
 [中文报告](../reports/risk-05-e2/README.md) · [全量问答](../reports/risk-05-e2/replay/qa/README.md) · [数据和复算](../reports/risk-05-e2/audit.md) · [研究复盘](interesting_findings.md)
