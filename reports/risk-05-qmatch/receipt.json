@@ -1,0 +1,36 @@
+{
+  "run": "05-qmatch-20261224-v1",
+  "start": "2026-12-23T18:48:49.701060+00:00",
+  "end": "2026-12-23T18:55:09.481384+00:00",
+  "stop": "complete",
+  "tickets": 240,
+  "identified": 240,
+  "private_files": 243,
+  "upper_micro": 3391250,
+  "peak_micro": 24569834,
+  "provider": "Alibaba",
+  "models": {
+    "F": "qwen/qwen3.7-flash",
+    "H": "qwen/qwen4-max",
+    "N": "qwen/qwen4-max",
+    "L": "qwen/qwen4-max",
+    "X": "qwen/qwen4-max"
+  },
+  "endpoints": {
+    "F": "qwen/qwen3.7-flash-20260727",
+    "H": "qwen/qwen4-max-20261115",
+    "N": "qwen/qwen4-max-20261115",
+    "L": "qwen/qwen4-max-20261115",
+    "X": "qwen/qwen4-max-20261115"
+  },
+  "efforts": {
+    "F": "enabled",
+    "H": "high",
+    "N": "none",
+    "L": "low",
+    "X": "xhigh"
+  },
+  "limit_micro": 25000000,
+  "no_returned_tool_calls_or_searches": true,
+  "order": "b461f449e7aa919f93c6ab377e77db1b72ec1160eec244eff014390143dae6c4"
+}
