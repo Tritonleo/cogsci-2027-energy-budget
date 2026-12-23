@@ -1,5 +1,9 @@
 # 研究 05 交接｜预测一个人会怎么选，替他决定时还会照着选吗？
 
+## 2026-12-24 · 同期对照已封存
+
+最新本地分支 pilot/risk-05-qmatch-20261224，继承 b778833。事前冻结 2242211，报告 7c96258，标签 rp05-qmatch-freeze-v1 和 rp05-qmatch-report-v1。先看[报告](../reports/risk-05-qmatch/README.md)、[复算](../experiments/risk-05/qmatch/README.md)、[下一步](risk05-next.md)。本批 240/240 结束，不可补发、重开或继承余额。上一批三配置的 37 个未发位置仍停止。原评分与看过格式后的单列词核查分开。G11D 是个案，4 Max 高档 48/48 仅限事后单列词。未启动 Q3B、反转或其他付费工作。同期对照未推送，原实验二 PR 未动。
+
 ## 2026-12-24 · 三款 Qwen 版本诊断已停止
 
 本地 pilot/risk-05-qwen-versions-20261224，继承 e6ee0b1。冻结 555964a，预算断点 1ffd3e5，标签 rp05-versions-budget-stop-v1。先看[进度、异常和费用](../reports/risk-05-qversions/README.md)、[分开的旧题复查](../reports/risk-05-qversions/history.md)和[核验说明](../experiments/risk-05/qversions/README.md)。已归档 53 问，尚余 37 问未发。无在途。M-V18 无法全额预留，不可重发、跳过、续期或结转。T-V17 脱敏已全额预留。原始记录本机私有核验。不得据这组未发完的数据比较新配置效果。Q3B、其他新采集和改配均未授权。新结果仅在本地，原实验二 PR 未动。
