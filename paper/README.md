@@ -14,7 +14,13 @@
 
 ## 投稿要求和下一步
 
-学会 [11 月 24 日公告镜像](https://objkt.com/social/cogscisociety.bsky.social/3n33b3r6tdk2x) 宣布截止日期为 2027-02-01；具体时刻与时区待当年官方投稿门户复核。[2027 LaTeX 模板（Overleaf 上的官方模板副本）](https://www.overleaf.com/latex/templates/cognitive-science-society-conference-submission-template-cogsci/sgsfpxypsqps) 要求初稿双盲，正文六页，参考文献与生成式 AI 使用声明不计入初稿正文页数。正式提交前核对官网完整规则。
+[2027 官方投稿要求](https://cognitivesciencesociety.org/submissions/)（2026-12-23 直接核对）明确：投稿于 2027-02-01 UTC−11 当日午夜截止，约北京时间 2 月 2 日 19:00；录用通知预计 4 月初，终稿截止 2027-05-07。会议 2027-07-28 至 31 日在 Bilbao 线下举办。录用后至少一位作者须注册并到会。
+
+全文使用 [PCS](https://new.precisionconference.com/user/login?society=cogsci) 提交 PDF（非 OpenReview）；每位作者都须有唯一、信息准确的 PCS 账户，官网建议至少提前两周备齐。2027 取消独立 Member Abstract 投稿。协会会员并非投稿硬性要求；官网未列学位或大学职位门槛，独立作者需如实填写身份和机构信息。
+
+必须符合认知科学范围：对人类或其他智能系统的机制、表征有具体理论贡献，而不是单纯 AI 指标排名。本稿优先强调实验一的结果表征及来源操纵，把实验二保留为描述性后续线索。
+
+[官方模板](https://github.com/neilbramley/cogscisoc)；[Overleaf 2027 模板副本](https://www.overleaf.com/latex/templates/cognitive-science-society-conference-submission-template-cogsci/sgsfpxypsqps)：严格双盲、英文双栏、正文不超过六页（正文中的附录计入），摘要不超过150词，参考文献和生成式 AI 使用声明不计入初稿正文页数。补充材料链接须完全匿名；勿把 GitHub 实名仓库链接放入送审 PDF。文件名按 [FAQ](https://cognitivesciencesociety.org/submissions-faq/) 的标题前两词及日期约定；检查 PDF 元数据。学会允许公开预印本，但从投稿截止至录用通知期间应避免广泛宣传可识别作者的版本。作者须对内容准确性与原创性负责，披露生成式 AI 工具、适用版本及用途；没有把 AI 列为作者。
 
 - [ ] 作者确认主张、题目、文献与是否纳入实验二。
 - [ ] 按冻结结果生成两张图，核对误差界和分子分母，检验译文与实际原题对应。
