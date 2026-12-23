@@ -106,6 +106,8 @@ def analyze(plan,replies,fit_models=True):
                 descriptive_only=not eligible,arithmetic_gate=adequate,positive_interval=positive,
                 role_pattern_within_config=support,challenge=comparison,
                 evidence_beyond_baselines=bool(support and comparison.get('predictive_screen_only')),
+                source_P_direction=delta['P_pooled']['mean_bounds'][0]>0,
+                source_D_direction=delta['D_pooled']['mean_bounds'][0]>0,
                 source_reading_gate=source_ok,source_quality_ok=source_ok and complete and quality['random']['valid']>=502 and
                     sum(y in ('甲','乙') for q,k,y in core['free'] if q['menu'] in rb['T2'])>=502)
 
