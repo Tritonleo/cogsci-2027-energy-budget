@@ -1,0 +1,32 @@
+{
+  "DS_T2": {
+    "tested": false,
+    "passed": false,
+    "bounds": [
+      -0.0859375,
+      0.20703125
+    ],
+    "ci": [
+      -0.22709202907444573,
+      0.3481857790744457
+    ],
+    "source_diagnostic": false,
+    "role_pattern": false,
+    "baseline_advantage": false
+  },
+  "Q_T2": {
+    "tested": false,
+    "passed": false,
+    "bounds": [
+      -0.0703125,
+      -0.05078125
+    ],
+    "ci": [
+      -0.20071391729392063,
+      0.07962016729392063
+    ],
+    "source_diagnostic": true,
+    "role_pattern": false,
+    "baseline_advantage": false
+  }
+}

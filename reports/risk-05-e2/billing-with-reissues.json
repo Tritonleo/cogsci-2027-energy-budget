@@ -1,0 +1,85 @@
+{
+  "run_id": "05-e2-20261222-v1",
+  "reserved_micro": 74395161,
+  "limit_micro": 85000000,
+  "usd_to_cny": "6.704212197627720183057812646",
+  "cny_estimate": 60.19468915774913,
+  "unknown_micro": 12920000,
+  "configurations": {
+    "DS": {
+      "input": 770097,
+      "cache_hit": 69029,
+      "output": 12160576,
+      "reason_tokens": 12154445,
+      "peak_rate": 0,
+      "n_responses": 2983,
+      "unknown_micro": 12880000,
+      "reserved_micro": 62224992,
+      "n_holds": 3008,
+      "n_archived": 2984,
+      "n_sent": 2984,
+      "n_planned": 3008,
+      "usd": "0",
+      "cny_estimate": 49.34475258,
+      "model": {
+        "deepseek-flash": 2916
+      },
+      "provider": {},
+      "finish_or_error": {
+        "stop": 2914,
+        "length": 2,
+        "ValueError": 67,
+        "RemoteDisconnected": 1,
+        "unsettled": 24
+      }
+    },
+    "Q": {
+      "input": 886148,
+      "cache_hit": 0,
+      "output": 11642057,
+      "reason_tokens": 11630163,
+      "n_responses": 3006,
+      "unknown_micro": 40000,
+      "reserved_micro": 11645057,
+      "n_holds": 3008,
+      "n_archived": 3008,
+      "n_sent": 3008,
+      "n_planned": 3008,
+      "usd": "1.54005185",
+      "cny_estimate": 10.324834397749136,
+      "model": {
+        "qwen/qwen3.7-flash": 3006
+      },
+      "provider": {
+        "Alibaba": 3006
+      },
+      "finish_or_error": {
+        "stop": 3006,
+        "redacted": 2
+      }
+    },
+    "DS_reissue": {
+      "input": 6487,
+      "cache_hit": 2809,
+      "output": 130342,
+      "reason_tokens": 130246,
+      "peak_rate": 0,
+      "n_responses": 24,
+      "reserved_micro": 525112,
+      "n_holds": 24,
+      "n_archived": 24,
+      "n_sent": 24,
+      "n_planned": 24,
+      "unknown_micro": 0,
+      "usd": "0",
+      "cny_estimate": 0.52510218,
+      "model": {
+        "deepseek-flash": 24
+      },
+      "provider": {},
+      "finish_or_error": {
+        "stop": 24
+      }
+    }
+  }
+}
