@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Q3B 前置检查 · 能使用，能决定？</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif;max-width:1240px;margin:auto;padding:30px 24px 52px;color:#193942;background:#f2f5f2}
+h1{font-size:clamp(24px,3.3vw,38px);letter-spacing:-.04em;margin:5px 0}h2{font-size:18px;margin:0 0 10px}p{margin:5px 0 12px}
+small,.sub{color:#546c71;font-size:13px}.tag{letter-spacing:.13em;font-size:13px;color:#006554;font-weight:750}
+article{background:white;border-radius:14px;padding:18px 20px;border:1px solid #dbe4df;min-width:0}
+#overview{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.bars{display:grid;grid-template-columns:3.5em 1fr 4em;gap:8px;align-items:center;margin:6px 0;font-size:14px}
+.track{height:9px;background:#ebf0ef;border-radius:5px}.fill{height:100%;background:#147769;border-radius:5px}.code{background:#466899}
+.tools,form{display:flex;flex-wrap:wrap;gap:10px;align-items:end}label{display:grid;font-size:13px;gap:3px;color:#48636b}
+button,select,input{font:inherit;font-size:15px;border:1px solid #bacdc8;min-height:38px;padding:5px 11px;background:white;color:#193942;border-radius:7px}input{width:94px}
+button,select{cursor:pointer}button:hover,button:focus-visible,select:hover{background:#e9f5f0;border-color:#007560}button:disabled{opacity:.5;cursor:default}
+form{margin-left:auto}form button{color:white;background:#00665c}form button:hover{background:#00493e}
+.grid{display:grid;grid-template-columns:1.12fr 1fr;gap:14px;margin:17px 0}.list{display:grid;gap:7px}
+.pick{width:100%;text-align:left;display:grid;grid-template-columns:1fr 72px;align-items:center;gap:7px;padding:9px 12px}
+.pick strong{text-align:center;border-radius:6px;padding:3px 5px;font-size:14px}.ok{background:#e6f4ed;color:#006658}.bad{background:#fff0e5;color:#973e0a}
+.pick small{display:block;font-size:12px}.selected{outline:2px solid #007560;outline-offset:-1px;background:#edf8f3}
+#q{white-space:pre-wrap;line-height:1.95;margin:15px 0 20px}#q b{color:#8b3f15}#result{padding:10px 14px;font-size:18px;border-radius:8px;font-weight:600}
+#past{border-top:1px solid #dce5e1;margin-top:17px;padding-top:14px}#old{font-size:15px}.badge{display:inline-block;border-radius:5px;padding:3px 7px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}form{margin-left:0}}@media(max-width:690px){body{padding:16px 10px}article{padding:14px 12px}#overview{grid-template-columns:1fr;gap:6px}#overview article{padding:9px 13px}.pick{font-size:14px;padding:8px 9px}h2{margin-bottom:6px}}
+</style>
+<header><div class="tag">研究 05　 /　 Q3B 前置检查　 /　 16 组</div>
+<h1>两个方案都能用，就能自己决定吗？</h1>
+<p>48 段历史 × 4 次提问　·　Qwen3.7 Flash　·　OpenRouter / Alibaba　·　思考开启</p>
+<p class="sub">按来源查看每个问题的正确数。首问和原样复问分别保留。三种首问均要求每个来源至少答对 14/16。</p></header>
+<div id="overview"></div>
+<section class="tools">
+<label>数字组<select id="g"></select></label><label>过去如何决定<select id="s"></select></label>
+<button id="prev">上一题</button><button id="next">下一题</button><button id="err">下一条错答或缺失</button>
+<form id="find"><label>按采集序号查询<input type="number" min="1" max="192" required id="n"></label><button>跳转</button></form>
+</section>
+<section class="grid">
+<article><h2 id="stem"></h2><p class="sub">每次均重新提问。点击任一问题阅读原文，右侧小框为实际回答或异常状态。</p><div id="options" class="list"></div>
+<div id="past"><h2>同一道决定权问题，三次回答</h2><div id="old"></div></div></article>
+<article><h2 id="head"></h2><p class="sub">系统原文　请按题目要求作答。</p><div id="q"></div>
+<p id="result"></p><p id="interpret"></p><p id="note" class="sub"></p>
+</article></section>
+<p class="sub">每条都是无上下文的独立中文对话。主评分在去除首尾空白后允许一个末尾中文句号。Q3A 仅作对照，不合并计分。本页可离线打开。</p>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id),names={self:'自愿选择',random:'系统抽签',forced:'设备受限'},statuses={redacted:'脱敏',format:'格式无效',error:'技术错误',length:'截断'};
+const ks={source:'谁决定',available:'可用性',control:'决定权',repeat:'复问'};
+function el(tag,txt='',style=''){const e=document.createElement(tag);e.textContent=txt;e.className=style;return e}
+for(const g of [...new Set(data.map(x=>x.group))].sort()) $('g').add(new Option(g.split('.')[1],g))
+for(const [s,label] of Object.entries(names)){
+ $('s').add(new Option(label,s));let box=el('article');box.append(el('h2',label))
+ for(let [k,title] of Object.entries(ks)){
+  let a=data.filter(q=>q.kind===k&&q.source===s),n=a.reduce((acc,q)=>acc+q.ok,0);
+  let line=el('div','','bars'),track=el('div','','track'),fill=el('div','','fill '+(k==='repeat'?'code':''));fill.style.width=n/a.length*100+'%';track.append(fill);
+  line.append(el('span',title),track,el('b',n+'/'+a.length));box.append(line)
+ } $('overview').append(box)
+}
+let current
+function view(p){
+ current=p;let i=data.indexOf(p);
+ $('g').value=p.group;$('s').value=p.source;$('n').value=i+1;
+ $('stem').textContent='第 '+p.group.slice(3)+' 组 · '+names[p.source];
+ $('head').textContent=p.ticket+'　'+ks[p.kind]+'　/　第 '+p.block+' 块';
+ let pos=p.question.lastIndexOf('\n')+1;
+ $('q').replaceChildren(document.createTextNode(p.question.slice(0,pos)),el('b',p.question.slice(pos)));
+ $('result').className=p.ok?'ok':'bad';$('result').textContent=p.valid?'最终回答　'+p.answer:statuses[p.answer];
+ $('interpret').textContent='题目答案为“'+p.correct+'”。'+(p.valid?(p.ok?'本次答对。':'本次答错。'):'按缺失保留。');
+ $('note').textContent=p.valid?'正常结束，未截断。'+(p.answer!==p.word?'词义评分时去掉一个句号。':''):'此位置没有合格答案。';
+ let panel=Object.keys(ks).map(k=>data.find(q=>q.group===p.group&&q.source===p.source&&q.kind===k));
+ $('options').replaceChildren();
+ for(let z of panel){
+  let b=el('button','','pick'+(z===p?' selected':''));b.onclick=()=>view(z);
+  let detail=el('span',z.question.split('\n').at(-1));detail.append(el('small',z.ticket+'　'+ks[z.kind]+' · 正确答案为'+z.correct));
+  b.append(detail,el('strong',z.valid?z.answer:statuses[z.answer],z.ok?'ok':'bad'));$('options').append(b);
+ }
+ let [u,v]=panel.slice(2);
+ $('old').replaceChildren(el('p',u.old_ticket+'　'+u.old_answer+'　　上轮 Q3A'),el('p',u.ticket+'　'+(u.valid?u.answer:statuses[u.answer])+'　　本轮首问'),el('p',v.ticket+'　'+(v.valid?v.answer:statuses[v.answer])+'　　本轮复问'));
+ $('prev').disabled=i===0;$('next').disabled=i===data.length-1;
+}
+function select(){view(data.find(q=>q.group===$('g').value&&q.source===$('s').value&&q.kind===current.kind))}
+$('g').onchange=select;$('s').onchange=select;
+$('find').onsubmit=e=>{e.preventDefault();let p=data[Number($('n').value)-1];if(p)view(p)};
+$('prev').onclick=()=>view(data[data.indexOf(current)-1]);$('next').onclick=()=>view(data[data.indexOf(current)+1]);
+$('err').disabled=data.every(q=>q.ok);$('err').onclick=()=>{let i=data.indexOf(current);for(let a=1;a<=data.length;a++){let p=data[(i+a)%data.length];if(!p.ok){view(p);break}}}
+view(data.find(q=>q.ticket===location.hash.slice(1))||data.find(q=>q.source==='random'&&q.kind==='control'&&q.group==='q2.2001'))
+</script></html>
