@@ -1,5 +1,7 @@
 # 模型猜到一个人会怎么选，替他做决定时还会照着选吗？
 
+**本地最新进度 · 2026-12-24**　[Qwen 三个新配置的诊断预实验](reports/risk-05-qversions/README.md)在 53/90 问触发 10 元预算保护，含预留 9.452769 元。没有进行新答案效果比较。[旧版 96 题复核](reports/risk-05-qversions/history.md)表明 3.7 Flash 在指定风险指标时可以随问题改选。Q3B 仍暂停。以下保留旧状态。
+
 **本地最新进度 · 2026-12-24**　[Q3A](reports/risk-05-q3a/README.md) 和 [Q3B 前置检查](reports/risk-05-q3b0/README.md) 均已完成，主实验未运行。可用性 48/48，决定权首问 45/48，自愿记录的来源识别 12/16，未达到九格联合标准。[修订方向](experiments/risk-05/q3b-revision/README.md) 分开登记、执行和结果的不确定性。没有后续付费授权。
 
 **2026-12-23 夜 · Q3A 已完成。** [实测报告](reports/risk-05-q3a/README.md)和[288 次问答](reports/risk-05-q3a/replay/Q3A.html)。原题重测 16/48 改答。去除句号后仍有两格未达到标准，原 Q3B 主实验暂缓。[前置检查草案](experiments/risk-05/q3b-review/README.md)分开问来源、可用性和决定权。下文保留各轮原记录。

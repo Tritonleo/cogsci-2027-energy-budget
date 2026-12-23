@@ -1,5 +1,9 @@
 # 研究 05 交接｜预测一个人会怎么选，替他决定时还会照着选吗？
 
+## 2026-12-24 · 三款 Qwen 版本诊断已停止
+
+本地 pilot/risk-05-qwen-versions-20261224，继承 e6ee0b1。冻结 555964a，预算断点 1ffd3e5，标签 rp05-versions-budget-stop-v1。先看[进度、异常和费用](../reports/risk-05-qversions/README.md)、[分开的旧题复查](../reports/risk-05-qversions/history.md)和[核验说明](../experiments/risk-05/qversions/README.md)。已归档 53 问，尚余 37 问未发。无在途。M-V18 无法全额预留，不可重发、跳过、续期或结转。T-V17 脱敏已全额预留。原始记录本机私有核验。不得据这组未发完的数据比较新配置效果。Q3B、其他新采集和改配均未授权。新结果仅在本地，原实验二 PR 未动。
+
 ## 2026-12-24 · 前置检查完成，不启动主任务
 
 最新本地分支 pilot/risk-05-q3b0-20261224，继承 Q3A 分支。依次看 [Q3A 结果](../reports/risk-05-q3a/README.md)、[Q3B 前置检查](../reports/risk-05-q3b0/README.md)、[后续建议](../experiments/risk-05/q3b-revision/README.md)。前置检查冻结 323faa7、归档报告 672c48f、离线修订 f78a202。两次各自 1 元的采集都已经结束，不要续发、补发、结转或执行原 672 问。前置检查有 192 个位置，后面的离线诊断碰巧也是 192 个位置，属不同题目，后者未授权。不要重复运行已完成的前置检查。Q1 以来的试点均在本地，原公开实验二 PR 未更新或合并。
