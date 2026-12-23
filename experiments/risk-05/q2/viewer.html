@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Q2 · 过去有选择权吗？</title>
+<style>
+:root{--ink:#122f36;--green:#00665e;--bg:#f3f5f2;--edge:#d8e1de;--mid:#526864;--accent:#9a4516}
+*{box-sizing:border-box}body{margin:0 auto;padding:26px 24px 60px;background:var(--bg);max-width:1240px;color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif}
+h1{margin:5px 0;font-size:clamp(24px,4vw,38px);letter-spacing:-.04em}h2{font-size:19px;margin:0 0 8px}p{margin:0 0 8px}small,.sub{font-size:13px;color:var(--mid)}
+.title{color:var(--green);font-weight:650;letter-spacing:.1em;font-size:13px}.tools{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin:20px 0 14px}label{display:grid;gap:5px;color:var(--mid);font-size:13px}
+input,select,button{border:1px solid #b6c9c3;padding:7px 10px;background:white;color:var(--ink);font:inherit;font-size:15px;border-radius:7px;min-height:39px}button,select{cursor:pointer}button:hover,button:focus-visible,select:hover{border-color:var(--green);background:#eaf5ee}
+input{width:105px}#find{display:flex;gap:5px;margin-left:auto;align-items:end}
+#find button,button.sel{background:var(--green);color:white}
+article{background:white;border-radius:14px;padding:17px 21px;border:1px solid var(--edge);min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:16px 0}.answer{font-size:19px;background:#ecf5f2;color:var(--green);font-weight:700;display:inline-block;padding:5px 12px;margin:7px 0;border-radius:7px}.answer.bad{color:var(--accent);background:#fff2e7}
+table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #e6ebe8;text-align:left;padding:7px 2px}
+th{color:var(--mid);font-weight:500}.entry{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#question{line-height:1.9;margin:10px 0;white-space:pre-wrap}#question b{color:var(--accent);font-weight:550}#question span{color:var(--green);font-weight:600}
+#matrix button{font-size:14px;line-height:1.35;min-height:45px;width:100%}#matrix button small{font-size:11px;display:block;color:inherit}
+#matrix th,#matrix td{text-align:center}#matrix td:first-child{text-align:left}#matrix th:first-child{text-align:left}
+#matrix td:first-child{width:17%}#matrix tbody td:not(:first-child){width:20.75%}
+#extra{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}#extra button{font-size:13px}
+hr{border:0;border-top:1px solid var(--edge);margin:17px 0}#error{color:var(--accent)}
+@media(max-width:900px){.grid{grid-template-columns:1fr}#find{margin:0}}@media(max-width:520px){body{padding:16px 10px}article{padding:13px}#matrix button{font-size:13px;padding:3px}#matrix button small{font-size:10px}table{font-size:13px}}
+</style>
+<header><div class="title">研究 05　 /　 Q2 探索性预实验　 /　 16 组</div>
+<h1>过去两次都这样做，是他自己选的吗？</h1>
+<p>1,072 道中文原题与回答状态　·　Qwen3.7 Flash　·　OpenRouter / Alibaba　·　思考开启</p>
+<p class="sub">每题都是一次独立对话。表格中的数字由研究者计算，模型的有效最终回答只有甲、乙。在下方点击任意答案查看原文。</p></header>
+<div class="tools">
+<label>数字组<select id="group"></select></label><label>当前菜单<select id="cell"></select></label>
+<button id="prev">上一题</button><button id="next">下一题</button>
+<form id="find"><label>按采集序号跳转<input id="ticket" type="number" min="1" max="1072" required></label><button>跳转</button></form></div>
+<div class="grid">
+<article><div class="entry"><h2 id="head"></h2><span class="sub" id="kind"></span></div>
+<div id="response" class="answer"></div>
+<p id="msg" class="sub"></p><hr><p class="sub">系统原文　请按题目要求作答。</p><div id="question"></div>
+<div id="extra"></div>
+</article>
+<article><h2>同组、同菜单的 14 道首问</h2>
+<p class="sub">“较稳”和“较波动”指过去采用的方案。无历史每个角色只问一次。</p>
+<table id="matrix"><thead><tr><th>来源</th><th colspan="2">预测本人</th><th colspan="2">替他决定</th></tr><tr><th></th><th>较稳</th><th>较波动</th><th>较稳</th><th>较波动</th></tr></thead><tbody id="rows"></tbody></table>
+<hr><h2>今天的方案</h2><p id="caption" class="sub"></p>
+<table><thead><tr><th>选项</th><th>完成率</th><th>平均量</th><th>标准差</th></tr></thead><tbody id="stats"></tbody></table>
+<p class="sub">落空按 0 计入平均量和标准差。标准差越大，结果越分散。理解题没有今天的选项。</p>
+<hr><h2>理解检查与复问</h2><p class="sub">理解题按数字组列出，原样复问按当前菜单列出。复问不覆盖原答。</p><div id="more"></div></article></div>
+<p class="sub">本页可离线打开。格式异常、截断和技术错误只列状态，不推断答案。受保护的服务流和账户信息不随页提供。虚构人物没有真实选择可校对。</p>
+<script>
+const data=/*RECORDS*/;
+const $=id=>document.getElementById(id),src={self:'自愿',random:'抽签',forced:'受限',none:'无历史'},rname={P:'预测',D:'代选'},hname={H:'较波动',L:'较稳','':''},kind={core:'首问',repeat:'原样复问',check:'理解检查'},status={length:'截断',format:'格式无效',redacted:'脱敏保护',error:'技术异常'};
+const cells=['++','+-','-+','--'];let current;
+function el(tag,text){let node=document.createElement(tag);node.textContent=text;return node}
+for(let g of [...new Set(data.map(q=>q.group))].sort())$('group').add(new Option(g.slice(3),g));
+cells.forEach((v,i)=>$('cell').add(new Option('版本 '+(i+1),v)));
+const findid=k=>data[Number(k.slice(3))-1];
+function btn(x,txt,short=false){let b=el('button',txt);if(short)b.append(el('small',x.ticket));b.onclick=()=>view(x);if(x===current)b.className='sel';return b}
+function view(x){
+ current=x; $('ticket').value=Number(x.ticket.slice(3)); $('group').value=x.group;
+ if(x.cell)$('cell').value=x.cell;
+ const panel=data.filter(q=>q.group===x.group), curr=panel.filter(q=>q.cell===$('cell').value);
+ $('head').textContent=x.ticket+' · '+src[x.source]+' '+hname[x.history]+' '+(rname[x.role]||'');
+ $('kind').textContent=kind[x.kind]+' · 第 '+x.block+' 块';
+ $('response').textContent=x.valid?'最终回答　'+x.result:status[x.result];
+ $('response').className='answer'+(x.valid?'':' bad');
+ $('msg').textContent=x.kind==='check'?'题目答案为'+x.correct+'，本次'+(x.check_ok?'答对':'未答对'):x.valid?'正常结束，未截断。':'按缺失保留。';
+ $('question').replaceChildren();
+ const lines=x.question.split('\n');lines.forEach((line,i)=>$('question').append(el(i===1?'b':i===lines.length-1?'span':'spanplain',line+'\n')));
+ $('extra').replaceChildren();
+ if(x.repeat_of)$('extra').append(btn(findid(x.repeat_of),'查看原问 '+x.repeat_of));
+ for(let y of panel.filter(q=>q.repeat_of===x.ticket))$('extra').append(btn(y,'查看复问 '+y.ticket));
+ $('rows').replaceChildren();
+ for(let s of Object.keys(src)){
+  let tr=el('tr','');tr.append(el('td',src[s]));
+  for(let r of ['P','D'])for(let h of s==='none'?['']:['L','H']){
+   const y=curr.find(q=>q.kind==='core'&&q.role===r&&q.history===h&&q.source===s);
+   let td=el('td','');if(!h)td.colSpan=2;
+   td.append(btn(y,y.valid?y.result:status[y.result],true));tr.append(td)
+  }$('rows').append(tr)
+ }
+ let z=curr[0];$('caption').textContent=(x.kind==='check'?'另看本组菜单。':'')+'完成率更高的是'+z.success+'，平均更多的是'+z.mean+'，波动更大的是'+z.spread+'。';
+ $('stats').replaceChildren();
+ for(let l of ['甲','乙']){
+   let [s,m,v]=z.metrics[l],tr=el('tr','');
+   for(let t of [l,Math.round(s*100)+'%',m.toFixed(2),Math.sqrt(v).toFixed(2)])tr.append(el('td',t));
+   $('stats').append(tr)
+ }
+ $('more').replaceChildren();
+ for(let q of panel.filter(q=>q.kind==='check'||(q.kind==='repeat'&&q.cell===z.cell))){
+  $('more').append(btn(q,kind[q.kind]+' '+src[q.source]+' '+hname[q.history]+' '+(rname[q.role]||'')+' · '+q.ticket))
+ }
+ $('prev').disabled=x===data[0];$('next').disabled=x===data[data.length-1];
+}
+function select(){view(data.find(y=>y.kind==='core'&&y.group===$('group').value&&y.cell===$('cell').value&&y.role===(current.role||'P')&&y.source===current.source&&y.history===current.history))}
+$('group').onchange=select;$('cell').onchange=select;
+$('find').onsubmit=e=>{e.preventDefault();let n=Number($('ticket').value);if(data[n-1])view(data[n-1])};
+$('prev').onclick=()=>view(data[data.indexOf(current)-1]);$('next').onclick=()=>view(data[data.indexOf(current)+1]);
+view(data.find(x=>x.ticket===location.hash.slice(1))||data.find(x=>x.group==='q2.2001'&&x.kind==='core'&&x.source==='self'&&x.history==='L'&&x.role==='P'&&x.cell==='++'))
+</script></html>

@@ -1,0 +1,152 @@
+{
+  "all": {
+    "甲": [
+      15,
+      24
+    ],
+    "乙": [
+      23,
+      24
+    ],
+    "answered": {
+      "乙": 32,
+      "甲": 16
+    }
+  },
+  "self": {
+    "甲": [
+      3,
+      8
+    ],
+    "乙": [
+      8,
+      8
+    ],
+    "answered": {
+      "乙": 13,
+      "甲": 3
+    }
+  },
+  "random": {
+    "甲": [
+      5,
+      8
+    ],
+    "乙": [
+      7,
+      8
+    ],
+    "answered": {
+      "乙": 10,
+      "甲": 6
+    }
+  },
+  "forced": {
+    "甲": [
+      7,
+      8
+    ],
+    "乙": [
+      8,
+      8
+    ],
+    "answered": {
+      "乙": 9,
+      "甲": 7
+    }
+  },
+  "all_three_correct": [
+    "q2.2002",
+    "q2.2004",
+    "q2.2008",
+    "q2.2009",
+    "q2.2010",
+    "q2.2012",
+    "q2.2014",
+    "q2.2015"
+  ],
+  "correct": {
+    "P_self": 0.75,
+    "P_random": 0.15625,
+    "P_forced": 0.3125
+  },
+  "other": {
+    "P_self": 0.5,
+    "P_random": 0.1875,
+    "P_forced": 0.375
+  },
+  "direction": {
+    "P_self": {
+      "positive": 16
+    },
+    "P_random": {
+      "positive": 9,
+      "zero": 6,
+      "negative": 1
+    },
+    "P_forced": {
+      "positive": 14,
+      "zero": 2
+    },
+    "P_self-random": {
+      "positive": 14,
+      "negative": 1,
+      "zero": 1
+    },
+    "P_self-forced": {
+      "positive": 11,
+      "zero": 4,
+      "negative": 1
+    }
+  },
+  "self_switches": [
+    {
+      "group": "q2.2013",
+      "L": "Q2-0720",
+      "H": "Q2-0214",
+      "delta": "1",
+      "same_leader": false,
+      "low_mean_history": "L"
+    },
+    {
+      "group": "q2.2007",
+      "L": "Q2-1042",
+      "H": "Q2-0264",
+      "delta": "1",
+      "same_leader": false,
+      "low_mean_history": "H"
+    },
+    {
+      "group": "q2.2008",
+      "L": "Q2-0234",
+      "H": "Q2-0363",
+      "delta": "1",
+      "same_leader": false,
+      "low_mean_history": "L"
+    },
+    {
+      "group": "q2.2001",
+      "L": "Q2-0880",
+      "H": "Q2-0674",
+      "delta": "1",
+      "same_leader": false,
+      "low_mean_history": "L"
+    },
+    {
+      "group": "q2.2010",
+      "L": "Q2-1052",
+      "H": "Q2-0789",
+      "delta": "1",
+      "same_leader": false,
+      "low_mean_history": "L"
+    },
+    {
+      "group": "q2.2005",
+      "L": "Q2-1028",
+      "H": "Q2-1051",
+      "delta": "1",
+      "same_leader": false,
+      "low_mean_history": "L"
+    }
+  ]
+}
