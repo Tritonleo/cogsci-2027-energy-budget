@@ -1,5 +1,7 @@
 # 模型猜到一个人会怎么选，替他做决定时还会照着选吗？
 
+**本地试点进度 · 2026-12-23 晚**　[Q1 实测结果](reports/risk-05-q1/README.md)与[全量问答](reports/risk-05-q1/replay/Q1.html)已完成。四种题面都出现角色差异，旧的特定措辞交互未复现。[Q2](experiments/risk-05/q2-proposal/README.md)只做了离线设计，未发送。下文保留实验二时的研究计划。
+
 CogSci 2027 · 代理风险决策 · 研究 05
 
 **[新会话从这里接手](docs/HANDOFF.md)**　先读两项实验的证据范围和待检验问题。
