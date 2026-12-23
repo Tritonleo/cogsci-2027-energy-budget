@@ -1,5 +1,7 @@
 # 研究 05 下一阶段｜什么时候会改变替人决策的依据？
 
+**2026-12-24 更新。** [前置检查](../reports/risk-05-q3b0/README.md) 八格达到标准，自愿来源未达到。现行建议见 [Q3B 修订](../experiments/risk-05/q3b-revision/README.md)。核心对照保留，当前没有任何新增付费授权。以下按历史记录保存。
+
 **Q3A 后更新。** [Q3A](../reports/risk-05-q3a/README.md)未达到直接检查门槛，[调整后的计划](../experiments/risk-05/q3b-review/README.md)先分开记录来源、可用性和决定权。暂停意向与执行主任务，待新证据再决定。
 
 **2026-12-23 夜更新。** [Q1](../reports/risk-05-q1/README.md)、[Q2](../reports/risk-05-q2/README.md) 均已结束。Q2 未过理解检查，非自愿记录仍有预测影响。当前 [Q3 设计](../experiments/risk-05/q3-proposal/README.md) 分两步核对答题编码、分离登记意向与实际执行。下表原列 Q3 的均值差探针顺延。所有后续采集待授权，旧预算不延续。原计划保留供追溯。
