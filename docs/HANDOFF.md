@@ -1,5 +1,9 @@
 # 研究 05 交接｜预测一个人会怎么选，替他决定时还会照着选吗？
 
+## 2026-12-24 · Kimi 同题角色预实验结束
+
+本地分支 pilot/risk-05-kimi31-roles-20261224。冻结 rp05-kroles-freeze-v1、封存 rp05-kroles-seal-v1、报告 rp05-kroles-report-v1。按[复算说明](../experiments/risk-05/kroles/README.md)核验。原始回包及清单在工作树外，禁止上传。不要再次执行采集。实验二旧首答 E2-2239 缺失，历史表 unsent 指没有原回包，占票仍保留，补发不计入。E2-0485 是另一次错误。自选来源题与本轮角色题分开。用户建议 Kimi 加入实验一、二，授权仅覆盖刚结束的 128 问。先读[本轮结论](../reports/risk-05-kroles/README.md)及[下一步](../reports/risk-05-kroles/next.md)。新实验另行登记、授权与计费，不合并旧 PR。
+
 ## 2026-12-24 · Kimi K3.1 Pro 低思考完成
 
 用户明确授权更新型号，沿用 45759e0 的题库和判读函数。pilot/risk-05-kimi31-20261224 事前登记 f9f00d9，报告 c8f656c，标签 rp05-kimi31-report-v1。读[实测报告](../reports/risk-05-kimi31/README.md)、[复算说明](../experiments/risk-05/kimi31/README.md)和[下一步候选](../reports/risk-05-kimi31/next/README.md)。本批 48/48 完成，零补发。下一步 128 个位置只有实验二旧回答，没有 Kimi 数据，尚未授权。3.2 Flash、Qwen、DeepSeek 都没有新增采集。Qwen 独立存档及实验二 PR 未改。
