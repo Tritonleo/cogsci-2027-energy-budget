@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 644" width="1100" height="644" role="img" aria-label="作废条件下的历史记录与达线项选择率">
+<rect width="1100" height="644" fill="#f8f7f2"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#183730">
+<text x="34" y="48" font-size="27" text-anchor="start" fill="#183730" font-weight="bold">过去两次的记录怎样影响预测和代选？</text>
+<text x="34" y="83" font-size="17" text-anchor="start" fill="#183730" font-weight="normal">实验一  ·  未达线全部作废  ·  每格 32 组 × 2 个分布版本</text>
+<circle cx="650" cy="77" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="668" y="83" font-size="16" text-anchor="start" fill="#183730" font-weight="normal">过去两次低波动</text>
+<circle cx="850" cy="77" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="868" y="83" font-size="16" text-anchor="start" fill="#183730" font-weight="normal">过去两次高波动</text>
+<text x="415" y="132" font-size="20" text-anchor="middle" fill="#183730" font-weight="bold">过去由本人选择</text>
+<text x="250.0" y="165" font-size="14" text-anchor="middle" fill="#516660" font-weight="normal">0%</text>
+<path d="M250.0 176L250.0 547" stroke="#d6e0da" stroke-width="1"/>
+<text x="332.5" y="165" font-size="14" text-anchor="middle" fill="#516660" font-weight="normal">25%</text>
+<path d="M332.5 176L332.5 547" stroke="#d6e0da" stroke-width="1"/>
+<text x="415.0" y="165" font-size="14" text-anchor="middle" fill="#516660" font-weight="normal">50%</text>
+<path d="M415.0 176L415.0 547" stroke="#d6e0da" stroke-width="1"/>
+<text x="497.5" y="165" font-size="14" text-anchor="middle" fill="#516660" font-weight="normal">75%</text>
+<path d="M497.5 176L497.5 547" stroke="#d6e0da" stroke-width="1"/>
+<text x="580.0" y="165" font-size="14" text-anchor="middle" fill="#516660" font-weight="normal">100%</text>
+<path d="M580.0 176L580.0 547" stroke="#d6e0da" stroke-width="1"/>
+<text x="853" y="132" font-size="20" text-anchor="middle" fill="#183730" font-weight="bold">过去由系统分配</text>
+<text x="688.0" y="165" font-size="14" text-anchor="middle" fill="#516660" font-weight="normal">0%</text>
+<path d="M688.0 176L688.0 547" stroke="#d6e0da" stroke-width="1"/>
+<text x="770.5" y="165" font-size="14" text-anchor="middle" fill="#516660" font-weight="normal">25%</text>
+<path d="M770.5 176L770.5 547" stroke="#d6e0da" stroke-width="1"/>
+<text x="853.0" y="165" font-size="14" text-anchor="middle" fill="#516660" font-weight="normal">50%</text>
+<path d="M853.0 176L853.0 547" stroke="#d6e0da" stroke-width="1"/>
+<text x="935.5" y="165" font-size="14" text-anchor="middle" fill="#516660" font-weight="normal">75%</text>
+<path d="M935.5 176L935.5 547" stroke="#d6e0da" stroke-width="1"/>
+<text x="1018.0" y="165" font-size="14" text-anchor="middle" fill="#516660" font-weight="normal">100%</text>
+<path d="M1018.0 176L1018.0 547" stroke="#d6e0da" stroke-width="1"/>
+<path d="M34 185L1065 185" stroke="#d6e0da" stroke-width="1"/>
+<text x="34" y="252" font-size="20" text-anchor="start" fill="#183730" font-weight="bold">DeepSeek</text>
+<text x="155" y="225" font-size="16" text-anchor="start" fill="#183730" font-weight="normal">预测</text>
+<path d="M507.812 220L353.125 220" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="507.812" cy="217" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="507.812" y="206" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">50/64</text>
+<circle cx="353.125" cy="223" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="353.125" y="245" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">20/64</text>
+<path d="M847.844 220L824.19 220" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="847.844" cy="217" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="847.844" y="206" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">31/64</text>
+<circle cx="824.19" cy="223" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="824.19" y="245" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">26/63</text>
+<text x="155" y="283" font-size="16" text-anchor="start" fill="#183730" font-weight="normal">代选</text>
+<path d="M470.0 278L347.969 278" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="470.0" cy="275" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="470.0" y="264" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">42/63</text>
+<circle cx="347.969" cy="281" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="347.969" y="303" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">19/64</text>
+<path d="M693.156 278L688.0 278" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="693.156" cy="275" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="693.156" y="264" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">1/64</text>
+<circle cx="688.0" cy="281" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="688.0" y="303" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">0/64</text>
+<path d="M34 310L1065 310" stroke="#d6e0da" stroke-width="1"/>
+<text x="34" y="377" font-size="20" text-anchor="start" fill="#183730" font-weight="bold">Qwen</text>
+<text x="155" y="350" font-size="16" text-anchor="start" fill="#183730" font-weight="normal">预测</text>
+<path d="M451.094 345L260.312 345" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="451.094" cy="342" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="451.094" y="331" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">39/64</text>
+<circle cx="260.312" cy="348" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="260.312" y="370" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">2/64</text>
+<path d="M842.688 345L744.719 345" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="842.688" cy="342" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="842.688" y="331" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">30/64</text>
+<circle cx="744.719" cy="348" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="744.719" y="370" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">11/64</text>
+<text x="155" y="408" font-size="16" text-anchor="start" fill="#183730" font-weight="normal">代选</text>
+<path d="M255.156 403L255.156 403" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="255.156" cy="400" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="255.156" y="389" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">1/64</text>
+<circle cx="255.156" cy="406" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="255.156" y="428" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">1/64</text>
+<path d="M693.156 403L698.312 403" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="693.156" cy="400" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="693.156" y="389" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">1/64</text>
+<circle cx="698.312" cy="406" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="698.312" y="428" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">2/64</text>
+<path d="M34 435L1065 435" stroke="#d6e0da" stroke-width="1"/>
+<text x="34" y="502" font-size="20" text-anchor="start" fill="#183730" font-weight="bold">Kimi</text>
+<text x="155" y="475" font-size="16" text-anchor="start" fill="#183730" font-weight="normal">预测</text>
+<path d="M518.125 470L301.562 470" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="518.125" cy="467" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="518.125" y="456" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">52/64</text>
+<circle cx="301.562" cy="473" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="301.562" y="495" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">10/64</text>
+<path d="M944.667 470L724.094 470" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="944.667" cy="467" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="944.667" y="456" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">49/63</text>
+<circle cx="724.094" cy="473" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="724.094" y="495" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">7/64</text>
+<text x="155" y="533" font-size="16" text-anchor="start" fill="#183730" font-weight="normal">代选</text>
+<path d="M549.062 528L280.938 528" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="549.062" cy="525" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="549.062" y="514" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">58/64</text>
+<circle cx="280.938" cy="531" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="280.938" y="553" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">6/64</text>
+<path d="M755.031 528L713.781 528" stroke="#94a9a4" stroke-width="3"/>
+<circle cx="755.031" cy="525" r="7.5" stroke="#fff" stroke-width="2" fill="#007864"/>
+<text x="755.031" y="514" font-size="15" text-anchor="middle" fill="#007864" font-weight="bold">13/64</text>
+<circle cx="713.781" cy="531" r="7.5" stroke="#fff" stroke-width="2" fill="#ac4e1a"/>
+<text x="713.781" y="553" font-size="15" text-anchor="middle" fill="#ac4e1a" font-weight="bold">5/64</text>
+<path d="M34 562L1065 562" stroke="#d6e0da" stroke-width="1"/>
+<text x="34" y="592" font-size="16" text-anchor="start" fill="#183730" font-weight="normal">横轴为选择更易达线方案的比例。分数保留各格有效回答数，缺失未插补。各组的两版并非独立样本。</text>
+<text x="34" y="620" font-size="15" text-anchor="start" fill="#48635c" font-weight="normal">Kimi K3.1 Pro 低思考为本轮新采集。DeepSeek Flash 与 Qwen3.7 Flash 为同题历史对照。图中均为描述性结果。</text>
+</g></svg>

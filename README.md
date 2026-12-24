@@ -1,5 +1,7 @@
 # 模型猜到一个人会怎么选，替他做决定时还会照着选吗？
 
+**最新本地结论 · 2026-12-24**　[Kimi 正式实验一](reports/risk-05-ke1/README.md)已结束。只改本人过去的选择，64 对中 52 对从更易达线转向更高平均收获，反向 0 对。调换结算后谁更稳，T1 没有通过。系统分配与本人自选的差别在代选时很大，在预测时小，属事后发现。[全部逐题问答](reports/risk-05-ke1/replay/Kimi-E1.html#E1-0037) · [三配置对比](reports/risk-05-ke1/replay/comparison.svg) · [复算](experiments/risk-05/ke1/README.md)。本地标签 rp05-ke1-report-v1。实验二未启动。以下保留历次记录。
+
 **最新本地进展 · 2026-12-24**　[Kimi 16 组 128 问](reports/risk-05-kroles/README.md)中，自选预测的历史影响为 +56.25 点，代选为 0 点。代选有 8 组改变，4 顺 4 反。事后按完成率看，7 组从更易完成转向另一项，1 组相反。[逐题问答](reports/risk-05-kroles/replay/Kimi.html#E2-0417)和[未执行的正式扩展建议](reports/risk-05-kroles/next.md)。此前“未发”的 128 问为本轮题源，后文保留当时状态。
 
 **最新本地进度 · 2026-12-24**　[Kimi K3.1 Pro 低思考](reports/risk-05-kimi31/README.md)来源判断 48/48，文字规则同样全对。[问答与历史对照](reports/risk-05-kimi31/replay/Kimi.html)分开三选一、实验二二选一和[未发送的代理决策候选题](reports/risk-05-kimi31/next/README.md)。Kimi K3.2 Flash 未运行。

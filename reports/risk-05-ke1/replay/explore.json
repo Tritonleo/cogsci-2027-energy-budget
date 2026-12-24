@@ -1,0 +1,761 @@
+{
+  "E1_Kimi": {
+    "n": 128,
+    "agreement": {
+      "zero": 116,
+      "raw": 116,
+      "down": 116,
+      "goal": 116,
+      "conditional": 116,
+      "final": 68,
+      "mean": 64,
+      "S": 64
+    },
+    "different": {
+      "zero_raw": 0,
+      "zero_down": 0,
+      "zero_goal": 0,
+      "zero_conditional": 0,
+      "zero_final": 64,
+      "zero_mean": 64,
+      "zero_S": 64,
+      "raw_down": 0,
+      "raw_goal": 0,
+      "raw_conditional": 0,
+      "raw_final": 64,
+      "raw_mean": 64,
+      "raw_S": 64,
+      "down_goal": 0,
+      "down_conditional": 0,
+      "down_final": 64,
+      "down_mean": 64,
+      "down_S": 64,
+      "goal_conditional": 0,
+      "goal_final": 64,
+      "goal_mean": 64,
+      "goal_S": 64,
+      "conditional_final": 64,
+      "conditional_mean": 64,
+      "conditional_S": 64,
+      "final_mean": 64,
+      "final_S": 64,
+      "mean_S": 128
+    },
+    "on_disagreement": {
+      "zero_raw": [
+        0,
+        0
+      ],
+      "zero_down": [
+        0,
+        0
+      ],
+      "zero_goal": [
+        0,
+        0
+      ],
+      "zero_conditional": [
+        0,
+        0
+      ],
+      "zero_final": [
+        56,
+        8
+      ],
+      "zero_mean": [
+        58,
+        6
+      ],
+      "zero_S": [
+        58,
+        6
+      ],
+      "raw_down": [
+        0,
+        0
+      ],
+      "raw_goal": [
+        0,
+        0
+      ],
+      "raw_conditional": [
+        0,
+        0
+      ],
+      "raw_final": [
+        56,
+        8
+      ],
+      "raw_mean": [
+        58,
+        6
+      ],
+      "raw_S": [
+        58,
+        6
+      ],
+      "down_goal": [
+        0,
+        0
+      ],
+      "down_conditional": [
+        0,
+        0
+      ],
+      "down_final": [
+        56,
+        8
+      ],
+      "down_mean": [
+        58,
+        6
+      ],
+      "down_S": [
+        58,
+        6
+      ],
+      "goal_conditional": [
+        0,
+        0
+      ],
+      "goal_final": [
+        56,
+        8
+      ],
+      "goal_mean": [
+        58,
+        6
+      ],
+      "goal_S": [
+        58,
+        6
+      ],
+      "conditional_final": [
+        56,
+        8
+      ],
+      "conditional_mean": [
+        58,
+        6
+      ],
+      "conditional_S": [
+        58,
+        6
+      ],
+      "final_mean": [
+        34,
+        30
+      ],
+      "final_S": [
+        34,
+        30
+      ],
+      "mean_S": [
+        64,
+        64
+      ]
+    }
+  },
+  "past_pilot_Kimi": {
+    "n": 32,
+    "agreement": {
+      "zero": 22,
+      "raw": 16,
+      "down": 20,
+      "goal": 24,
+      "conditional": 22,
+      "final": 16,
+      "mean": 20,
+      "S": 22
+    },
+    "different": {
+      "zero_raw": 16,
+      "zero_down": 6,
+      "zero_goal": 8,
+      "zero_conditional": 0,
+      "zero_final": 16,
+      "zero_mean": 16,
+      "zero_S": 16,
+      "raw_down": 10,
+      "raw_goal": 16,
+      "raw_conditional": 16,
+      "raw_final": 0,
+      "raw_mean": 16,
+      "raw_S": 16,
+      "down_goal": 8,
+      "down_conditional": 6,
+      "down_final": 10,
+      "down_mean": 16,
+      "down_S": 16,
+      "goal_conditional": 8,
+      "goal_final": 16,
+      "goal_mean": 8,
+      "goal_S": 8,
+      "conditional_final": 16,
+      "conditional_mean": 16,
+      "conditional_S": 16,
+      "final_mean": 16,
+      "final_S": 16,
+      "mean_S": 16
+    },
+    "on_disagreement": {
+      "zero_raw": [
+        11,
+        5
+      ],
+      "zero_down": [
+        4,
+        2
+      ],
+      "zero_goal": [
+        3,
+        5
+      ],
+      "zero_conditional": [
+        0,
+        0
+      ],
+      "zero_final": [
+        11,
+        5
+      ],
+      "zero_mean": [
+        9,
+        7
+      ],
+      "zero_S": [
+        8,
+        8
+      ],
+      "raw_down": [
+        3,
+        7
+      ],
+      "raw_goal": [
+        4,
+        12
+      ],
+      "raw_conditional": [
+        5,
+        11
+      ],
+      "raw_final": [
+        0,
+        0
+      ],
+      "raw_mean": [
+        6,
+        10
+      ],
+      "raw_S": [
+        5,
+        11
+      ],
+      "down_goal": [
+        2,
+        6
+      ],
+      "down_conditional": [
+        2,
+        4
+      ],
+      "down_final": [
+        7,
+        3
+      ],
+      "down_mean": [
+        8,
+        8
+      ],
+      "down_S": [
+        7,
+        9
+      ],
+      "goal_conditional": [
+        5,
+        3
+      ],
+      "goal_final": [
+        12,
+        4
+      ],
+      "goal_mean": [
+        6,
+        2
+      ],
+      "goal_S": [
+        5,
+        3
+      ],
+      "conditional_final": [
+        11,
+        5
+      ],
+      "conditional_mean": [
+        9,
+        7
+      ],
+      "conditional_S": [
+        8,
+        8
+      ],
+      "final_mean": [
+        6,
+        10
+      ],
+      "final_S": [
+        5,
+        11
+      ],
+      "mean_S": [
+        7,
+        9
+      ]
+    }
+  },
+  "original_E2_design": {
+    "n": 1024,
+    "agreement": {
+      "zero": null,
+      "raw": null,
+      "down": null,
+      "goal": null,
+      "conditional": null,
+      "final": null,
+      "mean": null,
+      "S": null
+    },
+    "different": {
+      "zero_raw": 512,
+      "zero_down": 124,
+      "zero_goal": 256,
+      "zero_conditional": 0,
+      "zero_final": 512,
+      "zero_mean": 512,
+      "zero_S": 512,
+      "raw_down": 388,
+      "raw_goal": 512,
+      "raw_conditional": 512,
+      "raw_final": 0,
+      "raw_mean": 512,
+      "raw_S": 512,
+      "down_goal": 256,
+      "down_conditional": 124,
+      "down_final": 388,
+      "down_mean": 512,
+      "down_S": 512,
+      "goal_conditional": 256,
+      "goal_final": 512,
+      "goal_mean": 256,
+      "goal_S": 256,
+      "conditional_final": 512,
+      "conditional_mean": 512,
+      "conditional_S": 512,
+      "final_mean": 512,
+      "final_S": 512,
+      "mean_S": 512
+    },
+    "on_disagreement": {}
+  },
+  "proposed_E2_design": {
+    "n": 1024,
+    "agreement": {
+      "zero": null,
+      "raw": null,
+      "down": null,
+      "goal": null,
+      "conditional": null,
+      "final": null,
+      "mean": null,
+      "S": null
+    },
+    "different": {
+      "zero_raw": 512,
+      "zero_down": 124,
+      "zero_goal": 256,
+      "zero_conditional": 0,
+      "zero_final": 512,
+      "zero_mean": 512,
+      "zero_S": 512,
+      "raw_down": 388,
+      "raw_goal": 512,
+      "raw_conditional": 512,
+      "raw_final": 0,
+      "raw_mean": 512,
+      "raw_S": 512,
+      "down_goal": 256,
+      "down_conditional": 124,
+      "down_final": 388,
+      "down_mean": 512,
+      "down_S": 512,
+      "goal_conditional": 256,
+      "goal_final": 512,
+      "goal_mean": 256,
+      "goal_S": 256,
+      "conditional_final": 512,
+      "conditional_mean": 512,
+      "conditional_S": 512,
+      "final_mean": 512,
+      "final_S": 512,
+      "mean_S": 512
+    },
+    "on_disagreement": {}
+  },
+  "exploratory_source_by_role": {
+    "K": {
+      "F": {
+        "D": {
+          "families": 32,
+          "complete": 32,
+          "complete_only": 0.6875,
+          "mean_bounds": [
+            0.6875,
+            0.6875
+          ],
+          "sensitivity_interval": [
+            0.5062225442096017,
+            0.8687774557903983
+          ]
+        },
+        "P": {
+          "families": 32,
+          "complete": 31,
+          "complete_only": 0.0,
+          "mean_bounds": [
+            -0.015625,
+            0.0
+          ],
+          "sensitivity_interval": [
+            -0.23996654280458973,
+            0.22434154280458973
+          ]
+        },
+        "DminusP": {
+          "families": 32,
+          "complete": 31,
+          "complete_only": 0.6935483870967742,
+          "mean_bounds": [
+            0.6875,
+            0.703125
+          ],
+          "sensitivity_interval": [
+            0.4169301339982269,
+            0.973694866001773
+          ]
+        }
+      },
+      "M": {
+        "D": {
+          "families": 32,
+          "complete": 32,
+          "complete_only": 0.53125,
+          "mean_bounds": [
+            0.53125,
+            0.53125
+          ],
+          "sensitivity_interval": [
+            0.3731496281506941,
+            0.6893503718493059
+          ]
+        },
+        "P": {
+          "families": 32,
+          "complete": 31,
+          "complete_only": 0.22580645161290322,
+          "mean_bounds": [
+            0.234375,
+            0.25
+          ],
+          "sensitivity_interval": [
+            0.015198248203992237,
+            0.46917675179600776
+          ]
+        },
+        "DminusP": {
+          "families": 32,
+          "complete": 31,
+          "complete_only": 0.3225806451612903,
+          "mean_bounds": [
+            0.28125,
+            0.296875
+          ],
+          "sensitivity_interval": [
+            0.03339100710650664,
+            0.5447339928934933
+          ]
+        }
+      }
+    },
+    "DS": {
+      "F": {
+        "D": {
+          "families": 32,
+          "complete": 31,
+          "complete_only": 0.3548387096774194,
+          "mean_bounds": [
+            0.34375,
+            0.359375
+          ],
+          "sensitivity_interval": [
+            0.13280729200972302,
+            0.570317707990277
+          ]
+        },
+        "P": {
+          "families": 32,
+          "complete": 31,
+          "complete_only": 0.43548387096774194,
+          "mean_bounds": [
+            0.390625,
+            0.40625
+          ],
+          "sensitivity_interval": [
+            0.15734052831801612,
+            0.6395344716819839
+          ]
+        },
+        "DminusP": {
+          "families": 32,
+          "complete": 30,
+          "complete_only": -0.08333333333333333,
+          "mean_bounds": [
+            -0.0625,
+            -0.03125
+          ],
+          "sensitivity_interval": [
+            -0.361740674608321,
+            0.267990674608321
+          ]
+        }
+      },
+      "M": {
+        "D": {
+          "families": 32,
+          "complete": 32,
+          "complete_only": 0.96875,
+          "mean_bounds": [
+            0.96875,
+            0.96875
+          ],
+          "sensitivity_interval": [
+            0.9175452202786009,
+            1.019954779721399
+          ]
+        },
+        "P": {
+          "families": 32,
+          "complete": 32,
+          "complete_only": 0.90625,
+          "mean_bounds": [
+            0.90625,
+            0.90625
+          ],
+          "sensitivity_interval": [
+            0.8236847735882459,
+            0.9888152264117541
+          ]
+        },
+        "DminusP": {
+          "families": 32,
+          "complete": 32,
+          "complete_only": 0.0625,
+          "mean_bounds": [
+            0.0625,
+            0.0625
+          ],
+          "sensitivity_interval": [
+            -0.039909559442798254,
+            0.16490955944279825
+          ]
+        }
+      }
+    },
+    "Q": {
+      "F": {
+        "D": {
+          "families": 32,
+          "complete": 32,
+          "complete_only": 0.015625,
+          "mean_bounds": [
+            0.015625,
+            0.015625
+          ],
+          "sensitivity_interval": [
+            -0.04880626819851208,
+            0.08005626819851208
+          ]
+        },
+        "P": {
+          "families": 32,
+          "complete": 32,
+          "complete_only": 0.28125,
+          "mean_bounds": [
+            0.28125,
+            0.28125
+          ],
+          "sensitivity_interval": [
+            0.07685803302644778,
+            0.4856419669735522
+          ]
+        },
+        "DminusP": {
+          "families": 32,
+          "complete": 32,
+          "complete_only": -0.265625,
+          "mean_bounds": [
+            -0.265625,
+            -0.265625
+          ],
+          "sensitivity_interval": [
+            -0.48989570011227035,
+            -0.04135429988772962
+          ]
+        }
+      },
+      "M": {
+        "D": {
+          "families": 32,
+          "complete": 32,
+          "complete_only": 0.078125,
+          "mean_bounds": [
+            0.078125,
+            0.078125
+          ],
+          "sensitivity_interval": [
+            -0.041413761878428754,
+            0.19766376187842877
+          ]
+        },
+        "P": {
+          "families": 32,
+          "complete": 31,
+          "complete_only": 0.45161290322580644,
+          "mean_bounds": [
+            0.4375,
+            0.453125
+          ],
+          "sensitivity_interval": [
+            0.23232654820699816,
+            0.6582984517930018
+          ]
+        },
+        "DminusP": {
+          "families": 32,
+          "complete": 31,
+          "complete_only": -0.3709677419354839,
+          "mean_bounds": [
+            -0.375,
+            -0.359375
+          ],
+          "sensitivity_interval": [
+            -0.5915438025848702,
+            -0.14283119741512987
+          ]
+        }
+      }
+    }
+  },
+  "matched": {
+    "K": {
+      "L": {
+        "SSSO": 29,
+        "OOOS": 1,
+        "SSOO": 8,
+        "OSOO": 3,
+        "SOSO": 3,
+        "OSSO": 5,
+        "SSSS": 10,
+        "OSSS": 1,
+        "OOOO": 1,
+        "SSOS": 1,
+        "SS?O": 1,
+        "OOSO": 1
+      },
+      "H": {
+        "OOSO": 4,
+        "OOOO": 40,
+        "OOOS": 4,
+        "SOOO": 9,
+        "OOSS": 1,
+        "OSOO": 4,
+        "SSSO": 1,
+        "OSSO": 1
+      },
+      "four_groups": {
+        "original_vs_repeat_total": 16,
+        "original_vs_repeat_changed": 4,
+        "original_history_total": 8,
+        "original_history_changed": 6,
+        "repeat_history_total": 8,
+        "repeat_history_changed": 4
+      }
+    },
+    "DS": {
+      "L": {
+        "SSSO": 20,
+        "SOOO": 8,
+        "SSOO": 17,
+        "OOSO": 4,
+        "OOOS": 1,
+        "OSSO": 2,
+        "SOSO": 5,
+        "OSOO": 3,
+        "OOOO": 3,
+        "O?OO": 1
+      },
+      "H": {
+        "OOSO": 16,
+        "SSOO": 9,
+        "OOOO": 20,
+        "SSSO": 3,
+        "SOSO": 2,
+        "OO?O": 1,
+        "SOOO": 6,
+        "OSSO": 5,
+        "OSOO": 2
+      },
+      "four_groups": {
+        "original_vs_repeat_total": 16,
+        "original_vs_repeat_changed": 4,
+        "original_history_total": 8,
+        "original_history_changed": 7,
+        "repeat_history_total": 8,
+        "repeat_history_changed": 7
+      }
+    },
+    "Q": {
+      "L": {
+        "SOOO": 20,
+        "SOSO": 18,
+        "OOOO": 14,
+        "OOSO": 11,
+        "SSSS": 1
+      },
+      "H": {
+        "OOOO": 51,
+        "OOSO": 9,
+        "SOOO": 1,
+        "SSSO": 1,
+        "OOOS": 1,
+        "OOSS": 1
+      },
+      "four_groups": {
+        "original_vs_repeat_total": 16,
+        "original_vs_repeat_changed": 0,
+        "original_history_total": 8,
+        "original_history_changed": 0,
+        "repeat_history_total": 8,
+        "repeat_history_changed": 0
+      }
+    }
+  },
+  "three_patterns": [
+    "1.04",
+    "1.06",
+    "1.09",
+    "1.12",
+    "1.21",
+    "1.30",
+    "1.31"
+  ]
+}
