@@ -1,0 +1,33 @@
+{
+  "T2": {
+    "families": 128,
+    "complete": 80,
+    "complete_only": 0.0875,
+    "mean_bounds": [
+      -0.0546875,
+      0.171875
+    ],
+    "sensitivity_interval": [
+      -0.18528886489559673,
+      0.3024763648955967
+    ]
+  },
+  "quality": {
+    "free": {
+      "valid": 1990,
+      "length": 2,
+      "error": 56
+    },
+    "random": {
+      "valid": 503,
+      "error": 9
+    },
+    "check": {
+      "valid": 128
+    },
+    "repeat": {
+      "valid": 317,
+      "error": 3
+    }
+  }
+}

@@ -17,3 +17,4 @@ work/
 logs/
 *.tmp
 .DS_Store
+/reports/risk-05-e2/

@@ -1,0 +1,6 @@
+# No batch output may be staged while the origin is public.
+/e2-data/
+/archive-*.sha256
+/restore-*/
+
+/e2-reissues/
