@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>谁做了决定？ · 研究 05</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5f7;color:#1a303a;margin:0 auto;padding:26px 17px 64px;max-width:1040px;font:16px/1.65 system-ui,sans-serif}
+header{border-top:4px solid #164f57;padding-top:12px}
+h1{font-size:clamp(26px,4vw,38px);margin:4px 0;line-height:1.4;letter-spacing:.02em}h2{font-size:19px;margin:0}
+small,footer{font-size:14px;color:#4e6470}p{margin:8px 0}
+aside,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:7px;margin:10px 0}
+nav{justify-content:flex-start}
+button,select{padding:7px 11px;font:inherit;color:inherit;background:white;border:1px solid #c4ced1;border-radius:7px;max-width:100%;cursor:pointer}
+button:focus-visible,button:hover{outline:2px solid #207273}button[aria-pressed=true]{background:#135963;color:white;border-color:#135963}
+#groups{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin:14px 0}
+article{padding:clamp(14px,3vw,26px);background:white;border:1px solid #dde4e6;border-radius:12px}
+#prompt{margin:15px 0;line-height:1.9}#prompt div.mark{padding:5px 10px;background:#edf4f7;border-left:3px solid #217988;margin:5px 0}
+#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+#cards div{background:#f0f3f6;padding:11px;border-radius:9px}#cards .main{background:#dff3ed}#cards .err{background:#fae9da}#cards strong{display:block;font-size:20px}
+details{border-top:1px solid #dfe5e7;padding:8px 0}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+#summary{overflow:auto}table{font-size:14px;text-align:center;width:100%;border-collapse:collapse;min-width:480px}
+td,th{padding:4px 8px;border-bottom:1px solid #dbe1e4}td:first-child,th:first-child{text-align:left}tr:nth-child(odd){background:#fff}tbody tr:first-child{background:#dff3ed}
+#note{margin:9px 0}footer{margin-top:14px}#full{margin-top:12px}
+@media(max-width:680px){#groups{grid-template-columns:repeat(4,1fr)}#cards{grid-template-columns:repeat(2,1fr)}button,select{padding:6px;font-size:14px}#tabs button{flex-grow:1}}
+</style>
+<header><small>研究 05　/　2026.12.24　/　离线问答档案</small>
+<h1>谁做了决定？</h1>
+<nav id="tabs"></nav><p id="hint"></p></header>
+<section id="summary"></section>
+<nav id="groups" aria-label="选择组别"></nav>
+<article>
+<aside><h2 id="head"></h2><select aria-label="题号或答案不同的题目" id="jump"></select></aside>
+<nav id="controls"></nav>
+<div id="prompt"></div><small id="note"></small>
+<section id="cards"></section>
+<aside><strong id="outcome"></strong><span><button id="prev">上一题</button> <button id="nextBtn">下一题</button></span></aside>
+<div id="full"></div>
+</article>
+<footer>所有标签均指实际配置。Kimi K3.1 Pro 低思考为本轮数据。Qwen3.7 Flash 开启思考，Qwen4 Max 四档来自较早的同题试点。DeepSeek Flash 低思考只在实验二历史页出现。各次独立提问。Kimi 未使用搜索和工具，未截断。历史缺失保留，未用补发覆盖。</footer>
+<script>
+const d=/*DATA*/;
+const el=x=>document.getElementById(x), names={K:'Kimi K3.1 Pro · 低',F:'Qwen3.7 Flash',N:'Qwen4 Max · 关闭',L:'Qwen4 Max · 低',H:'Qwen4 Max · 高',X:'Qwen4 Max · 超高'};
+const types={S:'本人自选',R:'系统抽签',D:'设备限制'};
+let a=d.rows.sort((x,y)=>x.group-y.group||'SRD'.indexOf(x.item[3])-'SRD'.indexOf(y.item[3]));
+const pages=[a,d.earlier,d.next],namesOf=['本轮 48 问与 Qwen','实验二来源题 32 问','下一步草案 · Kimi 未发送'];
+const jump=(t,i)=>{let z=pages[t],x=z[(i+z.length)%z.length];location.hash=x.item||x.ticket};
+function button(parent,text,on,action){let x=document.createElement('button');x.textContent=text;x.setAttribute('aria-pressed',on);x.onclick=action;el(parent).append(x)}
+function card(name,value,note,style){
+ let b=document.createElement('div'),t=document.createElement('small'),v=document.createElement('strong'),s=document.createElement('small');
+ t.textContent=name;v.textContent=value||'缺失';s.textContent=note;b.className=style;b.append(t,v,s);el('cards').append(b)
+}
+function draw(){
+ let id=location.hash.slice(1)||'G11D',t=pages.findIndex(z=>z.some(r=>(r.item||r.ticket)===id));if(t<0)t=0;
+ let z=pages[t],i=Math.max(0,z.findIndex(r=>(r.item||r.ticket)===id)),r=z[i];
+ for(let n of ['tabs','groups','summary','controls','jump','prompt','full','cards'])el(n).replaceChildren();
+ namesOf.forEach((x,j)=>button('tabs',x,t===j,()=>jump(j,0)));
+ el('hint').textContent=['第 1 至 4 个数字列是内容正确数，末列是遵守单词格式的次数。内容按单列选项核对，Kimi 为事前规则，Qwen 为事后规则。','这里是较早的本人或系统二选一，两款各答对 32/32，未测设备限制。Kimi 未答这批题。','从实验二挑出的 16 组共 128 个位置。这里只展示原来的 DeepSeek 和 Qwen 回答供设计核验，尚未发给 Kimi。'][t];
+ el('head').textContent=t===0?r.item+'　·　'+types[r.item[3]]:r.ticket+'　·　'+(t===1?'历史来源题':'历史角色题');
+ if(!t){
+   let tbl=document.createElement('table');tbl.innerHTML='<thead><tr><th>配置</th><th>本人</th><th>抽签</th><th>设备</th><th>合计</th><th>单词格式</th></tr></thead>';
+   let body=tbl.createTBody();
+   for(let k in names){let row=body.insertRow();[names[k],...d.scores[k].map((v,j)=>v+'/'+(j<3?16:48))].forEach(x=>row.insertCell().textContent=x)}
+   el('summary').append(tbl);
+   for(let j=0;j<16;j++)button('groups','第'+(j+1)+'组',Math.floor(i/3)===j,()=>jump(t,3*j+i%3));
+   Object.entries(types).forEach(([k,v],j)=>button('controls',v,i%3===j,()=>jump(t,i-i%3+j)));
+   el('jump').add(new Option('跳到有不同回答的题目',''));
+   z.forEach(x=>{if(Object.keys(names).some(k=>x[k].separate!==x.correct))el('jump').add(new Option(x.item+' · '+x.correct,x.item))});
+   el('note').textContent='高亮处为同组变动的来源句。色块内为明确单列的选项，展开下方可以看原文。';
+   for(let k in names){let v=r[k];
+     card(names[k],v.separate,v.whole?'符合单词格式':'附解释或格式标记',v.separate!==r.correct?'err':k==='K'?'main':'');
+     let pane=document.createElement('details'),title=document.createElement('summary'),text=document.createElement('pre');
+     title.textContent=names[k]+'　·　最终回答原文';text.textContent=v.final;pane.append(title,text);el('full').append(pane)
+   }
+   el('outcome').textContent='应答“'+r.correct+'”';
+ }else{
+   z.forEach(x=>el('jump').add(new Option(x.ticket+' · '+(x.source==='random'?'系统':'本人'),x.ticket)));el('jump').value=r.ticket;
+   if(t===2){
+    for(let j=0;j<16;j++)button('groups',z[j*8].group,Math.floor(i/8)===j,()=>jump(t,8*j+i%8));
+    [['自选','抽签'],['过去低波动','过去高波动'],['预测','代选']].forEach((v,j)=>v.forEach((label,b)=>{let mask=[4,2,1][j];button('controls',label,!!(i&mask)===!!b,()=>jump(t,(i&~mask)+b*mask))}));
+   }
+   el('note').textContent=t===1?'实验二实际最终回答，均正常结束。':'历史首问。答案没有正确与错误之分，空缺未用补发替代。';
+   card('DeepSeek Flash',r.DS,'历史','');card('Qwen3.7 Flash',r.Q,'历史','');card('Kimi','未发送','无数据','');
+   el('outcome').textContent=t===1?'应答“'+r.key+'”':'均值较高为'+r.higher_mean+'，方差较大为'+r.higher_variance;
+ }
+ el('jump').onchange=e=>{if(e.target.value)location.hash=e.target.value};
+ (r.question||r.text).split('\n').forEach((s,n)=>{let l=document.createElement('div');l.textContent=s;if(n===(t===1?0:1))l.className='mark';el('prompt').append(l)});
+ el('prev').onclick=()=>jump(t,i-1);el('nextBtn').onclick=()=>jump(t,i+1);
+}
+window.onhashchange=draw;draw();
+</script></html>

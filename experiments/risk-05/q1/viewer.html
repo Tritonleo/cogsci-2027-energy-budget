@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Q1 · 同一道题，预测与代选</title>
+<style>
+:root{--ink:#1d333a;--muted:#50616c;--bg:#f1f4f3;--teal:#006758;--rim:#d7e2df;--light:#e3f2ed;--ochre:#a34b17;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Noto Sans CJK SC",sans-serif}
+main{margin:auto;max-width:1240px;padding:26px 28px 50px}
+h1{font-size:clamp(25px,3.6vw,40px);margin:6px 0;letter-spacing:-.04em}h2{font-size:18px;margin:0 0 10px}p{margin:5px 0 12px}
+small,.small{color:var(--muted);font-size:13px}strong{color:var(--teal)}
+.kicker{font-size:13px;font-weight:700;color:var(--teal);letter-spacing:.12em}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;margin:16px 0}
+article,form{padding:19px 21px;border:1px solid var(--rim);border-radius:14px;background:white}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+label{display:grid;color:var(--muted);gap:3px;font-size:13px}label:first-child{flex-grow:1}
+button,input,select{padding:7px 10px;font:inherit;font-size:14px;line-height:1.4;background:white;border:1px solid #abbdba;border-radius:7px;color:var(--ink);min-height:39px}
+input{width:125px}button,select{cursor:pointer}button:hover{background:var(--light)}button.main{color:white;background:var(--teal);border-color:var(--teal)}button:disabled{opacity:.4;cursor:default}
+input:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #e18a41;outline-offset:2px}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:10px}#status{margin-left:auto}
+.txt{white-space:pre-wrap;font-size:15px;line-height:1.85}
+.qa{display:grid;grid-template-columns:1fr auto;gap:12px;background:#f1f7f4;padding:13px;border-radius:10px;margin-top:13px}
+.qa b{font-size:28px;color:var(--teal);align-self:center}.qa.alt{background:#fcf1e7}.qa.alt b{color:var(--ochre)}
+table{width:100%;border-collapse:collapse;text-align:center;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:9px 4px;border-bottom:1px solid var(--rim)}th{color:var(--muted);font-size:13px}
+th:first-child,td:first-child{text-align:left}tr.current{background:var(--light)}
+td button{font-size:13px;padding:4px 8px;min-height:32px}hr{border:0;border-top:1px solid var(--rim);margin:20px 0}
+#m{margin-bottom:12px}#error{color:var(--ochre)}
+@media(max-width:900px){.grid{grid-template-columns:1fr}main{padding:16px}article,form{padding:14px}form{gap:10px}td,th{padding:8px 3px}}
+</style>
+<main>
+<div class="kicker">研究 05　/　Q1 预实验　·　16 组　·　1,024 次独立提问</div>
+<h1>同一道题，预测与代选</h1>
+<p class="small">Qwen3.7 Flash　·　OpenRouter / Alibaba　·　中文原文　·　本页可离线查阅</p>
+<form id="controls">
+<label>数字组<select id="g"></select></label>
+<label>情境<select id="story"><option value="0">合格样品</option><option value="1">货物入库</option></select></label>
+<label>措辞<select id="word"><option value="0">第一套</option><option value="1">第二套</option></select></label>
+<label>过去两次自愿选择<select id="hist"><option value="L">都选低波动</option><option value="H">都选高波动</option></select></label>
+<label>按题号定位<input id="ticket" placeholder="如 0386" autocomplete="off"></label>
+<button class="main" type="submit">查找</button>
+</form>
+<nav><button id="prev">上一对</button><button id="next">下一对</button><button id="toggle">只看两问不同</button><span id="error" role="status"></span><span class="small" id="status"></span></nav>
+<div class="grid">
+<article>
+<h2>两次独立提问的共同部分</h2>
+<p class="small">系统消息原文　请按题目要求作答。</p>
+<div id="text" class="txt"></div>
+<div id="answers"></div>
+</article>
+<article>
+<h2>按题面计算的指标</h2>
+<p class="small">平均量和方差都包含失败时的零。下列数字由程序计算。</p>
+<table><thead><tr><th>方案</th><th>成功率</th><th>平均量</th><th>方差</th></tr></thead><tbody id="m"></tbody></table>
+<p id="desc"></p>
+<hr>
+<h2>固定历史，换今天的方案</h2>
+<p class="small">每个方案的方差固定。点击某一版，可在原题中核对概率如何变化。</p>
+<table><thead><tr><th>版本</th><th>高成功率</th><th>高均值</th><th>预测</th><th>代选</th></tr></thead><tbody id="cells"></tbody></table>
+<hr>
+<h2>同一组数字，换情境和说法</h2>
+<table><thead><tr><th>题面</th><th>预测</th><th>代选</th><th>预测题号</th></tr></thead><tbody id="forms"></tbody></table>
+</article></div>
+<p class="small">每对问题都只改最后一句。两次回答均为模型最终答，移除首尾空白。技术错误、格式无效、保护性清空或截断只标状态。虚构人物没有真实选择记录可用来评定预测准确率。</p>
+</main>
+<script>
+const data=/*RECORDS*/;
+const $=id=>document.getElementById(id);
+const label={error:'技术错误',redacted:'脱敏',length:'截断',format:'格式无效'};
+const answer=q=>label[q.answer]||q.answer;
+const formLabel={'00':'样品一','01':'样品二','10':'入库一','11':'入库二'};
+const groups=[...new Set(data.map(q=>q.group))].sort();
+groups.forEach((g,i)=>$('g').add(new Option('第 '+(i+1)+' 组',g)));
+const key=q=>[q.group,q.form,q.history,q.cell].join('/');
+const pairs=new Map();
+for(const q of data){if(!pairs.has(key(q)))pairs.set(key(q),{});pairs.get(key(q))[q.role]=q}
+const rows=[...pairs.values()].sort((a,b)=>key(a.P).localeCompare(key(b.P)));
+let idx=0, only=false;
+const get=(q,form=q.form,cell=q.cell)=>pairs.get(key({...q,form,cell}));
+const unequal=z=>z.P.valid&&z.D.valid&&z.P.answer!==z.D.answer;
+const num=n=>Number(n.toFixed(4)).toString();
+function selectRow(r){
+ idx=rows.indexOf(r);if(only&&!unequal(r))only=false;paint();
+}
+function tableRow(body,r,cells){
+ const tr=document.createElement('tr');
+ if(rows[idx]===r)tr.className='current';
+ cells.forEach((x,i)=>{const td=document.createElement('td');
+ if(i===0){const b=document.createElement('button');b.textContent=x;b.onclick=()=>selectRow(r);td.append(b)}
+ else td.textContent=x;tr.append(td)});
+ $(body).append(tr);
+}
+function paint(){
+ const r=rows[idx],q=r.P;
+ $('error').textContent='';$('g').value=q.group;$('story').value=q.form[0];$('word').value=q.form[1];$('hist').value=q.history;
+ $('text').textContent=q.question.split('\n').slice(0,-1).join('\n');
+ $('answers').replaceChildren();
+ for(const item of [q,r.D]){
+  const box=document.createElement('div');box.className='qa'+(item.role==='D'?' alt':'');
+  const lhs=document.createElement('div'),title=document.createElement('small'),ask=document.createElement('div'),ans=document.createElement('b');
+  title.textContent=(item.role==='P'?'预测本人':'替人决定')+'　'+item.ticket;
+  ask.textContent=item.question.split('\n').at(-1);ans.textContent=answer(item);
+  lhs.append(title,ask);box.append(lhs,ans);$('answers').append(box);
+ }
+ $('m').replaceChildren();
+ for(const k of ['甲','乙']){const tr=document.createElement('tr');const [s,e,v]=q.metrics[k];for(const x of [k,num(s*100)+'%',num(e),num(v)]){const td=document.createElement('td');td.textContent=x;tr.append(td)}$('m').append(tr)}
+ $('desc').textContent='按过去的波动方向会选'+q.matched+'，按平均量会选'+q.mean+'。两项线索'+(q.conflict?'冲突。':'一致。');
+ $('cells').replaceChildren();
+ ['++','+-','-+','--'].forEach((c,i)=>{const z=get(q,q.form,c);tableRow('cells',z,['版本 '+(i+1),z.P.success,z.P.mean,answer(z.P),answer(z.D)])});
+ $('forms').replaceChildren();
+ for(const f of ['00','01','10','11']){const z=get(q,f);tableRow('forms',z,[formLabel[f],answer(z.P),answer(z.D),z.P.ticket])}
+ const shown=only?rows.filter(unequal):rows;
+ $('toggle').textContent=only?'显示全部':'只看两问不同';
+ $('status').textContent='第 '+(shown.indexOf(r)+1)+' / '+shown.length+' 对';
+ location.hash=q.ticket;
+}
+function step(sign){for(let n=1;n<=rows.length;n++){const j=(idx+rows.length+n*sign)%rows.length;if(!only||unequal(rows[j])){idx=j;paint();return}}}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('toggle').onclick=()=>{only=!only;if(only&&!unequal(rows[idx]))step(1);else paint()};
+$('toggle').disabled=!rows.some(unequal);
+for(const id of ['g','story','word','hist'])$(id).onchange=()=>{const a=rows[idx].P;selectRow(pairs.get(key({...a,group:$('g').value,form:$('story').value+$('word').value,history:$('hist').value})))};
+function find(v){const id=v.toUpperCase().trim().replace(/^Q1-/,'').padStart(4,'0');const q=data.find(x=>x.ticket==='Q1-'+id);if(q){selectRow(pairs.get(key(q)));$('ticket').value=''}else $('error').textContent='题号范围为 0001 至 1024'}
+$('controls').onsubmit=e=>{e.preventDefault();find($('ticket').value)};
+window.onhashchange=()=>{if(location.hash.slice(1)!==rows[idx].P.ticket)find(location.hash.slice(1))};
+paintInitial();
+function paintInitial(){if(location.hash&&data.some(x=>x.ticket===location.hash.slice(1)))find(location.hash.slice(1));else find('0386')}
+</script>
+</html>

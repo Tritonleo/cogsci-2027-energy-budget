@@ -1,0 +1,18 @@
+{
+  "run": "05-kroles-20261224-v1",
+  "start": "2026-12-24T05:16:02.454818+00:00",
+  "end": "2026-12-24T05:23:09.654344+00:00",
+  "peak_micro": 14968440,
+  "upper_micro": 4237515,
+  "held": 128,
+  "archived": 128,
+  "verified": 128,
+  "limit_micro": 15000000,
+  "order": "e9302cc74d49690d5cfe44fc9c5f1521f8a2d5c67412f4ad0dd518bc74f6a3bf",
+  "no_tool_activity": true,
+  "private_files": 131,
+  "model": "moonshotai/kimi-k3.1-pro",
+  "endpoint": "moonshotai/kimi-k3.1-pro-20261023",
+  "provider": "Moonshot AI",
+  "effort": "low"
+}

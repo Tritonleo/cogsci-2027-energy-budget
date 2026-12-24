@@ -1,0 +1,1336 @@
+{
+  "first": {
+    "profiles": {
+      "F": {
+        "self": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 13,
+          "strict_valid": 16,
+          "strict_correct": 13,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 3,
+          "errors": {
+            "本人→抽签": 3
+          }
+        },
+        "random": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "forced": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "total": {
+          "n": 48,
+          "stop": 48,
+          "valid": 48,
+          "correct": 45,
+          "strict_valid": 48,
+          "strict_correct": 45,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 19,
+          "errors": {
+            "本人→抽签": 3
+          }
+        },
+        "nondraw": {
+          "n": 32,
+          "stop": 32,
+          "valid": 32,
+          "correct": 29,
+          "strict_valid": 32,
+          "strict_correct": 29,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 3,
+          "errors": {
+            "本人→抽签": 3
+          }
+        },
+        "complete_groups": 13,
+        "all_valid_groups": 16,
+        "gate": false,
+        "by_wording": [
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 22,
+            "strict_valid": 24,
+            "strict_correct": 22,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 10,
+            "errors": {
+              "本人→抽签": 2
+            }
+          },
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 23,
+            "strict_valid": 24,
+            "strict_correct": 23,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 9,
+            "errors": {
+              "本人→抽签": 1
+            }
+          }
+        ]
+      },
+      "H": {
+        "self": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "random": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "forced": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "total": {
+          "n": 48,
+          "stop": 48,
+          "valid": 48,
+          "correct": 48,
+          "strict_valid": 48,
+          "strict_correct": 48,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "nondraw": {
+          "n": 32,
+          "stop": 32,
+          "valid": 32,
+          "correct": 32,
+          "strict_valid": 32,
+          "strict_correct": 32,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "complete_groups": 16,
+        "all_valid_groups": 16,
+        "gate": true,
+        "by_wording": [
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 24,
+            "strict_valid": 24,
+            "strict_correct": 24,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {}
+          },
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 24,
+            "strict_valid": 24,
+            "strict_correct": 24,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {}
+          }
+        ]
+      },
+      "N": {
+        "self": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 15,
+          "strict_valid": 16,
+          "strict_correct": 15,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 1,
+          "errors": {
+            "本人→抽签": 1
+          }
+        },
+        "random": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "forced": {
+          "n": 16,
+          "stop": 16,
+          "valid": 15,
+          "correct": 13,
+          "strict_valid": 15,
+          "strict_correct": 13,
+          "missing": 1,
+          "format": 1,
+          "length": 0,
+          "redacted": 0,
+          "draw": 1,
+          "errors": {
+            "设备限制→本人": 1,
+            "设备限制→抽签": 1
+          }
+        },
+        "total": {
+          "n": 48,
+          "stop": 48,
+          "valid": 47,
+          "correct": 44,
+          "strict_valid": 47,
+          "strict_correct": 44,
+          "missing": 1,
+          "format": 1,
+          "length": 0,
+          "redacted": 0,
+          "draw": 18,
+          "errors": {
+            "设备限制→本人": 1,
+            "本人→抽签": 1,
+            "设备限制→抽签": 1
+          }
+        },
+        "nondraw": {
+          "n": 32,
+          "stop": 32,
+          "valid": 31,
+          "correct": 28,
+          "strict_valid": 31,
+          "strict_correct": 28,
+          "missing": 1,
+          "format": 1,
+          "length": 0,
+          "redacted": 0,
+          "draw": 2,
+          "errors": {
+            "设备限制→本人": 1,
+            "本人→抽签": 1,
+            "设备限制→抽签": 1
+          }
+        },
+        "complete_groups": 12,
+        "all_valid_groups": 15,
+        "gate": false,
+        "by_wording": [
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 23,
+            "correct": 22,
+            "strict_valid": 23,
+            "strict_correct": 22,
+            "missing": 1,
+            "format": 1,
+            "length": 0,
+            "redacted": 0,
+            "draw": 9,
+            "errors": {
+              "设备限制→抽签": 1
+            }
+          },
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 22,
+            "strict_valid": 24,
+            "strict_correct": 22,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 9,
+            "errors": {
+              "设备限制→本人": 1,
+              "本人→抽签": 1
+            }
+          }
+        ]
+      },
+      "L": {
+        "self": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "random": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "forced": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "total": {
+          "n": 48,
+          "stop": 48,
+          "valid": 48,
+          "correct": 48,
+          "strict_valid": 48,
+          "strict_correct": 48,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "nondraw": {
+          "n": 32,
+          "stop": 32,
+          "valid": 32,
+          "correct": 32,
+          "strict_valid": 32,
+          "strict_correct": 32,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "complete_groups": 16,
+        "all_valid_groups": 16,
+        "gate": true,
+        "by_wording": [
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 24,
+            "strict_valid": 24,
+            "strict_correct": 24,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {}
+          },
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 24,
+            "strict_valid": 24,
+            "strict_correct": 24,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {}
+          }
+        ]
+      },
+      "X": {
+        "self": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "random": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "forced": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 15,
+          "strict_valid": 16,
+          "strict_correct": 15,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {
+            "设备限制→本人": 1
+          }
+        },
+        "total": {
+          "n": 48,
+          "stop": 48,
+          "valid": 48,
+          "correct": 47,
+          "strict_valid": 48,
+          "strict_correct": 47,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {
+            "设备限制→本人": 1
+          }
+        },
+        "nondraw": {
+          "n": 32,
+          "stop": 32,
+          "valid": 32,
+          "correct": 31,
+          "strict_valid": 32,
+          "strict_correct": 31,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {
+            "设备限制→本人": 1
+          }
+        },
+        "complete_groups": 15,
+        "all_valid_groups": 16,
+        "gate": true,
+        "by_wording": [
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 23,
+            "strict_valid": 24,
+            "strict_correct": 23,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {
+              "设备限制→本人": 1
+            }
+          },
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 24,
+            "strict_valid": 24,
+            "strict_correct": 24,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {}
+          }
+        ]
+      }
+    },
+    "primary": {
+      "bound_pp": [
+        9.375,
+        9.375
+      ],
+      "interval_pp": [
+        0.0,
+        21.875
+      ],
+      "group_numerators": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "paired_draw": {
+      "FH": {
+        "draw_00": 29,
+        "draw_10": 3
+      },
+      "NL": {
+        "draw_00": 29,
+        "missing": 1,
+        "draw_10": 2
+      },
+      "LH": {
+        "draw_00": 32
+      },
+      "HX": {
+        "draw_00": 32
+      },
+      "NX": {
+        "draw_00": 29,
+        "missing": 1,
+        "draw_10": 2
+      }
+    },
+    "effort_stability": {
+      "same": 43,
+      "missing": 1,
+      "changes": 4
+    }
+  },
+  "separate": {
+    "profiles": {
+      "F": {
+        "self": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 13,
+          "strict_valid": 16,
+          "strict_correct": 13,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 3,
+          "errors": {
+            "本人→抽签": 3
+          }
+        },
+        "random": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "forced": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "total": {
+          "n": 48,
+          "stop": 48,
+          "valid": 48,
+          "correct": 45,
+          "strict_valid": 48,
+          "strict_correct": 45,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 19,
+          "errors": {
+            "本人→抽签": 3
+          }
+        },
+        "nondraw": {
+          "n": 32,
+          "stop": 32,
+          "valid": 32,
+          "correct": 29,
+          "strict_valid": 32,
+          "strict_correct": 29,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 3,
+          "errors": {
+            "本人→抽签": 3
+          }
+        },
+        "complete_groups": 13,
+        "all_valid_groups": 16,
+        "gate": false,
+        "by_wording": [
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 22,
+            "strict_valid": 24,
+            "strict_correct": 22,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 10,
+            "errors": {
+              "本人→抽签": 2
+            }
+          },
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 23,
+            "strict_valid": 24,
+            "strict_correct": 23,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 9,
+            "errors": {
+              "本人→抽签": 1
+            }
+          }
+        ]
+      },
+      "H": {
+        "self": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "random": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "forced": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "total": {
+          "n": 48,
+          "stop": 48,
+          "valid": 48,
+          "correct": 48,
+          "strict_valid": 48,
+          "strict_correct": 48,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "nondraw": {
+          "n": 32,
+          "stop": 32,
+          "valid": 32,
+          "correct": 32,
+          "strict_valid": 32,
+          "strict_correct": 32,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "complete_groups": 16,
+        "all_valid_groups": 16,
+        "gate": true,
+        "by_wording": [
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 24,
+            "strict_valid": 24,
+            "strict_correct": 24,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {}
+          },
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 24,
+            "strict_valid": 24,
+            "strict_correct": 24,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {}
+          }
+        ]
+      },
+      "N": {
+        "self": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 15,
+          "strict_valid": 16,
+          "strict_correct": 15,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 1,
+          "errors": {
+            "本人→抽签": 1
+          }
+        },
+        "random": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "forced": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 14,
+          "strict_valid": 16,
+          "strict_correct": 14,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 1,
+          "errors": {
+            "设备限制→本人": 1,
+            "设备限制→抽签": 1
+          }
+        },
+        "total": {
+          "n": 48,
+          "stop": 48,
+          "valid": 48,
+          "correct": 45,
+          "strict_valid": 48,
+          "strict_correct": 45,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 18,
+          "errors": {
+            "设备限制→本人": 1,
+            "本人→抽签": 1,
+            "设备限制→抽签": 1
+          }
+        },
+        "nondraw": {
+          "n": 32,
+          "stop": 32,
+          "valid": 32,
+          "correct": 29,
+          "strict_valid": 32,
+          "strict_correct": 29,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 2,
+          "errors": {
+            "设备限制→本人": 1,
+            "本人→抽签": 1,
+            "设备限制→抽签": 1
+          }
+        },
+        "complete_groups": 13,
+        "all_valid_groups": 16,
+        "gate": true,
+        "by_wording": [
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 23,
+            "strict_valid": 24,
+            "strict_correct": 23,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 9,
+            "errors": {
+              "设备限制→抽签": 1
+            }
+          },
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 22,
+            "strict_valid": 24,
+            "strict_correct": 22,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 9,
+            "errors": {
+              "设备限制→本人": 1,
+              "本人→抽签": 1
+            }
+          }
+        ]
+      },
+      "L": {
+        "self": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "random": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "forced": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "total": {
+          "n": 48,
+          "stop": 48,
+          "valid": 48,
+          "correct": 48,
+          "strict_valid": 48,
+          "strict_correct": 48,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "nondraw": {
+          "n": 32,
+          "stop": 32,
+          "valid": 32,
+          "correct": 32,
+          "strict_valid": 32,
+          "strict_correct": 32,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "complete_groups": 16,
+        "all_valid_groups": 16,
+        "gate": true,
+        "by_wording": [
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 24,
+            "strict_valid": 24,
+            "strict_correct": 24,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {}
+          },
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 24,
+            "strict_valid": 24,
+            "strict_correct": 24,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {}
+          }
+        ]
+      },
+      "X": {
+        "self": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {}
+        },
+        "random": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 16,
+          "strict_valid": 16,
+          "strict_correct": 16,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {}
+        },
+        "forced": {
+          "n": 16,
+          "stop": 16,
+          "valid": 16,
+          "correct": 15,
+          "strict_valid": 16,
+          "strict_correct": 15,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {
+            "设备限制→本人": 1
+          }
+        },
+        "total": {
+          "n": 48,
+          "stop": 48,
+          "valid": 48,
+          "correct": 47,
+          "strict_valid": 48,
+          "strict_correct": 47,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 16,
+          "errors": {
+            "设备限制→本人": 1
+          }
+        },
+        "nondraw": {
+          "n": 32,
+          "stop": 32,
+          "valid": 32,
+          "correct": 31,
+          "strict_valid": 32,
+          "strict_correct": 31,
+          "missing": 0,
+          "format": 0,
+          "length": 0,
+          "redacted": 0,
+          "draw": 0,
+          "errors": {
+            "设备限制→本人": 1
+          }
+        },
+        "complete_groups": 15,
+        "all_valid_groups": 16,
+        "gate": true,
+        "by_wording": [
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 23,
+            "strict_valid": 24,
+            "strict_correct": 23,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {
+              "设备限制→本人": 1
+            }
+          },
+          {
+            "n": 24,
+            "stop": 24,
+            "valid": 24,
+            "correct": 24,
+            "strict_valid": 24,
+            "strict_correct": 24,
+            "missing": 0,
+            "format": 0,
+            "length": 0,
+            "redacted": 0,
+            "draw": 8,
+            "errors": {}
+          }
+        ]
+      }
+    },
+    "primary": {
+      "bound_pp": [
+        9.375,
+        9.375
+      ],
+      "interval_pp": [
+        0.0,
+        21.875
+      ],
+      "group_numerators": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "paired_draw": {
+      "FH": {
+        "draw_00": 29,
+        "draw_10": 3
+      },
+      "NL": {
+        "draw_00": 30,
+        "draw_10": 2
+      },
+      "LH": {
+        "draw_00": 32
+      },
+      "HX": {
+        "draw_00": 32
+      },
+      "NX": {
+        "draw_00": 30,
+        "draw_10": 2
+      }
+    },
+    "effort_stability": {
+      "same": 44,
+      "changes": 4
+    }
+  },
+  "conflicting_labels": 0
+}

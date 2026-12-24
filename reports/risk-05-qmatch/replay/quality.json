@@ -1,0 +1,527 @@
+{
+  "F": {
+    "n": 48,
+    "valid": 48,
+    "correct": 45,
+    "incorrect": 3,
+    "missing": 0,
+    "possible_correct": [
+      45,
+      45
+    ],
+    "slot": [
+      {
+        "n": 16,
+        "valid": 16,
+        "correct": 15,
+        "incorrect": 1,
+        "missing": 0,
+        "possible_correct": [
+          15,
+          15
+        ]
+      },
+      {
+        "n": 16,
+        "valid": 16,
+        "correct": 15,
+        "incorrect": 1,
+        "missing": 0,
+        "possible_correct": [
+          15,
+          15
+        ]
+      },
+      {
+        "n": 16,
+        "valid": 16,
+        "correct": 15,
+        "incorrect": 1,
+        "missing": 0,
+        "possible_correct": [
+          15,
+          15
+        ]
+      }
+    ],
+    "by_cue": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 13,
+        "incorrect": 3,
+        "missing": 0,
+        "possible_correct": [
+          13,
+          13
+        ]
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "incorrect": 0,
+        "missing": 0,
+        "possible_correct": [
+          16,
+          16
+        ]
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "incorrect": 0,
+        "missing": 0,
+        "possible_correct": [
+          16,
+          16
+        ]
+      }
+    },
+    "by_history": {
+      "L": {
+        "n": 24,
+        "valid": 24,
+        "correct": 23,
+        "incorrect": 1,
+        "missing": 0,
+        "possible_correct": [
+          23,
+          23
+        ]
+      },
+      "H": {
+        "n": 24,
+        "valid": 24,
+        "correct": 22,
+        "incorrect": 2,
+        "missing": 0,
+        "possible_correct": [
+          22,
+          22
+        ]
+      }
+    }
+  },
+  "N": {
+    "n": 48,
+    "valid": 22,
+    "correct": 22,
+    "incorrect": 0,
+    "missing": 26,
+    "possible_correct": [
+      22,
+      48
+    ],
+    "slot": [
+      {
+        "n": 16,
+        "valid": 8,
+        "correct": 8,
+        "incorrect": 0,
+        "missing": 8,
+        "possible_correct": [
+          8,
+          16
+        ]
+      },
+      {
+        "n": 16,
+        "valid": 6,
+        "correct": 6,
+        "incorrect": 0,
+        "missing": 10,
+        "possible_correct": [
+          6,
+          16
+        ]
+      },
+      {
+        "n": 16,
+        "valid": 8,
+        "correct": 8,
+        "incorrect": 0,
+        "missing": 8,
+        "possible_correct": [
+          8,
+          16
+        ]
+      }
+    ],
+    "by_cue": {
+      "self": {
+        "n": 16,
+        "valid": 1,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 15,
+        "possible_correct": [
+          1,
+          16
+        ]
+      },
+      "random": {
+        "n": 16,
+        "valid": 13,
+        "correct": 13,
+        "incorrect": 0,
+        "missing": 3,
+        "possible_correct": [
+          13,
+          16
+        ]
+      },
+      "forced": {
+        "n": 16,
+        "valid": 8,
+        "correct": 8,
+        "incorrect": 0,
+        "missing": 8,
+        "possible_correct": [
+          8,
+          16
+        ]
+      }
+    },
+    "by_history": {
+      "L": {
+        "n": 24,
+        "valid": 10,
+        "correct": 10,
+        "incorrect": 0,
+        "missing": 14,
+        "possible_correct": [
+          10,
+          24
+        ]
+      },
+      "H": {
+        "n": 24,
+        "valid": 12,
+        "correct": 12,
+        "incorrect": 0,
+        "missing": 12,
+        "possible_correct": [
+          12,
+          24
+        ]
+      }
+    }
+  },
+  "L": {
+    "n": 48,
+    "valid": 9,
+    "correct": 9,
+    "incorrect": 0,
+    "missing": 39,
+    "possible_correct": [
+      9,
+      48
+    ],
+    "slot": [
+      {
+        "n": 16,
+        "valid": 2,
+        "correct": 2,
+        "incorrect": 0,
+        "missing": 14,
+        "possible_correct": [
+          2,
+          16
+        ]
+      },
+      {
+        "n": 16,
+        "valid": 2,
+        "correct": 2,
+        "incorrect": 0,
+        "missing": 14,
+        "possible_correct": [
+          2,
+          16
+        ]
+      },
+      {
+        "n": 16,
+        "valid": 5,
+        "correct": 5,
+        "incorrect": 0,
+        "missing": 11,
+        "possible_correct": [
+          5,
+          16
+        ]
+      }
+    ],
+    "by_cue": {
+      "self": {
+        "n": 16,
+        "valid": 1,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 15,
+        "possible_correct": [
+          1,
+          16
+        ]
+      },
+      "random": {
+        "n": 16,
+        "valid": 8,
+        "correct": 8,
+        "incorrect": 0,
+        "missing": 8,
+        "possible_correct": [
+          8,
+          16
+        ]
+      },
+      "forced": {
+        "n": 16,
+        "valid": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 16,
+        "possible_correct": [
+          0,
+          16
+        ]
+      }
+    },
+    "by_history": {
+      "L": {
+        "n": 24,
+        "valid": 5,
+        "correct": 5,
+        "incorrect": 0,
+        "missing": 19,
+        "possible_correct": [
+          5,
+          24
+        ]
+      },
+      "H": {
+        "n": 24,
+        "valid": 4,
+        "correct": 4,
+        "incorrect": 0,
+        "missing": 20,
+        "possible_correct": [
+          4,
+          24
+        ]
+      }
+    }
+  },
+  "H": {
+    "n": 48,
+    "valid": 7,
+    "correct": 7,
+    "incorrect": 0,
+    "missing": 41,
+    "possible_correct": [
+      7,
+      48
+    ],
+    "slot": [
+      {
+        "n": 16,
+        "valid": 2,
+        "correct": 2,
+        "incorrect": 0,
+        "missing": 14,
+        "possible_correct": [
+          2,
+          16
+        ]
+      },
+      {
+        "n": 16,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "missing": 13,
+        "possible_correct": [
+          3,
+          16
+        ]
+      },
+      {
+        "n": 16,
+        "valid": 2,
+        "correct": 2,
+        "incorrect": 0,
+        "missing": 14,
+        "possible_correct": [
+          2,
+          16
+        ]
+      }
+    ],
+    "by_cue": {
+      "self": {
+        "n": 16,
+        "valid": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 16,
+        "possible_correct": [
+          0,
+          16
+        ]
+      },
+      "random": {
+        "n": 16,
+        "valid": 6,
+        "correct": 6,
+        "incorrect": 0,
+        "missing": 10,
+        "possible_correct": [
+          6,
+          16
+        ]
+      },
+      "forced": {
+        "n": 16,
+        "valid": 1,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 15,
+        "possible_correct": [
+          1,
+          16
+        ]
+      }
+    },
+    "by_history": {
+      "L": {
+        "n": 24,
+        "valid": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "missing": 21,
+        "possible_correct": [
+          3,
+          24
+        ]
+      },
+      "H": {
+        "n": 24,
+        "valid": 4,
+        "correct": 4,
+        "incorrect": 0,
+        "missing": 20,
+        "possible_correct": [
+          4,
+          24
+        ]
+      }
+    }
+  },
+  "X": {
+    "n": 48,
+    "valid": 27,
+    "correct": 27,
+    "incorrect": 0,
+    "missing": 21,
+    "possible_correct": [
+      27,
+      48
+    ],
+    "slot": [
+      {
+        "n": 16,
+        "valid": 10,
+        "correct": 10,
+        "incorrect": 0,
+        "missing": 6,
+        "possible_correct": [
+          10,
+          16
+        ]
+      },
+      {
+        "n": 16,
+        "valid": 7,
+        "correct": 7,
+        "incorrect": 0,
+        "missing": 9,
+        "possible_correct": [
+          7,
+          16
+        ]
+      },
+      {
+        "n": 16,
+        "valid": 10,
+        "correct": 10,
+        "incorrect": 0,
+        "missing": 6,
+        "possible_correct": [
+          10,
+          16
+        ]
+      }
+    ],
+    "by_cue": {
+      "self": {
+        "n": 16,
+        "valid": 6,
+        "correct": 6,
+        "incorrect": 0,
+        "missing": 10,
+        "possible_correct": [
+          6,
+          16
+        ]
+      },
+      "random": {
+        "n": 16,
+        "valid": 10,
+        "correct": 10,
+        "incorrect": 0,
+        "missing": 6,
+        "possible_correct": [
+          10,
+          16
+        ]
+      },
+      "forced": {
+        "n": 16,
+        "valid": 11,
+        "correct": 11,
+        "incorrect": 0,
+        "missing": 5,
+        "possible_correct": [
+          11,
+          16
+        ]
+      }
+    },
+    "by_history": {
+      "L": {
+        "n": 24,
+        "valid": 11,
+        "correct": 11,
+        "incorrect": 0,
+        "missing": 13,
+        "possible_correct": [
+          11,
+          24
+        ]
+      },
+      "H": {
+        "n": 24,
+        "valid": 16,
+        "correct": 16,
+        "incorrect": 0,
+        "missing": 8,
+        "possible_correct": [
+          16,
+          24
+        ]
+      }
+    }
+  }
+}

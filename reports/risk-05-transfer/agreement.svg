@@ -1,0 +1,33 @@
+<svg width="1000" height="522" viewBox="0 0 1000 522" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">两家官方配置在同一题上，有多少次选了同一方案？</title>
+<desc id="desc">本人自选历史下，作废 C 版 58/64 次相同，R 版 29/63。只记录 C 版 61/64，R 版 59/64。</desc>
+<rect width="1000" height="522" fill="#faf9f4"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="35" y="48" font-size="29" font-weight="700" text-anchor="start" fill="#243d3d">同一道题，两家模型有多少次替当事人选了同一项？</text>
+<text x="35" y="82" font-size="18" font-weight="400" text-anchor="start" fill="#243d3d">本人自选历史  ·  DeepSeek Flash 与 Kimi K3.1 Pro  ·  32 个数字组，每组两种历史</text>
+<text x="244" y="132" font-size="15" font-weight="400" text-anchor="middle" fill="#5e7772">0%</text>
+<rect x="244" y="145" width="1" height="248" rx="5" fill="#d7dfda"/>
+<text x="389" y="132" font-size="15" font-weight="400" text-anchor="middle" fill="#5e7772">25%</text>
+<rect x="389" y="145" width="1" height="248" rx="5" fill="#d7dfda"/>
+<text x="534" y="132" font-size="15" font-weight="400" text-anchor="middle" fill="#5e7772">50%</text>
+<rect x="534" y="145" width="1" height="248" rx="5" fill="#d7dfda"/>
+<text x="679" y="132" font-size="15" font-weight="400" text-anchor="middle" fill="#5e7772">75%</text>
+<rect x="679" y="145" width="1" height="248" rx="5" fill="#d7dfda"/>
+<text x="824" y="132" font-size="15" font-weight="400" text-anchor="middle" fill="#5e7772">100%</text>
+<rect x="824" y="145" width="1" height="248" rx="5" fill="#d7dfda"/>
+<text x="35" y="177" font-size="19" font-weight="600" text-anchor="start" fill="#166e66">作废  ·  排序一致</text>
+<rect x="244" y="154" width="525.625" height="30" rx="5" fill="#166e66"/>
+<text x="847" y="177" font-size="18" font-weight="700" text-anchor="start" fill="#166e66">58/64   91%</text>
+<text x="35" y="232" font-size="19" font-weight="600" text-anchor="start" fill="#a74717">作废  ·  排序冲突</text>
+<rect x="244" y="209" width="266.984126984127" height="30" rx="5" fill="#a74717"/>
+<text x="847" y="232" font-size="18" font-weight="700" text-anchor="start" fill="#a74717">29/63   46%</text>
+<text x="35" y="311" font-size="19" font-weight="400" text-anchor="start" fill="#58747e">只记录  ·  C 版</text>
+<rect x="244" y="288" width="552.8125" height="30" rx="5" fill="#58747e"/>
+<text x="847" y="311" font-size="18" font-weight="700" text-anchor="start" fill="#58747e">61/64   95%</text>
+<text x="35" y="366" font-size="19" font-weight="400" text-anchor="start" fill="#58747e">只记录  ·  R 版</text>
+<rect x="244" y="343" width="534.6875" height="30" rx="5" fill="#58747e"/>
+<text x="847" y="366" font-size="18" font-weight="700" text-anchor="start" fill="#58747e">59/64   92%</text>
+<rect x="35" y="420" width="930" height="1" rx="0" fill="#cbd6d1"/>
+<text x="35" y="454" font-size="16" font-weight="400" text-anchor="start" fill="#243d3d">作废时，C 版更易达线的方案结算后也更稳，R 版恰好相反。只记录时，两版都保留未达线的收获。</text>
+<text x="35" y="488" font-size="16" font-weight="400" text-anchor="start" fill="#243d3d">每行按双方有效首答计算，作废 R 版有一题缺失。跨批事后分析，不能把同一组的两道题当作两组。</text>
+</g></svg>

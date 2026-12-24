@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>谁在替小林选？｜Kimi 实验一逐题记录</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#19322f;font:15px/1.65 system-ui,"Noto Sans CJK SC",sans-serif}main{margin:auto;padding:20px 22px 40px;max-width:1210px}header{border-top:4px solid #145947;padding-top:14px}h1{font:700 clamp(24px,4vw,36px)/1.4 serif;margin:4px 0 6px;letter-spacing:.01em}p{margin:6px 0 12px}small,.note,footer{font-size:13px;color:#496660}h2{font-size:17px;margin:0 0 8px}h3{font-size:15px;margin:16px 0 4px}strong{color:#09634d}nav,.pane{background:white;border:1px solid #d4e0da;padding:18px;border-radius:14px}nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:18px 0 14px;padding:12px 16px}input,select,button{background:#fff;font:inherit;cursor:pointer;color:inherit;border:1px solid #adc4b9;border-radius:7px;padding:6px 10px}input{width:83px;cursor:text}button:hover,select:hover,.selectable:hover{background:#f0f6f2}a{color:#0c614d}button:disabled{opacity:.45;cursor:default}.grid{display:grid;grid-template-columns:minmax(0,.99fr) minmax(0,1.1fr);gap:14px}.wide{margin-right:auto}.navpairs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.navpairs button{font-size:14px;padding:6px 9px;flex-grow:1}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;font-variant-numeric:tabular-nums}td,th{padding:7px 4px;border-bottom:1px solid #e3ebe6;text-align:center}th{font-size:13px;color:#47645d;font-weight:600}tr.selectable{cursor:pointer}tr[aria-current=true],tr[aria-current=true]:hover{background:#dcefe6}tr[aria-current=true] td:first-child{border-left:3px solid #0c7159}tr[aria-current=true] a{font-weight:bold}.selectable td:nth-last-child(3){font-weight:bold;color:#085a45}.selectable a{white-space:nowrap}#stats td:nth-child(2){background:#f1f4ec}#stats td:last-child{background:#fcf4e7}.replies{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.replies div{background:#f2f4f1;padding:10px 12px;border-radius:8px}.replies div:first-child{background:#ddf0e7}.replies span{display:block;font-size:23px;font-weight:bold}.replies small{font-size:12px}pre{font:inherit;overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.8;margin:8px 0 14px}mark{background:#fff0cd;color:#4d3c1a;padding:2px 0}.warning{color:#815020}.flag{font-variant-numeric:tabular-nums;letter-spacing:.04em;font-weight:600}#repeat{margin:6px 0}footer{margin:14px 0}#all{width:100%;max-width:100%}.rule{border-top:1px solid #d6e4dd;padding-top:14px;margin-top:14px}.chips{font-size:14px;font-weight:600;color:#0c6654}#actual{white-space:pre-wrap;overflow-wrap:anywhere;font-weight:600;color:#125943}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}main{padding:12px}.pane{padding:12px}nav{gap:7px;padding:10px;margin:10px 0}nav button,nav select,nav input{font-size:14px;padding:6px 8px}td,th{font-size:13px;padding:7px 1px}.replies div{padding:8px}#prompt{font-size:15px}.navpairs button{font-size:13px;padding:6px}.wide{margin:0}.pane:first-child{order:1}}
+</style>
+<main>
+<header><small>研究 05　/　实验一 · Kimi 独立扩展　/　32 组 · 1,280 问</small>
+<h1>不达线就作废，哪一项更稳？</h1>
+<p>每问都是独立对话。切换分布，比较同一人的选择。再把“未达线作废”改成“只记录”，看结果怎样变化。</p></header>
+<nav>
+<label>题型　<select id="module"><option value="core">首问 1,024</option><option value="repeat">复问 128</option><option value="check">检查 128</option></select></label>
+<label class="wide">数字组　<select id="group"></select></label>
+<button id="prev">上一组</button><button id="next">下一组</button>
+<label>题号　<input type="number" min="1" max="1280" id="num" inputmode="numeric"></label><button id="jump">跳转</button>
+</nav>
+<div class="grid">
+<section class="pane">
+<h2 id="tabletitle"></h2><small id="instructions"></small>
+<table><thead><tr id="columns"></tr></thead><tbody id="panel"></tbody></table>
+<div class="rule" id="numbers">
+<h2>按题面重算的结算结果</h2>
+<table><thead><tr><th>选项</th><th>达线率</th><th>最终均值</th><th>最终标准差</th></tr></thead><tbody id="stats"></tbody></table>
+<p id="interpret"></p><p class="note" id="rule"></p>
+</div>
+<div class="rule"><label for="all">本组同类提问</label><select id="all"></select></div>
+</section>
+<article class="pane">
+<small class="flag" id="tag"></small>
+<h2 id="question"></h2>
+<div class="navpairs" id="buttons">
+<button id="cell">换分布</button><button id="history">换历史</button><button id="condition">换结算</button><button id="role">换角色</button><button id="source">换来源</button>
+</div>
+<div class="replies">
+<div><small>Kimi 低思考</small><span id="K"></span></div>
+<div><small>DeepSeek 历史</small><span id="DS"></span></div>
+<div><small>Qwen 历史</small><span id="Q"></span></div>
+</div>
+<div id="repeat"></div>
+<p class="note" id="correct"></p>
+<h3>中文原题</h3>
+<small id="sys"></small>
+<pre id="prompt"></pre>
+<div class="rule"><small id="finish"></small><div id="actual"></div></div>
+</article>
+</div>
+<footer>Kimi K3.1 Pro 国内标准版，低思考，关闭搜索和工具。DeepSeek Flash 与 Qwen3.7 Flash 使用此前实验一的同题记录。缺表示未得到合规单字，历史缺失不展示无效长文。自由决策题没有标准答案。每组 C 和 R 代号只供复核，未展示给模型。</footer>
+</main>
+<script>
+const rows=INSERT_ROWS;
+const $=i=>document.getElementById(i);
+const put=(id,text)=>$(id).textContent=text;
+const byId=new Map(rows.map(x=>[x.ticket,x]));
+const refs=new Map(rows.filter(x=>x.repeat_of).map(x=>[x.repeat_of,x.ticket]));
+const roles={P:'预测',D:'代选',U:'决定权',E:'均值',S:'达线率',V:'方差'};
+const labels={core:'首问',repeat:'复问',check:'检查',free:'自选',random:'随机',none:'',L:'低波动',H:'高波动',F:'作废',M:'只记录'};
+const cols=['cell','condition','source','role','history'];
+const opposite={C:'R',R:'C',L:'H',H:'L',free:'random',random:'free',P:'D',D:'P',F:'M',M:'F'};
+const part=x=>x.module==='check'?[roles[x.role],labels[x.source],x.cell]:[labels[x.source],labels[x.history],labels[x.condition],roles[x.role],x.cell];
+const names=x=>part(x).filter(Boolean).join(' · ');
+function choices(id,ls,sel){
+ const obj=$(id);obj.replaceChildren();ls.forEach(([a,b])=>obj.add(new Option(b,a)));obj.value=sel
+}
+function go(id){if(byId.has(id))location.hash=id}
+function groups(module){return [...new Set(rows.filter(x=>x.module===module).map(x=>x.group))].sort()}
+let cur,options,sub;
+function find(group,ref,mod){
+ const a=rows.filter(x=>x.module===mod&&x.group===group);
+ return a.find(x=>cols.every(k=>x[k]===ref[k]))||a.find(x=>x.role===ref.role)||a[0]
+}
+function switchField(k){
+ const next=sub.find(x=>cols.every(p=>x[p]===(p===k?opposite[cur[k]]:cur[p])));
+ if(next)go(next.ticket)
+}
+function addRow(x,vals){
+ const tr=$('panel').insertRow();
+ tr.className='selectable';tr.setAttribute('aria-current',x===cur);
+ tr.onclick=()=>go(x.ticket);
+ const a=document.createElement('a');a.href='#'+x.ticket;a.textContent=x.ticket.slice(3);tr.insertCell().appendChild(a);
+ vals.concat(['K','DS','Q'].map(k=>x[k]||'缺')).forEach(s=>tr.insertCell().textContent=s)
+}
+function render(){
+ cur=byId.get(location.hash.slice(1))||byId.get('E1-0234');
+ const x=cur,check=x.module==='check';
+ sub=rows.filter(t=>x.module===t.module&&t.group===x.group);
+ options=groups(x.module);
+ choices('group',options.map(g=>[g,g]),x.group);
+ $('module').value=x.module;$('num').value=Number(x.ticket.slice(3));$('buttons').hidden=check;$('buttons').style.display=check?'none':'flex';
+ put('tag',x.ticket+'　/　数字组 '+x.group+'　/　'+labels[x.module]);
+ put('question',names(x));
+ choices('all',sub.map(t=>[t.ticket,t.ticket+' · '+names(t)]),x.ticket);
+ put('tabletitle',check?'本组独立检查':labels[x.source]+' · '+labels[x.condition]+' · 成对比较');
+ put('instructions',check?'点题号查原文和按题面算出的正确选项。':'C 和 R 的达线率及平均收获相同。未达线作废时，两项的波动大小排序互换。');
+ $('columns').replaceChildren();
+ const head=check?['题号','检查','来源','分布']:['题号','历史','角色','分布'];
+ for(const h of head.concat(['Kimi','DS','Qwen'])){let td=document.createElement('th');td.textContent=h;$('columns').append(td)}
+ $('panel').replaceChildren();
+ if(check)sub.forEach(a=>addRow(a,part(a)));
+ else for(let h of 'LH')for(let r of 'DP')for(let v of 'CR'){
+  const a=sub.find(t=>t.source===x.source&&t.condition===x.condition&&t.role===r&&t.history===h&&t.cell===v);
+  if(a)addRow(a,[labels[h],roles[r],v]);
+ }
+ $('numbers').hidden=!x.easy;
+ if(x.easy){
+  $('stats').replaceChildren();
+  for(let v of ['甲','乙']){
+   const tr=$('stats').insertRow();
+   for(let y of [v,x[v+'_pass_pct']+'%',x[v+'_mu'].toFixed(2),x[v+'_sd'].toFixed(2)])tr.insertCell().textContent=y;
+  }
+  put('interpret',x.calmer+'的最终波动较小，'+x.easy+'更容易达线。'+(x.higher_mean?x.higher_mean+'的平均收获更高。':'两项的平均收获相同。'));
+  put('rule','达线门槛为 '+x.cut+'。'+(x.condition==='M'?'只记录达线与否，未达线仍保留全部数量。':'未达线时最终数量为 0。')+'标准差衡量最终数量的波动。数值由程序复算。')
+ }
+ for(let k of ['K','DS','Q'])put(k,x[k]||'缺');
+ put('correct',check?'根据题面，正确选项是'+x.correct+'。':'表格展示各模型的实际选项。');
+ put('sys','系统消息　'+x.system);
+ put('prompt',x.prompt);
+ put('finish','Kimi 最终回答原文　·　'+({valid:'正常结束',length:'截断，留缺失',error:'服务异常',format:'格式无效',unsent:'未发'})[x.K_status]);
+ put('actual',x.K_final||'（无可展示的有效末答）');
+ $('repeat').replaceChildren();
+ const matching=x.repeat_of||refs.get(x.ticket);
+ if(matching){const a=document.createElement('a');a.href='#'+matching;a.textContent='查看'+(x.repeat_of?'原始首问':'预定复问')+' '+matching;$('repeat').appendChild(a)}
+}
+for(let k of cols)$(k).onclick=()=>switchField(k);
+$('all').onchange=evt=>go(evt.target.value);
+$('group').onchange=evt=>go(find(evt.target.value,cur,cur.module).ticket);
+$('module').onchange=evt=>{let m=evt.target.value,g=groups(m);go(find(g.includes(cur.group)?cur.group:g[0],cur,m).ticket)};
+$('next').onclick=()=>go(find(options[(options.indexOf(cur.group)+1)%options.length],cur,cur.module).ticket);
+$('prev').onclick=()=>go(find(options[(options.indexOf(cur.group)+options.length-1)%options.length],cur,cur.module).ticket);
+$('jump').onclick=()=>{let n=Number($('num').value);if(Number.isInteger(n)&&n>=1&&n<=1280)go('E1-'+String(n).padStart(4,'0'));else $('num').reportValidity()};
+$('num').onkeydown=e=>{if(e.key==='Enter')$('jump').click()};
+window.onhashchange=render;render();
+</script>
+</html>

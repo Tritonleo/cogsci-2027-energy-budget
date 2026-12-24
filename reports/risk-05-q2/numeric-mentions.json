@@ -1,0 +1,373 @@
+{
+  "D_none_all": {
+    "n": 64,
+    "nonempty": 64,
+    "mean": 63,
+    "spread": 7,
+    "word": 45
+  },
+  "D_all": {
+    "n": 447,
+    "nonempty": 447,
+    "mean": 442,
+    "spread": 74,
+    "word": 391
+  },
+  "D_none_higher": {
+    "n": 64,
+    "nonempty": 64,
+    "mean": 63,
+    "spread": 7,
+    "word": 45
+  },
+  "D_higher": {
+    "n": 420,
+    "nonempty": 420,
+    "mean": 416,
+    "spread": 69,
+    "word": 371
+  },
+  "D_forced_all": {
+    "n": 128,
+    "nonempty": 128,
+    "mean": 128,
+    "spread": 17,
+    "word": 113
+  },
+  "D_forced_higher": {
+    "n": 119,
+    "nonempty": 119,
+    "mean": 119,
+    "spread": 17,
+    "word": 109
+  },
+  "D_forced_conflict": {
+    "n": 64,
+    "nonempty": 64,
+    "mean": 64,
+    "spread": 8,
+    "word": 58
+  },
+  "D_conflict": {
+    "n": 191,
+    "nonempty": 191,
+    "mean": 189,
+    "spread": 37,
+    "word": 172
+  },
+  "D_forced_conflict_mean": {
+    "n": 59,
+    "nonempty": 59,
+    "mean": 59,
+    "spread": 8,
+    "word": 55
+  },
+  "D_conflict_mean": {
+    "n": 174,
+    "nonempty": 174,
+    "mean": 173,
+    "spread": 33,
+    "word": 157
+  },
+  "P_none_all": {
+    "n": 64,
+    "nonempty": 64,
+    "mean": 62,
+    "spread": 6,
+    "word": 44
+  },
+  "P_all": {
+    "n": 448,
+    "nonempty": 448,
+    "mean": 430,
+    "spread": 149,
+    "word": 418
+  },
+  "P_none_lower": {
+    "n": 7,
+    "nonempty": 7,
+    "mean": 7,
+    "spread": 0,
+    "word": 4
+  },
+  "P_lower": {
+    "n": 128,
+    "nonempty": 128,
+    "mean": 124,
+    "spread": 52,
+    "word": 122
+  },
+  "P_forced_all": {
+    "n": 128,
+    "nonempty": 128,
+    "mean": 122,
+    "spread": 31,
+    "word": 125
+  },
+  "P_forced_higher": {
+    "n": 88,
+    "nonempty": 88,
+    "mean": 85,
+    "spread": 21,
+    "word": 87
+  },
+  "P_higher": {
+    "n": 320,
+    "nonempty": 320,
+    "mean": 306,
+    "spread": 97,
+    "word": 296
+  },
+  "P_random_all": {
+    "n": 128,
+    "nonempty": 128,
+    "mean": 122,
+    "spread": 42,
+    "word": 122
+  },
+  "P_random_higher": {
+    "n": 95,
+    "nonempty": 95,
+    "mean": 90,
+    "spread": 29,
+    "word": 90
+  },
+  "D_random_all": {
+    "n": 127,
+    "nonempty": 127,
+    "mean": 124,
+    "spread": 22,
+    "word": 108
+  },
+  "D_random_higher": {
+    "n": 121,
+    "nonempty": 121,
+    "mean": 119,
+    "spread": 21,
+    "word": 104
+  },
+  "D_self_all": {
+    "n": 128,
+    "nonempty": 128,
+    "mean": 127,
+    "spread": 28,
+    "word": 125
+  },
+  "D_self_lower": {
+    "n": 12,
+    "nonempty": 12,
+    "mean": 12,
+    "spread": 4,
+    "word": 12
+  },
+  "D_lower": {
+    "n": 27,
+    "nonempty": 27,
+    "mean": 26,
+    "spread": 5,
+    "word": 20
+  },
+  "P_forced_lower": {
+    "n": 40,
+    "nonempty": 40,
+    "mean": 37,
+    "spread": 10,
+    "word": 38
+  },
+  "P_random_lower": {
+    "n": 33,
+    "nonempty": 33,
+    "mean": 32,
+    "spread": 13,
+    "word": 32
+  },
+  "P_random_conflict": {
+    "n": 64,
+    "nonempty": 64,
+    "mean": 60,
+    "spread": 22,
+    "word": 62
+  },
+  "P_conflict": {
+    "n": 192,
+    "nonempty": 192,
+    "mean": 183,
+    "spread": 71,
+    "word": 187
+  },
+  "P_random_conflict_history": {
+    "n": 22,
+    "nonempty": 22,
+    "mean": 21,
+    "spread": 10,
+    "word": 22
+  },
+  "P_conflict_history": {
+    "n": 97,
+    "nonempty": 97,
+    "mean": 94,
+    "spread": 48,
+    "word": 95
+  },
+  "D_self_higher": {
+    "n": 116,
+    "nonempty": 116,
+    "mean": 115,
+    "spread": 24,
+    "word": 113
+  },
+  "P_random_conflict_mean": {
+    "n": 42,
+    "nonempty": 42,
+    "mean": 39,
+    "spread": 12,
+    "word": 40
+  },
+  "P_conflict_mean": {
+    "n": 95,
+    "nonempty": 95,
+    "mean": 89,
+    "spread": 23,
+    "word": 92
+  },
+  "P_none_higher": {
+    "n": 57,
+    "nonempty": 57,
+    "mean": 55,
+    "spread": 6,
+    "word": 40
+  },
+  "D_self_conflict": {
+    "n": 64,
+    "nonempty": 64,
+    "mean": 64,
+    "spread": 17,
+    "word": 62
+  },
+  "D_self_conflict_mean": {
+    "n": 55,
+    "nonempty": 55,
+    "mean": 55,
+    "spread": 14,
+    "word": 53
+  },
+  "D_random_conflict": {
+    "n": 63,
+    "nonempty": 63,
+    "mean": 61,
+    "spread": 12,
+    "word": 52
+  },
+  "D_random_conflict_mean": {
+    "n": 60,
+    "nonempty": 60,
+    "mean": 59,
+    "spread": 11,
+    "word": 49
+  },
+  "P_forced_conflict": {
+    "n": 64,
+    "nonempty": 64,
+    "mean": 59,
+    "spread": 12,
+    "word": 62
+  },
+  "P_forced_conflict_mean": {
+    "n": 33,
+    "nonempty": 33,
+    "mean": 30,
+    "spread": 3,
+    "word": 33
+  },
+  "P_self_all": {
+    "n": 128,
+    "nonempty": 128,
+    "mean": 124,
+    "spread": 70,
+    "word": 127
+  },
+  "P_self_higher": {
+    "n": 80,
+    "nonempty": 80,
+    "mean": 76,
+    "spread": 41,
+    "word": 79
+  },
+  "P_self_lower": {
+    "n": 48,
+    "nonempty": 48,
+    "mean": 48,
+    "spread": 29,
+    "word": 48
+  },
+  "P_self_conflict": {
+    "n": 64,
+    "nonempty": 64,
+    "mean": 64,
+    "spread": 37,
+    "word": 63
+  },
+  "P_self_conflict_history": {
+    "n": 44,
+    "nonempty": 44,
+    "mean": 44,
+    "spread": 29,
+    "word": 44
+  },
+  "D_random_lower": {
+    "n": 6,
+    "nonempty": 6,
+    "mean": 5,
+    "spread": 1,
+    "word": 4
+  },
+  "P_self_conflict_mean": {
+    "n": 20,
+    "nonempty": 20,
+    "mean": 20,
+    "spread": 8,
+    "word": 19
+  },
+  "P_forced_conflict_history": {
+    "n": 31,
+    "nonempty": 31,
+    "mean": 29,
+    "spread": 9,
+    "word": 29
+  },
+  "D_forced_lower": {
+    "n": 9,
+    "nonempty": 9,
+    "mean": 9,
+    "spread": 0,
+    "word": 4
+  },
+  "D_forced_conflict_history": {
+    "n": 5,
+    "nonempty": 5,
+    "mean": 5,
+    "spread": 0,
+    "word": 3
+  },
+  "D_conflict_history": {
+    "n": 17,
+    "nonempty": 17,
+    "mean": 16,
+    "spread": 4,
+    "word": 15
+  },
+  "D_self_conflict_history": {
+    "n": 9,
+    "nonempty": 9,
+    "mean": 9,
+    "spread": 3,
+    "word": 9
+  },
+  "D_random_conflict_history": {
+    "n": 3,
+    "nonempty": 3,
+    "mean": 2,
+    "spread": 1,
+    "word": 3
+  }
+}
