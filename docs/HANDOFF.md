@@ -1,5 +1,9 @@
 # 研究 05 交接｜预测一个人会怎么选，替他决定时还会照着选吗？
 
+## 2026-12-24 · Kimi K3.2 Flash 只备题
+
+[未发草案](../experiments/risk-05/kimi-proposal/README.md)与 Qwen 同期试点的 48 道题逐字相同，评分提前区分格式与单列选项。核查时 Kimi 通用平台和 OpenRouter 均无可用的 K3.2 Flash 路由，不擅自换型号，无采集或新增费用。Qwen 独立档案见 rp05-qwen-archive-v1。
+
 ## 2026-12-24 · Qwen 研究暂停
 
 先读[阶段档案](qwen-archive-20261224.md)。本地 archive/risk-05-qwen-20261224 继承 0d21e97，阶段标签 rp05-qwen-archive-v1。六批私有清单共 392 个文件已核对。旧批次全部停止，禁止重启、补发、挪用预算。更换模型时另行核验准确版本、端点、价格和独立费用授权，不替换已有模型数据。

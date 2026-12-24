@@ -1,5 +1,9 @@
 # 进度与决定
 
+## 2026-12-24 · Kimi K3.2 Flash 只备题
+
+[未发草案](../experiments/risk-05/kimi-proposal/README.md)与 Qwen 同期试点的 48 道题逐字相同，评分提前区分格式与单列选项。核查时 Kimi 通用平台和 OpenRouter 均无可用的 K3.2 Flash 路由，不擅自换型号，无采集或新增费用。Qwen 独立档案见 rp05-qwen-archive-v1。
+
 ## 2026-12-24 · Qwen 阶段封存
 
 [六轮阶段索引](qwen-archive-20261224.md)保留原版预登记、负结果、原计分及事后核查。共 2,869 次请求，未发 37 次。参考费用约 18.81 元，含全额预留的保守合计 21.83 元。实验一、二不计入。未发布到 GitHub。
