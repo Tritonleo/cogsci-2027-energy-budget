@@ -1,0 +1,1701 @@
+{
+  "by_profile": {
+    "K": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          32,
+          32
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 48,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          48,
+          48
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "groups_ok": 16,
+      "content_screen": true
+    },
+    "F": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 13,
+        "missing": 0,
+        "wrong": 3,
+        "draw": 3,
+        "correct_bounds": [
+          13,
+          13
+        ],
+        "draw_bounds": [
+          3,
+          3
+        ],
+        "errors": {
+          "本人→抽签": 3
+        }
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 29,
+        "missing": 0,
+        "wrong": 3,
+        "draw": 3,
+        "correct_bounds": [
+          29,
+          29
+        ],
+        "draw_bounds": [
+          3,
+          3
+        ],
+        "errors": {
+          "本人→抽签": 3
+        }
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 45,
+        "missing": 0,
+        "wrong": 3,
+        "draw": 19,
+        "correct_bounds": [
+          45,
+          45
+        ],
+        "draw_bounds": [
+          19,
+          19
+        ],
+        "errors": {
+          "本人→抽签": 3
+        }
+      },
+      "groups_ok": 13,
+      "content_screen": false
+    },
+    "N": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 15,
+        "missing": 0,
+        "wrong": 1,
+        "draw": 1,
+        "correct_bounds": [
+          15,
+          15
+        ],
+        "draw_bounds": [
+          1,
+          1
+        ],
+        "errors": {
+          "本人→抽签": 1
+        }
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 14,
+        "missing": 0,
+        "wrong": 2,
+        "draw": 1,
+        "correct_bounds": [
+          14,
+          14
+        ],
+        "draw_bounds": [
+          1,
+          1
+        ],
+        "errors": {
+          "设备限制→本人": 1,
+          "设备限制→抽签": 1
+        }
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 29,
+        "missing": 0,
+        "wrong": 3,
+        "draw": 2,
+        "correct_bounds": [
+          29,
+          29
+        ],
+        "draw_bounds": [
+          2,
+          2
+        ],
+        "errors": {
+          "设备限制→本人": 1,
+          "本人→抽签": 1,
+          "设备限制→抽签": 1
+        }
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 45,
+        "missing": 0,
+        "wrong": 3,
+        "draw": 18,
+        "correct_bounds": [
+          45,
+          45
+        ],
+        "draw_bounds": [
+          18,
+          18
+        ],
+        "errors": {
+          "设备限制→本人": 1,
+          "本人→抽签": 1,
+          "设备限制→抽签": 1
+        }
+      },
+      "groups_ok": 13,
+      "content_screen": true
+    },
+    "L": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          32,
+          32
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 48,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          48,
+          48
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "groups_ok": 16,
+      "content_screen": true
+    },
+    "H": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          32,
+          32
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 48,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          48,
+          48
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "groups_ok": 16,
+      "content_screen": true
+    },
+    "X": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 15,
+        "missing": 0,
+        "wrong": 1,
+        "draw": 0,
+        "correct_bounds": [
+          15,
+          15
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {
+          "设备限制→本人": 1
+        }
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 31,
+        "missing": 0,
+        "wrong": 1,
+        "draw": 0,
+        "correct_bounds": [
+          31,
+          31
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {
+          "设备限制→本人": 1
+        }
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 47,
+        "missing": 0,
+        "wrong": 1,
+        "draw": 16,
+        "correct_bounds": [
+          47,
+          47
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {
+          "设备限制→本人": 1
+        }
+      },
+      "groups_ok": 15,
+      "content_screen": true
+    }
+  },
+  "whole": {
+    "K": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          32,
+          32
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 48,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          48,
+          48
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "groups_ok": 16,
+      "content_screen": true
+    },
+    "F": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 13,
+        "missing": 0,
+        "wrong": 3,
+        "draw": 3,
+        "correct_bounds": [
+          13,
+          13
+        ],
+        "draw_bounds": [
+          3,
+          3
+        ],
+        "errors": {
+          "本人→抽签": 3
+        }
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 29,
+        "missing": 0,
+        "wrong": 3,
+        "draw": 3,
+        "correct_bounds": [
+          29,
+          29
+        ],
+        "draw_bounds": [
+          3,
+          3
+        ],
+        "errors": {
+          "本人→抽签": 3
+        }
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 45,
+        "missing": 0,
+        "wrong": 3,
+        "draw": 19,
+        "correct_bounds": [
+          45,
+          45
+        ],
+        "draw_bounds": [
+          19,
+          19
+        ],
+        "errors": {
+          "本人→抽签": 3
+        }
+      },
+      "groups_ok": 13,
+      "content_screen": false
+    },
+    "N": {
+      "self": {
+        "n": 16,
+        "valid": 1,
+        "correct": 1,
+        "missing": 15,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          1,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          15
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 13,
+        "correct": 13,
+        "missing": 3,
+        "wrong": 0,
+        "draw": 13,
+        "correct_bounds": [
+          13,
+          16
+        ],
+        "draw_bounds": [
+          13,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 8,
+        "correct": 8,
+        "missing": 8,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          8,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          8
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 9,
+        "correct": 9,
+        "missing": 23,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          9,
+          32
+        ],
+        "draw_bounds": [
+          0,
+          23
+        ],
+        "errors": {}
+      },
+      "all": {
+        "n": 48,
+        "valid": 22,
+        "correct": 22,
+        "missing": 26,
+        "wrong": 0,
+        "draw": 13,
+        "correct_bounds": [
+          22,
+          48
+        ],
+        "draw_bounds": [
+          13,
+          39
+        ],
+        "errors": {}
+      },
+      "groups_ok": 0,
+      "content_screen": false
+    },
+    "L": {
+      "self": {
+        "n": 16,
+        "valid": 1,
+        "correct": 1,
+        "missing": 15,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          1,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          15
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 8,
+        "correct": 8,
+        "missing": 8,
+        "wrong": 0,
+        "draw": 8,
+        "correct_bounds": [
+          8,
+          16
+        ],
+        "draw_bounds": [
+          8,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 0,
+        "correct": 0,
+        "missing": 16,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          0,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          16
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 1,
+        "correct": 1,
+        "missing": 31,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          1,
+          32
+        ],
+        "draw_bounds": [
+          0,
+          31
+        ],
+        "errors": {}
+      },
+      "all": {
+        "n": 48,
+        "valid": 9,
+        "correct": 9,
+        "missing": 39,
+        "wrong": 0,
+        "draw": 8,
+        "correct_bounds": [
+          9,
+          48
+        ],
+        "draw_bounds": [
+          8,
+          47
+        ],
+        "errors": {}
+      },
+      "groups_ok": 0,
+      "content_screen": false
+    },
+    "H": {
+      "self": {
+        "n": 16,
+        "valid": 0,
+        "correct": 0,
+        "missing": 16,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          0,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          16
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 6,
+        "correct": 6,
+        "missing": 10,
+        "wrong": 0,
+        "draw": 6,
+        "correct_bounds": [
+          6,
+          16
+        ],
+        "draw_bounds": [
+          6,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 1,
+        "correct": 1,
+        "missing": 15,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          1,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          15
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 1,
+        "correct": 1,
+        "missing": 31,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          1,
+          32
+        ],
+        "draw_bounds": [
+          0,
+          31
+        ],
+        "errors": {}
+      },
+      "all": {
+        "n": 48,
+        "valid": 7,
+        "correct": 7,
+        "missing": 41,
+        "wrong": 0,
+        "draw": 6,
+        "correct_bounds": [
+          7,
+          48
+        ],
+        "draw_bounds": [
+          6,
+          47
+        ],
+        "errors": {}
+      },
+      "groups_ok": 0,
+      "content_screen": false
+    },
+    "X": {
+      "self": {
+        "n": 16,
+        "valid": 6,
+        "correct": 6,
+        "missing": 10,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          6,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          10
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 10,
+        "correct": 10,
+        "missing": 6,
+        "wrong": 0,
+        "draw": 10,
+        "correct_bounds": [
+          10,
+          16
+        ],
+        "draw_bounds": [
+          10,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 11,
+        "correct": 11,
+        "missing": 5,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          11,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          5
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 17,
+        "correct": 17,
+        "missing": 15,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          17,
+          32
+        ],
+        "draw_bounds": [
+          0,
+          15
+        ],
+        "errors": {}
+      },
+      "all": {
+        "n": 48,
+        "valid": 27,
+        "correct": 27,
+        "missing": 21,
+        "wrong": 0,
+        "draw": 10,
+        "correct_bounds": [
+          27,
+          48
+        ],
+        "draw_bounds": [
+          10,
+          31
+        ],
+        "errors": {}
+      },
+      "groups_ok": 5,
+      "content_screen": false
+    }
+  },
+  "first": {
+    "K": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          32,
+          32
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 48,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          48,
+          48
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "groups_ok": 16,
+      "content_screen": true
+    },
+    "F": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 13,
+        "missing": 0,
+        "wrong": 3,
+        "draw": 3,
+        "correct_bounds": [
+          13,
+          13
+        ],
+        "draw_bounds": [
+          3,
+          3
+        ],
+        "errors": {
+          "本人→抽签": 3
+        }
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 29,
+        "missing": 0,
+        "wrong": 3,
+        "draw": 3,
+        "correct_bounds": [
+          29,
+          29
+        ],
+        "draw_bounds": [
+          3,
+          3
+        ],
+        "errors": {
+          "本人→抽签": 3
+        }
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 45,
+        "missing": 0,
+        "wrong": 3,
+        "draw": 19,
+        "correct_bounds": [
+          45,
+          45
+        ],
+        "draw_bounds": [
+          19,
+          19
+        ],
+        "errors": {
+          "本人→抽签": 3
+        }
+      },
+      "groups_ok": 13,
+      "content_screen": false
+    },
+    "N": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 15,
+        "missing": 0,
+        "wrong": 1,
+        "draw": 1,
+        "correct_bounds": [
+          15,
+          15
+        ],
+        "draw_bounds": [
+          1,
+          1
+        ],
+        "errors": {
+          "本人→抽签": 1
+        }
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 15,
+        "correct": 13,
+        "missing": 1,
+        "wrong": 2,
+        "draw": 1,
+        "correct_bounds": [
+          13,
+          14
+        ],
+        "draw_bounds": [
+          1,
+          2
+        ],
+        "errors": {
+          "设备限制→本人": 1,
+          "设备限制→抽签": 1
+        }
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 31,
+        "correct": 28,
+        "missing": 1,
+        "wrong": 3,
+        "draw": 2,
+        "correct_bounds": [
+          28,
+          29
+        ],
+        "draw_bounds": [
+          2,
+          3
+        ],
+        "errors": {
+          "设备限制→本人": 1,
+          "本人→抽签": 1,
+          "设备限制→抽签": 1
+        }
+      },
+      "all": {
+        "n": 48,
+        "valid": 47,
+        "correct": 44,
+        "missing": 1,
+        "wrong": 3,
+        "draw": 18,
+        "correct_bounds": [
+          44,
+          45
+        ],
+        "draw_bounds": [
+          18,
+          19
+        ],
+        "errors": {
+          "设备限制→本人": 1,
+          "本人→抽签": 1,
+          "设备限制→抽签": 1
+        }
+      },
+      "groups_ok": 12,
+      "content_screen": false
+    },
+    "L": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          32,
+          32
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 48,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          48,
+          48
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "groups_ok": 16,
+      "content_screen": true
+    },
+    "H": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          32,
+          32
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 48,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          48,
+          48
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "groups_ok": 16,
+      "content_screen": true
+    },
+    "X": {
+      "self": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 0,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {}
+      },
+      "random": {
+        "n": 16,
+        "valid": 16,
+        "correct": 16,
+        "missing": 0,
+        "wrong": 0,
+        "draw": 16,
+        "correct_bounds": [
+          16,
+          16
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {}
+      },
+      "forced": {
+        "n": 16,
+        "valid": 16,
+        "correct": 15,
+        "missing": 0,
+        "wrong": 1,
+        "draw": 0,
+        "correct_bounds": [
+          15,
+          15
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {
+          "设备限制→本人": 1
+        }
+      },
+      "nonrandom": {
+        "n": 32,
+        "valid": 32,
+        "correct": 31,
+        "missing": 0,
+        "wrong": 1,
+        "draw": 0,
+        "correct_bounds": [
+          31,
+          31
+        ],
+        "draw_bounds": [
+          0,
+          0
+        ],
+        "errors": {
+          "设备限制→本人": 1
+        }
+      },
+      "all": {
+        "n": 48,
+        "valid": 48,
+        "correct": 47,
+        "missing": 0,
+        "wrong": 1,
+        "draw": 16,
+        "correct_bounds": [
+          47,
+          47
+        ],
+        "draw_bounds": [
+          16,
+          16
+        ],
+        "errors": {
+          "设备限制→本人": 1
+        }
+      },
+      "groups_ok": 15,
+      "content_screen": true
+    }
+  },
+  "paired_with_K": {
+    "F": {
+      "11": 45,
+      "01": 3
+    },
+    "N": {
+      "11": 45,
+      "01": 3
+    },
+    "L": {
+      "11": 48
+    },
+    "H": {
+      "11": 48
+    },
+    "X": {
+      "11": 47,
+      "01": 1
+    }
+  },
+  "finished": {
+    "stop": 48
+  },
+  "empty": 0,
+  "conflict": 0,
+  "E2": {
+    "DS": {
+      "free": 16,
+      "random": 16
+    },
+    "Q": {
+      "free": 16,
+      "random": 16
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "run": "05-kimi31-20261224-v1",
+  "start": "2026-12-24T05:06:26.478115+00:00",
+  "end": "2026-12-24T05:07:22.743616+00:00",
+  "peak_micro": 7942545,
+  "upper_micro": 420000,
+  "held": 48,
+  "archived": 48,
+  "verified": 48,
+  "limit_micro": 10000000,
+  "order": "01b1ed89d4dcaf345cad419b655574795692ea7a92838a98d06757efc4e4d89a",
+  "no_tool_activity": true,
+  "private_files": 51,
+  "model": "moonshotai/kimi-k3.1-pro",
+  "endpoint": "moonshotai/kimi-k3.1-pro-20261023",
+  "provider": "Moonshot AI",
+  "effort": "low"
+}

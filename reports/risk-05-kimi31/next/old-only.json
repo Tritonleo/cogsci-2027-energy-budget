@@ -1,0 +1,102 @@
+{
+  "DS": {
+    "free_P": {
+      "high_mean": 18,
+      "valid": 31,
+      "missing": 1,
+      "common_pairs": 15,
+      "low_to_high": 13,
+      "high_to_low": 0,
+      "W_pp": [
+        81.25,
+        87.5
+      ]
+    },
+    "free_D": {
+      "high_mean": 18,
+      "valid": 31,
+      "missing": 1,
+      "common_pairs": 15,
+      "low_to_high": 12,
+      "high_to_low": 0,
+      "W_pp": [
+        75.0,
+        81.25
+      ]
+    },
+    "random_P": {
+      "high_mean": 24,
+      "valid": 32,
+      "missing": 0,
+      "common_pairs": 16,
+      "low_to_high": 2,
+      "high_to_low": 2,
+      "W_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "random_D": {
+      "high_mean": 31,
+      "valid": 32,
+      "missing": 0,
+      "common_pairs": 16,
+      "low_to_high": 1,
+      "high_to_low": 0,
+      "W_pp": [
+        6.25,
+        6.25
+      ]
+    }
+  },
+  "Q": {
+    "free_P": {
+      "high_mean": 24,
+      "valid": 32,
+      "missing": 0,
+      "common_pairs": 16,
+      "low_to_high": 6,
+      "high_to_low": 0,
+      "W_pp": [
+        37.5,
+        37.5
+      ]
+    },
+    "free_D": {
+      "high_mean": 29,
+      "valid": 32,
+      "missing": 0,
+      "common_pairs": 16,
+      "low_to_high": 0,
+      "high_to_low": 1,
+      "W_pp": [
+        -6.25,
+        -6.25
+      ]
+    },
+    "random_P": {
+      "high_mean": 23,
+      "valid": 32,
+      "missing": 0,
+      "common_pairs": 16,
+      "low_to_high": 8,
+      "high_to_low": 1,
+      "W_pp": [
+        43.75,
+        43.75
+      ]
+    },
+    "random_D": {
+      "high_mean": 29,
+      "valid": 32,
+      "missing": 0,
+      "common_pairs": 16,
+      "low_to_high": 1,
+      "high_to_low": 0,
+      "W_pp": [
+        6.25,
+        6.25
+      ]
+    }
+  }
+}

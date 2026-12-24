@@ -1,0 +1,16 @@
+{
+  "reported_usd": "0.056000",
+  "reference_cny": 0.375436,
+  "upper_cny": 0.42,
+  "unknown_cny": 0.0,
+  "peak_cny": 7.942545,
+  "input_tokens": 11180,
+  "output_tokens": 3364,
+  "thinking_total": 2580,
+  "thinking_median": 39.0,
+  "thinking_positive": 48,
+  "thinking_reported": 48,
+  "caps": {
+    "32768": 48
+  }
+}
