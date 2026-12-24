@@ -1,0 +1,9 @@
+{
+  "items": 288,
+  "stems": 48,
+  "group_bounds": 384,
+  "intervals": 24,
+  "frozen_signal": false,
+  "exact_signal": false,
+  "max_roundoff": 2.220446049250313e-16
+}

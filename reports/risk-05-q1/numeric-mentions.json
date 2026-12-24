@@ -1,0 +1,86 @@
+{
+  "D_all": {
+    "n": 510,
+    "nonempty": 510,
+    "mean": 501,
+    "spread": 91,
+    "word": 465
+  },
+  "D_higher": {
+    "n": 486,
+    "nonempty": 486,
+    "mean": 477,
+    "spread": 85,
+    "word": 441
+  },
+  "P_all": {
+    "n": 508,
+    "nonempty": 508,
+    "mean": 488,
+    "spread": 188,
+    "word": 504
+  },
+  "P_higher": {
+    "n": 323,
+    "nonempty": 323,
+    "mean": 308,
+    "spread": 107,
+    "word": 320
+  },
+  "P_lower": {
+    "n": 185,
+    "nonempty": 185,
+    "mean": 180,
+    "spread": 81,
+    "word": 184
+  },
+  "P_conflict": {
+    "n": 256,
+    "nonempty": 256,
+    "mean": 247,
+    "spread": 102,
+    "word": 254
+  },
+  "P_conflict_history": {
+    "n": 168,
+    "nonempty": 168,
+    "mean": 163,
+    "spread": 77,
+    "word": 168
+  },
+  "P_conflict_mean": {
+    "n": 88,
+    "nonempty": 88,
+    "mean": 84,
+    "spread": 25,
+    "word": 86
+  },
+  "D_conflict": {
+    "n": 255,
+    "nonempty": 255,
+    "mean": 250,
+    "spread": 42,
+    "word": 234
+  },
+  "D_conflict_mean": {
+    "n": 243,
+    "nonempty": 243,
+    "mean": 238,
+    "spread": 36,
+    "word": 222
+  },
+  "D_lower": {
+    "n": 24,
+    "nonempty": 24,
+    "mean": 24,
+    "spread": 6,
+    "word": 24
+  },
+  "D_conflict_history": {
+    "n": 12,
+    "nonempty": 12,
+    "mean": 12,
+    "spread": 6,
+    "word": 12
+  }
+}

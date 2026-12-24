@@ -1,5 +1,25 @@
 # 模型猜到一个人会怎么选，替他做决定时还会照着选吗？
 
+**最新本地结论 · 2026-12-24**　[Kimi 正式实验一](reports/risk-05-ke1/README.md)已结束。只改本人过去的选择，64 对中 52 对从更易达线转向更高平均收获，反向 0 对。调换结算后谁更稳，T1 没有通过。系统分配与本人自选的差别在代选时很大，在预测时小，属事后发现。[全部逐题问答](reports/risk-05-ke1/replay/Kimi-E1.html#E1-0037) · [三配置对比](reports/risk-05-ke1/replay/comparison.svg) · [复算](experiments/risk-05/ke1/README.md)。本地标签 rp05-ke1-report-v1。实验二未启动。以下保留历次记录。
+
+**最新本地进展 · 2026-12-24**　[Kimi 16 组 128 问](reports/risk-05-kroles/README.md)中，自选预测的历史影响为 +56.25 点，代选为 0 点。代选有 8 组改变，4 顺 4 反。事后按完成率看，7 组从更易完成转向另一项，1 组相反。[逐题问答](reports/risk-05-kroles/replay/Kimi.html#E2-0417)和[未执行的正式扩展建议](reports/risk-05-kroles/next.md)。此前“未发”的 128 问为本轮题源，后文保留当时状态。
+
+**最新本地进度 · 2026-12-24**　[Kimi K3.1 Pro 低思考](reports/risk-05-kimi31/README.md)来源判断 48/48，文字规则同样全对。[问答与历史对照](reports/risk-05-kimi31/replay/Kimi.html)分开三选一、实验二二选一和[未发送的代理决策候选题](reports/risk-05-kimi31/next/README.md)。Kimi K3.2 Flash 未运行。
+
+**2026-12-24 · [Qwen 阶段已存档](docs/qwen-archive-20261224.md)**　六轮预实验已归档 2,869 次请求，版本诊断保留 37 个未发位置。新模型另立批次。下文按时间保留历史判断。
+
+**最新本地进展 · 2026-12-24**　[同期来源判断](reports/risk-05-qmatch/README.md)已完成。[240 次实际问答](reports/risk-05-qmatch/replay/Qmatch.html)可切换事前评分与事后核查。3.7 Flash 又有 3/16 次把自主选择答成抽签。4 Max 有 127/192 次未遵守单词格式，不能从原评分判断版本优劣。下一步先分辨明示决定权和历史波动规律，未获其他费用授权。下文保留历史状态。
+
+**本地最新进度 · 2026-12-24**　[Qwen 三个新配置的诊断预实验](reports/risk-05-qversions/README.md)在 53/90 问触发 10 元预算保护，含预留 9.452769 元。没有进行新答案效果比较。[旧版 96 题复核](reports/risk-05-qversions/history.md)表明 3.7 Flash 在指定风险指标时可以随问题改选。Q3B 仍暂停。以下保留旧状态。
+
+**本地最新进度 · 2026-12-24**　[Q3A](reports/risk-05-q3a/README.md) 和 [Q3B 前置检查](reports/risk-05-q3b0/README.md) 均已完成，主实验未运行。可用性 48/48，决定权首问 45/48，自愿记录的来源识别 12/16，未达到九格联合标准。[修订方向](experiments/risk-05/q3b-revision/README.md) 分开登记、执行和结果的不确定性。没有后续付费授权。
+
+**2026-12-23 夜 · Q3A 已完成。** [实测报告](reports/risk-05-q3a/README.md)和[288 次问答](reports/risk-05-q3a/replay/Q3A.html)。原题重测 16/48 改答。去除句号后仍有两格未达到标准，原 Q3B 主实验暂缓。[前置检查草案](experiments/risk-05/q3b-review/README.md)分开问来源、可用性和决定权。下文保留各轮原记录。
+
+**本地最新进度 · 2026-12-23 夜**　[Q2 选择机会对照](reports/risk-05-q2/README.md)与[1,072 题逐题查看](reports/risk-05-q2/replay/Q2.html)已完成。改变自愿、抽签、受限记录，预期本人选择的高波动比例分别移动 62.5、17.2、34.4 个百分点。两项理解题不达标，仅作描述。代选 420/447 次选高均值。[Q3 离线草案](experiments/risk-05/q3-proposal/README.md)先查甲乙编码，再分开本人登记与实际采用。未启动其他付费实验。下文按历史状态保存。
+
+**本地试点进度 · 2026-12-23 晚**　[Q1 实测结果](reports/risk-05-q1/README.md)与[全量问答](reports/risk-05-q1/replay/Q1.html)已完成。四种题面都出现角色差异，旧的特定措辞交互未复现。[Q2](experiments/risk-05/q2-proposal/README.md)只做了离线设计，未发送。下文保留实验二时的研究计划。
+
 CogSci 2027 · 代理风险决策 · 研究 05
 
 **[新会话从这里接手](docs/HANDOFF.md)**　先读两项实验的证据范围和待检验问题。

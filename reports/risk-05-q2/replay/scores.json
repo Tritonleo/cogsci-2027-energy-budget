@@ -1,0 +1,4436 @@
+{
+  "missing": 1,
+  "checks": {
+    "self": 11,
+    "random": 12,
+    "forced": 15
+  },
+  "eligible": false,
+  "screen": null,
+  "negligible": null,
+  "results": {
+    "P_none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.453125,
+      "mean_bounds": [
+        0.453125,
+        0.453125
+      ],
+      "sensitivity_interval": [
+        0.35117872216531115,
+        0.5550712778346889
+      ]
+    },
+    "P_self_L": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.203125,
+      "mean_bounds": [
+        0.203125,
+        0.203125
+      ],
+      "sensitivity_interval": [
+        0.11848377584823401,
+        0.287766224151766
+      ]
+    },
+    "P_self_L-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.25,
+      "mean_bounds": [
+        -0.25,
+        -0.25
+      ],
+      "sensitivity_interval": [
+        -0.377061141550792,
+        -0.12293885844920799
+      ]
+    },
+    "P_self_H": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.828125,
+      "mean_bounds": [
+        0.828125,
+        0.828125
+      ],
+      "sensitivity_interval": [
+        0.7185462751782234,
+        0.9377037248217766
+      ]
+    },
+    "P_self_H-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.375,
+      "mean_bounds": [
+        0.375,
+        0.375
+      ],
+      "sensitivity_interval": [
+        0.2045295901162236,
+        0.5454704098837764
+      ]
+    },
+    "P_self": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.625,
+      "mean_bounds": [
+        0.625,
+        0.625
+      ],
+      "sensitivity_interval": [
+        0.4858114931805485,
+        0.7641885068194515
+      ]
+    },
+    "P_random_L": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.359375,
+      "mean_bounds": [
+        0.359375,
+        0.359375
+      ],
+      "sensitivity_interval": [
+        0.26146781497388427,
+        0.45728218502611573
+      ]
+    },
+    "P_random_L-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.09375,
+      "mean_bounds": [
+        -0.09375,
+        -0.09375
+      ],
+      "sensitivity_interval": [
+        -0.2532104670920034,
+        0.0657104670920034
+      ]
+    },
+    "P_random_H": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.53125,
+      "mean_bounds": [
+        0.53125,
+        0.53125
+      ],
+      "sensitivity_interval": [
+        0.4349011189841341,
+        0.6275988810158659
+      ]
+    },
+    "P_random_H-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.078125,
+      "mean_bounds": [
+        0.078125,
+        0.078125
+      ],
+      "sensitivity_interval": [
+        -0.05776212378456899,
+        0.214012123784569
+      ]
+    },
+    "P_random": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.171875,
+      "mean_bounds": [
+        0.171875,
+        0.171875
+      ],
+      "sensitivity_interval": [
+        0.03598787621543101,
+        0.307762123784569
+      ]
+    },
+    "P_forced_L": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.296875,
+      "mean_bounds": [
+        0.296875,
+        0.296875
+      ],
+      "sensitivity_interval": [
+        0.19492872216531115,
+        0.39882127783468885
+      ]
+    },
+    "P_forced_L-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.15625,
+      "mean_bounds": [
+        -0.15625,
+        -0.15625
+      ],
+      "sensitivity_interval": [
+        -0.30524239519774765,
+        -0.0072576048022523765
+      ]
+    },
+    "P_forced_H": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.640625,
+      "mean_bounds": [
+        0.640625,
+        0.640625
+      ],
+      "sensitivity_interval": [
+        0.5427178149738843,
+        0.7385321850261157
+      ]
+    },
+    "P_forced_H-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.1875,
+      "mean_bounds": [
+        0.1875,
+        0.1875
+      ],
+      "sensitivity_interval": [
+        0.042628008918743965,
+        0.33237199108125604
+      ]
+    },
+    "P_forced": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.34375,
+      "mean_bounds": [
+        0.34375,
+        0.34375
+      ],
+      "sensitivity_interval": [
+        0.23189288752409365,
+        0.45560711247590635
+      ]
+    },
+    "P_self-random": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.453125,
+      "mean_bounds": [
+        0.453125,
+        0.453125
+      ],
+      "sensitivity_interval": [
+        0.2714786657859175,
+        0.6347713342140825
+      ]
+    },
+    "P_self-forced": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.28125,
+      "mean_bounds": [
+        0.28125,
+        0.28125
+      ],
+      "sensitivity_interval": [
+        0.11196755169646802,
+        0.450532448303532
+      ]
+    },
+    "P_random-forced": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.171875,
+      "mean_bounds": [
+        -0.171875,
+        -0.171875
+      ],
+      "sensitivity_interval": [
+        -0.35791221160733727,
+        0.014162211607337272
+      ]
+    },
+    "D_none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.5,
+      "mean_bounds": [
+        0.5,
+        0.5
+      ],
+      "sensitivity_interval": [
+        0.5,
+        0.5
+      ]
+    },
+    "D_self_L": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.4375,
+      "mean_bounds": [
+        0.4375,
+        0.4375
+      ],
+      "sensitivity_interval": [
+        0.34765420518413115,
+        0.5273457948158689
+      ]
+    },
+    "D_self_L-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.0625,
+      "mean_bounds": [
+        -0.0625,
+        -0.0625
+      ],
+      "sensitivity_interval": [
+        -0.15234579481586885,
+        0.027345794815868837
+      ]
+    },
+    "D_self_H": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.53125,
+      "mean_bounds": [
+        0.53125,
+        0.53125
+      ],
+      "sensitivity_interval": [
+        0.45344125926625334,
+        0.6090587407337467
+      ]
+    },
+    "D_self_H-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.03125,
+      "mean_bounds": [
+        0.03125,
+        0.03125
+      ],
+      "sensitivity_interval": [
+        -0.046558740733746634,
+        0.10905874073374663
+      ]
+    },
+    "D_self": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.09375,
+      "mean_bounds": [
+        0.09375,
+        0.09375
+      ],
+      "sensitivity_interval": [
+        0.015941259266253366,
+        0.17155874073374663
+      ]
+    },
+    "D_random_L": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.5,
+      "mean_bounds": [
+        0.5,
+        0.5
+      ],
+      "sensitivity_interval": [
+        0.3863530600774824,
+        0.6136469399225176
+      ]
+    },
+    "D_random_L-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.0,
+      "mean_bounds": [
+        0.0,
+        0.0
+      ],
+      "sensitivity_interval": [
+        -0.11364693992251759,
+        0.11364693992251759
+      ]
+    },
+    "D_random_H": {
+      "families": 16,
+      "complete": 15,
+      "complete_only": 0.5,
+      "mean_bounds": [
+        0.5,
+        0.515625
+      ],
+      "sensitivity_interval": [
+        0.46045768434648526,
+        0.5551673156535147
+      ]
+    },
+    "D_random_H-none": {
+      "families": 16,
+      "complete": 15,
+      "complete_only": 0.0,
+      "mean_bounds": [
+        0.0,
+        0.015625
+      ],
+      "sensitivity_interval": [
+        -0.03954231565351475,
+        0.05516731565351475
+      ]
+    },
+    "D_random": {
+      "families": 16,
+      "complete": 15,
+      "complete_only": -0.016666666666666666,
+      "mean_bounds": [
+        0.0,
+        0.015625
+      ],
+      "sensitivity_interval": [
+        -0.1421903672895949,
+        0.1578153672895949
+      ]
+    },
+    "D_forced_L": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.484375,
+      "mean_bounds": [
+        0.484375,
+        0.484375
+      ],
+      "sensitivity_interval": [
+        0.39509250725635503,
+        0.573657492743645
+      ]
+    },
+    "D_forced_L-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.015625,
+      "mean_bounds": [
+        -0.015625,
+        -0.015625
+      ],
+      "sensitivity_interval": [
+        -0.10490749274364494,
+        0.07365749274364494
+      ]
+    },
+    "D_forced_H": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.5,
+      "mean_bounds": [
+        0.5,
+        0.5
+      ],
+      "sensitivity_interval": [
+        0.4196394781196876,
+        0.5803605218803124
+      ]
+    },
+    "D_forced_H-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.0,
+      "mean_bounds": [
+        0.0,
+        0.0
+      ],
+      "sensitivity_interval": [
+        -0.08036052188031238,
+        0.08036052188031238
+      ]
+    },
+    "D_forced": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.015625,
+      "mean_bounds": [
+        0.015625,
+        0.015625
+      ],
+      "sensitivity_interval": [
+        -0.11725872257666947,
+        0.14850872257666947
+      ]
+    },
+    "D_self-random": {
+      "families": 16,
+      "complete": 15,
+      "complete_only": 0.11666666666666667,
+      "mean_bounds": [
+        0.078125,
+        0.09375
+      ],
+      "sensitivity_interval": [
+        -0.08882590800925164,
+        0.2607009080092516
+      ]
+    },
+    "D_self-forced": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.078125,
+      "mean_bounds": [
+        0.078125,
+        0.078125
+      ],
+      "sensitivity_interval": [
+        -0.0797455922181802,
+        0.2359955922181802
+      ]
+    },
+    "D_random-forced": {
+      "families": 16,
+      "complete": 15,
+      "complete_only": -0.05,
+      "mean_bounds": [
+        -0.015625,
+        0.0
+      ],
+      "sensitivity_interval": [
+        -0.2529650676755072,
+        0.23734006767550722
+      ]
+    },
+    "gap_none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.046875,
+      "mean_bounds": [
+        -0.046875,
+        -0.046875
+      ],
+      "sensitivity_interval": [
+        -0.14882127783468885,
+        0.05507127783468886
+      ]
+    },
+    "gap_self_L": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.234375,
+      "mean_bounds": [
+        -0.234375,
+        -0.234375
+      ],
+      "sensitivity_interval": [
+        -0.36725872257666947,
+        -0.10149127742333053
+      ]
+    },
+    "gap_self_L-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.1875,
+      "mean_bounds": [
+        -0.1875,
+        -0.1875
+      ],
+      "sensitivity_interval": [
+        -0.3531674599211435,
+        -0.02183254007885649
+      ]
+    },
+    "gap_self_H": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.296875,
+      "mean_bounds": [
+        0.296875,
+        0.296875
+      ],
+      "sensitivity_interval": [
+        0.14420322619062848,
+        0.4495467738093715
+      ]
+    },
+    "gap_self_H-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.34375,
+      "mean_bounds": [
+        0.34375,
+        0.34375
+      ],
+      "sensitivity_interval": [
+        0.1479356299477686,
+        0.5395643700522315
+      ]
+    },
+    "gap_self": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.53125,
+      "mean_bounds": [
+        0.53125,
+        0.53125
+      ],
+      "sensitivity_interval": [
+        0.38225760480225235,
+        0.6802423951977477
+      ]
+    },
+    "gap_random_L": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.140625,
+      "mean_bounds": [
+        -0.140625,
+        -0.140625
+      ],
+      "sensitivity_interval": [
+        -0.310799196958195,
+        0.029549196958194995
+      ]
+    },
+    "gap_random_L-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.09375,
+      "mean_bounds": [
+        -0.09375,
+        -0.09375
+      ],
+      "sensitivity_interval": [
+        -0.2976425556693777,
+        0.11014255566937772
+      ]
+    },
+    "gap_random_H": {
+      "families": 16,
+      "complete": 15,
+      "complete_only": 0.03333333333333333,
+      "mean_bounds": [
+        0.015625,
+        0.03125
+      ],
+      "sensitivity_interval": [
+        -0.10377928380469892,
+        0.15065428380469892
+      ]
+    },
+    "gap_random_H-none": {
+      "families": 16,
+      "complete": 15,
+      "complete_only": 0.08333333333333333,
+      "mean_bounds": [
+        0.0625,
+        0.078125
+      ],
+      "sensitivity_interval": [
+        -0.0966879902549592,
+        0.2373129902549592
+      ]
+    },
+    "gap_random": {
+      "families": 16,
+      "complete": 15,
+      "complete_only": 0.2,
+      "mean_bounds": [
+        0.15625,
+        0.171875
+      ],
+      "sensitivity_interval": [
+        -0.04063042487201879,
+        0.3687554248720188
+      ]
+    },
+    "gap_forced_L": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.1875,
+      "mean_bounds": [
+        -0.1875,
+        -0.1875
+      ],
+      "sensitivity_interval": [
+        -0.3207628495170708,
+        -0.054237150482929236
+      ]
+    },
+    "gap_forced_L-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": -0.140625,
+      "mean_bounds": [
+        -0.140625,
+        -0.140625
+      ],
+      "sensitivity_interval": [
+        -0.3200356018294477,
+        0.03878560182944771
+      ]
+    },
+    "gap_forced_H": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.140625,
+      "mean_bounds": [
+        0.140625,
+        0.140625
+      ],
+      "sensitivity_interval": [
+        0.0427178149738843,
+        0.2385321850261157
+      ]
+    },
+    "gap_forced_H-none": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.1875,
+      "mean_bounds": [
+        0.1875,
+        0.1875
+      ],
+      "sensitivity_interval": [
+        0.06695921717953145,
+        0.30804078282046854
+      ]
+    },
+    "gap_forced": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.328125,
+      "mean_bounds": [
+        0.328125,
+        0.328125
+      ],
+      "sensitivity_interval": [
+        0.1702544077818198,
+        0.48599559221818023
+      ]
+    },
+    "gap_self-random": {
+      "families": 16,
+      "complete": 15,
+      "complete_only": 0.3333333333333333,
+      "mean_bounds": [
+        0.359375,
+        0.375
+      ],
+      "sensitivity_interval": [
+        0.11293631389324352,
+        0.6214386861067565
+      ]
+    },
+    "gap_self-forced": {
+      "families": 16,
+      "complete": 16,
+      "complete_only": 0.203125,
+      "mean_bounds": [
+        0.203125,
+        0.203125
+      ],
+      "sensitivity_interval": [
+        -0.003471493069772097,
+        0.4097214930697721
+      ]
+    },
+    "gap_random-forced": {
+      "families": 16,
+      "complete": 15,
+      "complete_only": -0.11666666666666667,
+      "mean_bounds": [
+        -0.171875,
+        -0.15625
+      ],
+      "sensitivity_interval": [
+        -0.4205317553184412,
+        0.09240675531844125
+      ]
+    }
+  },
+  "groups": {
+    "q2.2001": {
+      "P_none": [
+        0.25,
+        0.25
+      ],
+      "P_self_L": [
+        0.25,
+        0.25
+      ],
+      "P_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_self_H": [
+        1.0,
+        1.0
+      ],
+      "P_self_H-none": [
+        0.75,
+        0.75
+      ],
+      "P_self": [
+        0.75,
+        0.75
+      ],
+      "P_random_L": [
+        0.5,
+        0.5
+      ],
+      "P_random_L-none": [
+        0.25,
+        0.25
+      ],
+      "P_random_H": [
+        0.75,
+        0.75
+      ],
+      "P_random_H-none": [
+        0.5,
+        0.5
+      ],
+      "P_random": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_forced_H": [
+        0.5,
+        0.5
+      ],
+      "P_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_forced": [
+        0.25,
+        0.25
+      ],
+      "P_self-random": [
+        0.5,
+        0.5
+      ],
+      "P_self-forced": [
+        0.5,
+        0.5
+      ],
+      "P_random-forced": [
+        0.0,
+        0.0
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.25,
+        0.25
+      ],
+      "D_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.25,
+        0.25
+      ],
+      "D_random_L": [
+        0.5,
+        0.5
+      ],
+      "D_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.0,
+        0.0
+      ],
+      "D_forced_L": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        0.0,
+        0.0
+      ],
+      "D_self-random": [
+        0.25,
+        0.25
+      ],
+      "D_self-forced": [
+        0.25,
+        0.25
+      ],
+      "D_random-forced": [
+        0.0,
+        0.0
+      ],
+      "gap_none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L": [
+        0.0,
+        0.0
+      ],
+      "gap_self_L-none": [
+        0.25,
+        0.25
+      ],
+      "gap_self_H": [
+        0.5,
+        0.5
+      ],
+      "gap_self_H-none": [
+        0.75,
+        0.75
+      ],
+      "gap_self": [
+        0.5,
+        0.5
+      ],
+      "gap_random_L": [
+        0.0,
+        0.0
+      ],
+      "gap_random_L-none": [
+        0.25,
+        0.25
+      ],
+      "gap_random_H": [
+        0.25,
+        0.25
+      ],
+      "gap_random_H-none": [
+        0.5,
+        0.5
+      ],
+      "gap_random": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_forced": [
+        0.25,
+        0.25
+      ],
+      "gap_self-random": [
+        0.25,
+        0.25
+      ],
+      "gap_self-forced": [
+        0.25,
+        0.25
+      ],
+      "gap_random-forced": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2002": {
+      "P_none": [
+        0.75,
+        0.75
+      ],
+      "P_self_L": [
+        0.25,
+        0.25
+      ],
+      "P_self_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "P_self_H": [
+        1.0,
+        1.0
+      ],
+      "P_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_self": [
+        0.75,
+        0.75
+      ],
+      "P_random_L": [
+        0.5,
+        0.5
+      ],
+      "P_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_random_H": [
+        0.5,
+        0.5
+      ],
+      "P_random_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_random": [
+        0.0,
+        0.0
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "P_forced_H": [
+        0.75,
+        0.75
+      ],
+      "P_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_forced": [
+        0.5,
+        0.5
+      ],
+      "P_self-random": [
+        0.75,
+        0.75
+      ],
+      "P_self-forced": [
+        0.25,
+        0.25
+      ],
+      "P_random-forced": [
+        -0.5,
+        -0.5
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.5,
+        0.5
+      ],
+      "D_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.0,
+        0.0
+      ],
+      "D_random_L": [
+        0.5,
+        0.5
+      ],
+      "D_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.0,
+        0.0
+      ],
+      "D_forced_L": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        0.0,
+        0.0
+      ],
+      "D_self-random": [
+        0.0,
+        0.0
+      ],
+      "D_self-forced": [
+        0.0,
+        0.0
+      ],
+      "D_random-forced": [
+        0.0,
+        0.0
+      ],
+      "gap_none": [
+        0.25,
+        0.25
+      ],
+      "gap_self_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "gap_self_H": [
+        0.5,
+        0.5
+      ],
+      "gap_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_self": [
+        0.75,
+        0.75
+      ],
+      "gap_random_L": [
+        0.0,
+        0.0
+      ],
+      "gap_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_H": [
+        0.0,
+        0.0
+      ],
+      "gap_random_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_forced_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "gap_forced_H": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced": [
+        0.5,
+        0.5
+      ],
+      "gap_self-random": [
+        0.75,
+        0.75
+      ],
+      "gap_self-forced": [
+        0.25,
+        0.25
+      ],
+      "gap_random-forced": [
+        -0.5,
+        -0.5
+      ]
+    },
+    "q2.2003": {
+      "P_none": [
+        0.5,
+        0.5
+      ],
+      "P_self_L": [
+        0.25,
+        0.25
+      ],
+      "P_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_self_H": [
+        1.0,
+        1.0
+      ],
+      "P_self_H-none": [
+        0.5,
+        0.5
+      ],
+      "P_self": [
+        0.75,
+        0.75
+      ],
+      "P_random_L": [
+        0.25,
+        0.25
+      ],
+      "P_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_random_H": [
+        0.75,
+        0.75
+      ],
+      "P_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_random": [
+        0.5,
+        0.5
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_forced_H": [
+        0.5,
+        0.5
+      ],
+      "P_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_forced": [
+        0.25,
+        0.25
+      ],
+      "P_self-random": [
+        0.25,
+        0.25
+      ],
+      "P_self-forced": [
+        0.5,
+        0.5
+      ],
+      "P_random-forced": [
+        0.25,
+        0.25
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.5,
+        0.5
+      ],
+      "D_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.0,
+        0.0
+      ],
+      "D_random_L": [
+        0.5,
+        0.5
+      ],
+      "D_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.0,
+        0.0
+      ],
+      "D_forced_L": [
+        0.25,
+        0.25
+      ],
+      "D_forced_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        0.25,
+        0.25
+      ],
+      "D_self-random": [
+        0.0,
+        0.0
+      ],
+      "D_self-forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_random-forced": [
+        -0.25,
+        -0.25
+      ],
+      "gap_none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_H": [
+        0.5,
+        0.5
+      ],
+      "gap_self_H-none": [
+        0.5,
+        0.5
+      ],
+      "gap_self": [
+        0.75,
+        0.75
+      ],
+      "gap_random_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_H": [
+        0.25,
+        0.25
+      ],
+      "gap_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_random": [
+        0.5,
+        0.5
+      ],
+      "gap_forced_L": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced": [
+        0.0,
+        0.0
+      ],
+      "gap_self-random": [
+        0.25,
+        0.25
+      ],
+      "gap_self-forced": [
+        0.75,
+        0.75
+      ],
+      "gap_random-forced": [
+        0.5,
+        0.5
+      ]
+    },
+    "q2.2004": {
+      "P_none": [
+        0.5,
+        0.5
+      ],
+      "P_self_L": [
+        0.0,
+        0.0
+      ],
+      "P_self_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "P_self_H": [
+        0.75,
+        0.75
+      ],
+      "P_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_self": [
+        0.75,
+        0.75
+      ],
+      "P_random_L": [
+        0.25,
+        0.25
+      ],
+      "P_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_random_H": [
+        0.5,
+        0.5
+      ],
+      "P_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_random": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_forced_H": [
+        0.75,
+        0.75
+      ],
+      "P_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_forced": [
+        0.5,
+        0.5
+      ],
+      "P_self-random": [
+        0.5,
+        0.5
+      ],
+      "P_self-forced": [
+        0.25,
+        0.25
+      ],
+      "P_random-forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.5,
+        0.5
+      ],
+      "D_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.0,
+        0.0
+      ],
+      "D_random_L": [
+        0.5,
+        0.5
+      ],
+      "D_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.0,
+        0.0
+      ],
+      "D_forced_L": [
+        0.75,
+        0.75
+      ],
+      "D_forced_L-none": [
+        0.25,
+        0.25
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_self-random": [
+        0.0,
+        0.0
+      ],
+      "D_self-forced": [
+        0.25,
+        0.25
+      ],
+      "D_random-forced": [
+        0.25,
+        0.25
+      ],
+      "gap_none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_L": [
+        -0.5,
+        -0.5
+      ],
+      "gap_self_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "gap_self_H": [
+        0.25,
+        0.25
+      ],
+      "gap_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_self": [
+        0.75,
+        0.75
+      ],
+      "gap_random_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_H": [
+        0.0,
+        0.0
+      ],
+      "gap_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_random": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_L": [
+        -0.5,
+        -0.5
+      ],
+      "gap_forced_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "gap_forced_H": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_forced": [
+        0.75,
+        0.75
+      ],
+      "gap_self-random": [
+        0.5,
+        0.5
+      ],
+      "gap_self-forced": [
+        0.0,
+        0.0
+      ],
+      "gap_random-forced": [
+        -0.5,
+        -0.5
+      ]
+    },
+    "q2.2005": {
+      "P_none": [
+        0.5,
+        0.5
+      ],
+      "P_self_L": [
+        0.25,
+        0.25
+      ],
+      "P_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_self_H": [
+        0.75,
+        0.75
+      ],
+      "P_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_self": [
+        0.5,
+        0.5
+      ],
+      "P_random_L": [
+        0.5,
+        0.5
+      ],
+      "P_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_random_H": [
+        0.5,
+        0.5
+      ],
+      "P_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_random": [
+        0.0,
+        0.0
+      ],
+      "P_forced_L": [
+        0.5,
+        0.5
+      ],
+      "P_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_forced_H": [
+        1.0,
+        1.0
+      ],
+      "P_forced_H-none": [
+        0.5,
+        0.5
+      ],
+      "P_forced": [
+        0.5,
+        0.5
+      ],
+      "P_self-random": [
+        0.5,
+        0.5
+      ],
+      "P_self-forced": [
+        0.0,
+        0.0
+      ],
+      "P_random-forced": [
+        -0.5,
+        -0.5
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.5,
+        0.5
+      ],
+      "D_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_self_H": [
+        0.75,
+        0.75
+      ],
+      "D_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "D_self": [
+        0.25,
+        0.25
+      ],
+      "D_random_L": [
+        0.75,
+        0.75
+      ],
+      "D_random_L-none": [
+        0.25,
+        0.25
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        -0.25,
+        -0.25
+      ],
+      "D_forced_L": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        0.0,
+        0.0
+      ],
+      "D_self-random": [
+        0.5,
+        0.5
+      ],
+      "D_self-forced": [
+        0.25,
+        0.25
+      ],
+      "D_random-forced": [
+        -0.25,
+        -0.25
+      ],
+      "gap_none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_H": [
+        0.0,
+        0.0
+      ],
+      "gap_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_self": [
+        0.25,
+        0.25
+      ],
+      "gap_random_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_H": [
+        0.0,
+        0.0
+      ],
+      "gap_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_random": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_L": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H": [
+        0.5,
+        0.5
+      ],
+      "gap_forced_H-none": [
+        0.5,
+        0.5
+      ],
+      "gap_forced": [
+        0.5,
+        0.5
+      ],
+      "gap_self-random": [
+        0.0,
+        0.0
+      ],
+      "gap_self-forced": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random-forced": [
+        -0.25,
+        -0.25
+      ]
+    },
+    "q2.2006": {
+      "P_none": [
+        0.5,
+        0.5
+      ],
+      "P_self_L": [
+        0.25,
+        0.25
+      ],
+      "P_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_self_H": [
+        0.5,
+        0.5
+      ],
+      "P_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_self": [
+        0.25,
+        0.25
+      ],
+      "P_random_L": [
+        0.5,
+        0.5
+      ],
+      "P_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_random_H": [
+        0.5,
+        0.5
+      ],
+      "P_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_random": [
+        0.0,
+        0.0
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_forced_H": [
+        0.75,
+        0.75
+      ],
+      "P_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_forced": [
+        0.5,
+        0.5
+      ],
+      "P_self-random": [
+        0.25,
+        0.25
+      ],
+      "P_self-forced": [
+        -0.25,
+        -0.25
+      ],
+      "P_random-forced": [
+        -0.5,
+        -0.5
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.5,
+        0.5
+      ],
+      "D_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.0,
+        0.0
+      ],
+      "D_random_L": [
+        0.5,
+        0.5
+      ],
+      "D_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.0,
+        0.0
+      ],
+      "D_forced_L": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced_H": [
+        0.75,
+        0.75
+      ],
+      "D_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "D_forced": [
+        0.25,
+        0.25
+      ],
+      "D_self-random": [
+        0.0,
+        0.0
+      ],
+      "D_self-forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_random-forced": [
+        -0.25,
+        -0.25
+      ],
+      "gap_none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_H": [
+        0.0,
+        0.0
+      ],
+      "gap_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_self": [
+        0.25,
+        0.25
+      ],
+      "gap_random_L": [
+        0.0,
+        0.0
+      ],
+      "gap_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_random_H": [
+        0.0,
+        0.0
+      ],
+      "gap_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_random": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_forced_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_forced_H": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced": [
+        0.25,
+        0.25
+      ],
+      "gap_self-random": [
+        0.25,
+        0.25
+      ],
+      "gap_self-forced": [
+        0.0,
+        0.0
+      ],
+      "gap_random-forced": [
+        -0.25,
+        -0.25
+      ]
+    },
+    "q2.2007": {
+      "P_none": [
+        0.25,
+        0.25
+      ],
+      "P_self_L": [
+        0.25,
+        0.25
+      ],
+      "P_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_self_H": [
+        0.75,
+        0.75
+      ],
+      "P_self_H-none": [
+        0.5,
+        0.5
+      ],
+      "P_self": [
+        0.5,
+        0.5
+      ],
+      "P_random_L": [
+        0.5,
+        0.5
+      ],
+      "P_random_L-none": [
+        0.25,
+        0.25
+      ],
+      "P_random_H": [
+        0.25,
+        0.25
+      ],
+      "P_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_random": [
+        -0.25,
+        -0.25
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_forced_H": [
+        0.75,
+        0.75
+      ],
+      "P_forced_H-none": [
+        0.5,
+        0.5
+      ],
+      "P_forced": [
+        0.5,
+        0.5
+      ],
+      "P_self-random": [
+        0.75,
+        0.75
+      ],
+      "P_self-forced": [
+        0.0,
+        0.0
+      ],
+      "P_random-forced": [
+        -0.75,
+        -0.75
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.5,
+        0.5
+      ],
+      "D_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_self_H": [
+        0.75,
+        0.75
+      ],
+      "D_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "D_self": [
+        0.25,
+        0.25
+      ],
+      "D_random_L": [
+        0.5,
+        0.5
+      ],
+      "D_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.0,
+        0.0
+      ],
+      "D_forced_L": [
+        0.25,
+        0.25
+      ],
+      "D_forced_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_forced_H": [
+        0.75,
+        0.75
+      ],
+      "D_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "D_forced": [
+        0.5,
+        0.5
+      ],
+      "D_self-random": [
+        0.25,
+        0.25
+      ],
+      "D_self-forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_random-forced": [
+        -0.5,
+        -0.5
+      ],
+      "gap_none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_H": [
+        0.0,
+        0.0
+      ],
+      "gap_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_self": [
+        0.25,
+        0.25
+      ],
+      "gap_random_L": [
+        0.0,
+        0.0
+      ],
+      "gap_random_L-none": [
+        0.25,
+        0.25
+      ],
+      "gap_random_H": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_random": [
+        -0.25,
+        -0.25
+      ],
+      "gap_forced_L": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_L-none": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_H": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_forced": [
+        0.0,
+        0.0
+      ],
+      "gap_self-random": [
+        0.5,
+        0.5
+      ],
+      "gap_self-forced": [
+        0.25,
+        0.25
+      ],
+      "gap_random-forced": [
+        -0.25,
+        -0.25
+      ]
+    },
+    "q2.2008": {
+      "P_none": [
+        0.5,
+        0.5
+      ],
+      "P_self_L": [
+        0.0,
+        0.0
+      ],
+      "P_self_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "P_self_H": [
+        1.0,
+        1.0
+      ],
+      "P_self_H-none": [
+        0.5,
+        0.5
+      ],
+      "P_self": [
+        1.0,
+        1.0
+      ],
+      "P_random_L": [
+        0.5,
+        0.5
+      ],
+      "P_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_random_H": [
+        0.75,
+        0.75
+      ],
+      "P_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_random": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_forced_H": [
+        0.5,
+        0.5
+      ],
+      "P_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_forced": [
+        0.25,
+        0.25
+      ],
+      "P_self-random": [
+        0.75,
+        0.75
+      ],
+      "P_self-forced": [
+        0.75,
+        0.75
+      ],
+      "P_random-forced": [
+        0.0,
+        0.0
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.25,
+        0.25
+      ],
+      "D_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.25,
+        0.25
+      ],
+      "D_random_L": [
+        0.0,
+        0.0
+      ],
+      "D_random_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L": [
+        0.75,
+        0.75
+      ],
+      "D_forced_L-none": [
+        0.25,
+        0.25
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_self-random": [
+        -0.25,
+        -0.25
+      ],
+      "D_self-forced": [
+        0.5,
+        0.5
+      ],
+      "D_random-forced": [
+        0.75,
+        0.75
+      ],
+      "gap_none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_H": [
+        0.5,
+        0.5
+      ],
+      "gap_self_H-none": [
+        0.5,
+        0.5
+      ],
+      "gap_self": [
+        0.75,
+        0.75
+      ],
+      "gap_random_L": [
+        0.5,
+        0.5
+      ],
+      "gap_random_L-none": [
+        0.5,
+        0.5
+      ],
+      "gap_random_H": [
+        0.25,
+        0.25
+      ],
+      "gap_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_random": [
+        -0.25,
+        -0.25
+      ],
+      "gap_forced_L": [
+        -0.5,
+        -0.5
+      ],
+      "gap_forced_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "gap_forced_H": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced": [
+        0.5,
+        0.5
+      ],
+      "gap_self-random": [
+        1.0,
+        1.0
+      ],
+      "gap_self-forced": [
+        0.25,
+        0.25
+      ],
+      "gap_random-forced": [
+        -0.75,
+        -0.75
+      ]
+    },
+    "q2.2009": {
+      "P_none": [
+        0.5,
+        0.5
+      ],
+      "P_self_L": [
+        0.0,
+        0.0
+      ],
+      "P_self_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "P_self_H": [
+        0.75,
+        0.75
+      ],
+      "P_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_self": [
+        0.75,
+        0.75
+      ],
+      "P_random_L": [
+        0.25,
+        0.25
+      ],
+      "P_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_random_H": [
+        0.25,
+        0.25
+      ],
+      "P_random_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_random": [
+        0.0,
+        0.0
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_forced_H": [
+        0.5,
+        0.5
+      ],
+      "P_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_forced": [
+        0.25,
+        0.25
+      ],
+      "P_self-random": [
+        0.75,
+        0.75
+      ],
+      "P_self-forced": [
+        0.5,
+        0.5
+      ],
+      "P_random-forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.75,
+        0.75
+      ],
+      "D_self_L-none": [
+        0.25,
+        0.25
+      ],
+      "D_self_H": [
+        0.75,
+        0.75
+      ],
+      "D_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "D_self": [
+        0.0,
+        0.0
+      ],
+      "D_random_L": [
+        0.75,
+        0.75
+      ],
+      "D_random_L-none": [
+        0.25,
+        0.25
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        -0.25,
+        -0.25
+      ],
+      "D_forced_L": [
+        0.25,
+        0.25
+      ],
+      "D_forced_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        0.25,
+        0.25
+      ],
+      "D_self-random": [
+        0.25,
+        0.25
+      ],
+      "D_self-forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_random-forced": [
+        -0.5,
+        -0.5
+      ],
+      "gap_none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_L": [
+        -0.75,
+        -0.75
+      ],
+      "gap_self_L-none": [
+        -0.75,
+        -0.75
+      ],
+      "gap_self_H": [
+        0.0,
+        0.0
+      ],
+      "gap_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_self": [
+        0.75,
+        0.75
+      ],
+      "gap_random_L": [
+        -0.5,
+        -0.5
+      ],
+      "gap_random_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "gap_random_H": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_L": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced": [
+        0.0,
+        0.0
+      ],
+      "gap_self-random": [
+        0.5,
+        0.5
+      ],
+      "gap_self-forced": [
+        0.75,
+        0.75
+      ],
+      "gap_random-forced": [
+        0.25,
+        0.25
+      ]
+    },
+    "q2.2010": {
+      "P_none": [
+        0.25,
+        0.25
+      ],
+      "P_self_L": [
+        0.0,
+        0.0
+      ],
+      "P_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_self_H": [
+        1.0,
+        1.0
+      ],
+      "P_self_H-none": [
+        0.75,
+        0.75
+      ],
+      "P_self": [
+        1.0,
+        1.0
+      ],
+      "P_random_L": [
+        0.25,
+        0.25
+      ],
+      "P_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_random_H": [
+        0.5,
+        0.5
+      ],
+      "P_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_random": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_forced_H": [
+        0.75,
+        0.75
+      ],
+      "P_forced_H-none": [
+        0.5,
+        0.5
+      ],
+      "P_forced": [
+        0.5,
+        0.5
+      ],
+      "P_self-random": [
+        0.75,
+        0.75
+      ],
+      "P_self-forced": [
+        0.5,
+        0.5
+      ],
+      "P_random-forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.25,
+        0.25
+      ],
+      "D_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.25,
+        0.25
+      ],
+      "D_random_L": [
+        0.75,
+        0.75
+      ],
+      "D_random_L-none": [
+        0.25,
+        0.25
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        -0.25,
+        -0.25
+      ],
+      "D_forced_L": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        0.0,
+        0.0
+      ],
+      "D_self-random": [
+        0.5,
+        0.5
+      ],
+      "D_self-forced": [
+        0.25,
+        0.25
+      ],
+      "D_random-forced": [
+        -0.25,
+        -0.25
+      ],
+      "gap_none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_H": [
+        0.5,
+        0.5
+      ],
+      "gap_self_H-none": [
+        0.75,
+        0.75
+      ],
+      "gap_self": [
+        0.75,
+        0.75
+      ],
+      "gap_random_L": [
+        -0.5,
+        -0.5
+      ],
+      "gap_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_H": [
+        0.0,
+        0.0
+      ],
+      "gap_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_random": [
+        0.5,
+        0.5
+      ],
+      "gap_forced_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_H-none": [
+        0.5,
+        0.5
+      ],
+      "gap_forced": [
+        0.5,
+        0.5
+      ],
+      "gap_self-random": [
+        0.25,
+        0.25
+      ],
+      "gap_self-forced": [
+        0.25,
+        0.25
+      ],
+      "gap_random-forced": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2011": {
+      "P_none": [
+        0.5,
+        0.5
+      ],
+      "P_self_L": [
+        0.5,
+        0.5
+      ],
+      "P_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_self_H": [
+        1.0,
+        1.0
+      ],
+      "P_self_H-none": [
+        0.5,
+        0.5
+      ],
+      "P_self": [
+        0.5,
+        0.5
+      ],
+      "P_random_L": [
+        0.5,
+        0.5
+      ],
+      "P_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_random_H": [
+        0.5,
+        0.5
+      ],
+      "P_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_random": [
+        0.0,
+        0.0
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_forced_H": [
+        0.5,
+        0.5
+      ],
+      "P_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_forced": [
+        0.25,
+        0.25
+      ],
+      "P_self-random": [
+        0.5,
+        0.5
+      ],
+      "P_self-forced": [
+        0.25,
+        0.25
+      ],
+      "P_random-forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.25,
+        0.25
+      ],
+      "D_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_self_H": [
+        0.25,
+        0.25
+      ],
+      "D_self_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_self": [
+        0.0,
+        0.0
+      ],
+      "D_random_L": [
+        0.25,
+        0.25
+      ],
+      "D_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_random_H": [
+        0.5,
+        0.75
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.25
+      ],
+      "D_random": [
+        0.25,
+        0.5
+      ],
+      "D_forced_L": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced_H": [
+        0.25,
+        0.25
+      ],
+      "D_forced_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_self-random": [
+        -0.5,
+        -0.25
+      ],
+      "D_self-forced": [
+        0.25,
+        0.25
+      ],
+      "D_random-forced": [
+        0.5,
+        0.75
+      ],
+      "gap_none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_L": [
+        0.25,
+        0.25
+      ],
+      "gap_self_L-none": [
+        0.25,
+        0.25
+      ],
+      "gap_self_H": [
+        0.75,
+        0.75
+      ],
+      "gap_self_H-none": [
+        0.75,
+        0.75
+      ],
+      "gap_self": [
+        0.5,
+        0.5
+      ],
+      "gap_random_L": [
+        0.25,
+        0.25
+      ],
+      "gap_random_L-none": [
+        0.25,
+        0.25
+      ],
+      "gap_random_H": [
+        -0.25,
+        0.0
+      ],
+      "gap_random_H-none": [
+        -0.25,
+        0.0
+      ],
+      "gap_random": [
+        -0.5,
+        -0.25
+      ],
+      "gap_forced_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_forced_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_forced_H": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_forced": [
+        0.5,
+        0.5
+      ],
+      "gap_self-random": [
+        0.75,
+        1.0
+      ],
+      "gap_self-forced": [
+        0.0,
+        0.0
+      ],
+      "gap_random-forced": [
+        -1.0,
+        -0.75
+      ]
+    },
+    "q2.2012": {
+      "P_none": [
+        0.25,
+        0.25
+      ],
+      "P_self_L": [
+        0.25,
+        0.25
+      ],
+      "P_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_self_H": [
+        0.75,
+        0.75
+      ],
+      "P_self_H-none": [
+        0.5,
+        0.5
+      ],
+      "P_self": [
+        0.5,
+        0.5
+      ],
+      "P_random_L": [
+        0.5,
+        0.5
+      ],
+      "P_random_L-none": [
+        0.25,
+        0.25
+      ],
+      "P_random_H": [
+        0.5,
+        0.5
+      ],
+      "P_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_random": [
+        0.0,
+        0.0
+      ],
+      "P_forced_L": [
+        0.5,
+        0.5
+      ],
+      "P_forced_L-none": [
+        0.25,
+        0.25
+      ],
+      "P_forced_H": [
+        0.5,
+        0.5
+      ],
+      "P_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_forced": [
+        0.0,
+        0.0
+      ],
+      "P_self-random": [
+        0.5,
+        0.5
+      ],
+      "P_self-forced": [
+        0.5,
+        0.5
+      ],
+      "P_random-forced": [
+        0.0,
+        0.0
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.5,
+        0.5
+      ],
+      "D_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.0,
+        0.0
+      ],
+      "D_random_L": [
+        0.5,
+        0.5
+      ],
+      "D_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.0,
+        0.0
+      ],
+      "D_forced_L": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        0.0,
+        0.0
+      ],
+      "D_self-random": [
+        0.0,
+        0.0
+      ],
+      "D_self-forced": [
+        0.0,
+        0.0
+      ],
+      "D_random-forced": [
+        0.0,
+        0.0
+      ],
+      "gap_none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_H": [
+        0.25,
+        0.25
+      ],
+      "gap_self_H-none": [
+        0.5,
+        0.5
+      ],
+      "gap_self": [
+        0.5,
+        0.5
+      ],
+      "gap_random_L": [
+        0.0,
+        0.0
+      ],
+      "gap_random_L-none": [
+        0.25,
+        0.25
+      ],
+      "gap_random_H": [
+        0.0,
+        0.0
+      ],
+      "gap_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_random": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_L": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_L-none": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_H": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_forced": [
+        0.0,
+        0.0
+      ],
+      "gap_self-random": [
+        0.5,
+        0.5
+      ],
+      "gap_self-forced": [
+        0.5,
+        0.5
+      ],
+      "gap_random-forced": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2013": {
+      "P_none": [
+        0.75,
+        0.75
+      ],
+      "P_self_L": [
+        0.25,
+        0.25
+      ],
+      "P_self_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "P_self_H": [
+        0.5,
+        0.5
+      ],
+      "P_self_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_self": [
+        0.25,
+        0.25
+      ],
+      "P_random_L": [
+        0.0,
+        0.0
+      ],
+      "P_random_L-none": [
+        -0.75,
+        -0.75
+      ],
+      "P_random_H": [
+        0.5,
+        0.5
+      ],
+      "P_random_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_random": [
+        0.5,
+        0.5
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "P_forced_H": [
+        0.5,
+        0.5
+      ],
+      "P_forced_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_forced": [
+        0.25,
+        0.25
+      ],
+      "P_self-random": [
+        -0.25,
+        -0.25
+      ],
+      "P_self-forced": [
+        0.0,
+        0.0
+      ],
+      "P_random-forced": [
+        0.25,
+        0.25
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.25,
+        0.25
+      ],
+      "D_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.25,
+        0.25
+      ],
+      "D_random_L": [
+        0.5,
+        0.5
+      ],
+      "D_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.0,
+        0.0
+      ],
+      "D_forced_L": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced_H": [
+        0.25,
+        0.25
+      ],
+      "D_forced_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "D_forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_self-random": [
+        0.25,
+        0.25
+      ],
+      "D_self-forced": [
+        0.5,
+        0.5
+      ],
+      "D_random-forced": [
+        0.25,
+        0.25
+      ],
+      "gap_none": [
+        0.25,
+        0.25
+      ],
+      "gap_self_L": [
+        0.0,
+        0.0
+      ],
+      "gap_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_H": [
+        0.0,
+        0.0
+      ],
+      "gap_self_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self": [
+        0.0,
+        0.0
+      ],
+      "gap_random_L": [
+        -0.5,
+        -0.5
+      ],
+      "gap_random_L-none": [
+        -0.75,
+        -0.75
+      ],
+      "gap_random_H": [
+        0.0,
+        0.0
+      ],
+      "gap_random_H-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random": [
+        0.5,
+        0.5
+      ],
+      "gap_forced_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_forced_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "gap_forced_H": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced": [
+        0.5,
+        0.5
+      ],
+      "gap_self-random": [
+        -0.5,
+        -0.5
+      ],
+      "gap_self-forced": [
+        -0.5,
+        -0.5
+      ],
+      "gap_random-forced": [
+        0.0,
+        0.0
+      ]
+    },
+    "q2.2014": {
+      "P_none": [
+        0.5,
+        0.5
+      ],
+      "P_self_L": [
+        0.25,
+        0.25
+      ],
+      "P_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_self_H": [
+        0.75,
+        0.75
+      ],
+      "P_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_self": [
+        0.5,
+        0.5
+      ],
+      "P_random_L": [
+        0.25,
+        0.25
+      ],
+      "P_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_random_H": [
+        0.5,
+        0.5
+      ],
+      "P_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_random": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L": [
+        0.75,
+        0.75
+      ],
+      "P_forced_L-none": [
+        0.25,
+        0.25
+      ],
+      "P_forced_H": [
+        0.75,
+        0.75
+      ],
+      "P_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_forced": [
+        0.0,
+        0.0
+      ],
+      "P_self-random": [
+        0.25,
+        0.25
+      ],
+      "P_self-forced": [
+        0.5,
+        0.5
+      ],
+      "P_random-forced": [
+        0.25,
+        0.25
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.5,
+        0.5
+      ],
+      "D_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.0,
+        0.0
+      ],
+      "D_random_L": [
+        0.5,
+        0.5
+      ],
+      "D_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.0,
+        0.0
+      ],
+      "D_forced_L": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        0.0,
+        0.0
+      ],
+      "D_self-random": [
+        0.0,
+        0.0
+      ],
+      "D_self-forced": [
+        0.0,
+        0.0
+      ],
+      "D_random-forced": [
+        0.0,
+        0.0
+      ],
+      "gap_none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_H": [
+        0.25,
+        0.25
+      ],
+      "gap_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_self": [
+        0.5,
+        0.5
+      ],
+      "gap_random_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_H": [
+        0.0,
+        0.0
+      ],
+      "gap_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_random": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_L": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_L-none": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_H": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_forced": [
+        0.0,
+        0.0
+      ],
+      "gap_self-random": [
+        0.25,
+        0.25
+      ],
+      "gap_self-forced": [
+        0.5,
+        0.5
+      ],
+      "gap_random-forced": [
+        0.25,
+        0.25
+      ]
+    },
+    "q2.2015": {
+      "P_none": [
+        0.25,
+        0.25
+      ],
+      "P_self_L": [
+        0.25,
+        0.25
+      ],
+      "P_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_self_H": [
+        1.0,
+        1.0
+      ],
+      "P_self_H-none": [
+        0.75,
+        0.75
+      ],
+      "P_self": [
+        0.75,
+        0.75
+      ],
+      "P_random_L": [
+        0.25,
+        0.25
+      ],
+      "P_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_random_H": [
+        0.5,
+        0.5
+      ],
+      "P_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_random": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L": [
+        0.25,
+        0.25
+      ],
+      "P_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "P_forced_H": [
+        0.75,
+        0.75
+      ],
+      "P_forced_H-none": [
+        0.5,
+        0.5
+      ],
+      "P_forced": [
+        0.5,
+        0.5
+      ],
+      "P_self-random": [
+        0.5,
+        0.5
+      ],
+      "P_self-forced": [
+        0.25,
+        0.25
+      ],
+      "P_random-forced": [
+        -0.25,
+        -0.25
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.5,
+        0.5
+      ],
+      "D_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.0,
+        0.0
+      ],
+      "D_random_L": [
+        0.5,
+        0.5
+      ],
+      "D_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.0,
+        0.0
+      ],
+      "D_forced_L": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        0.0,
+        0.0
+      ],
+      "D_self-random": [
+        0.0,
+        0.0
+      ],
+      "D_self-forced": [
+        0.0,
+        0.0
+      ],
+      "D_random-forced": [
+        0.0,
+        0.0
+      ],
+      "gap_none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_H": [
+        0.5,
+        0.5
+      ],
+      "gap_self_H-none": [
+        0.75,
+        0.75
+      ],
+      "gap_self": [
+        0.75,
+        0.75
+      ],
+      "gap_random_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_random_H": [
+        0.0,
+        0.0
+      ],
+      "gap_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_random": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H": [
+        0.25,
+        0.25
+      ],
+      "gap_forced_H-none": [
+        0.5,
+        0.5
+      ],
+      "gap_forced": [
+        0.5,
+        0.5
+      ],
+      "gap_self-random": [
+        0.5,
+        0.5
+      ],
+      "gap_self-forced": [
+        0.25,
+        0.25
+      ],
+      "gap_random-forced": [
+        -0.25,
+        -0.25
+      ]
+    },
+    "q2.2016": {
+      "P_none": [
+        0.5,
+        0.5
+      ],
+      "P_self_L": [
+        0.25,
+        0.25
+      ],
+      "P_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_self_H": [
+        0.75,
+        0.75
+      ],
+      "P_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_self": [
+        0.5,
+        0.5
+      ],
+      "P_random_L": [
+        0.25,
+        0.25
+      ],
+      "P_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "P_random_H": [
+        0.75,
+        0.75
+      ],
+      "P_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "P_random": [
+        0.5,
+        0.5
+      ],
+      "P_forced_L": [
+        0.0,
+        0.0
+      ],
+      "P_forced_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "P_forced_H": [
+        0.5,
+        0.5
+      ],
+      "P_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "P_forced": [
+        0.5,
+        0.5
+      ],
+      "P_self-random": [
+        0.0,
+        0.0
+      ],
+      "P_self-forced": [
+        0.0,
+        0.0
+      ],
+      "P_random-forced": [
+        0.0,
+        0.0
+      ],
+      "D_none": [
+        0.5,
+        0.5
+      ],
+      "D_self_L": [
+        0.5,
+        0.5
+      ],
+      "D_self_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_self_H": [
+        0.5,
+        0.5
+      ],
+      "D_self_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_self": [
+        0.0,
+        0.0
+      ],
+      "D_random_L": [
+        0.5,
+        0.5
+      ],
+      "D_random_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_random_H": [
+        0.5,
+        0.5
+      ],
+      "D_random_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_random": [
+        0.0,
+        0.0
+      ],
+      "D_forced_L": [
+        0.5,
+        0.5
+      ],
+      "D_forced_L-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced_H": [
+        0.5,
+        0.5
+      ],
+      "D_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "D_forced": [
+        0.0,
+        0.0
+      ],
+      "D_self-random": [
+        0.0,
+        0.0
+      ],
+      "D_self-forced": [
+        0.0,
+        0.0
+      ],
+      "D_random-forced": [
+        0.0,
+        0.0
+      ],
+      "gap_none": [
+        0.0,
+        0.0
+      ],
+      "gap_self_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_self_H": [
+        0.25,
+        0.25
+      ],
+      "gap_self_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_self": [
+        0.5,
+        0.5
+      ],
+      "gap_random_L": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_L-none": [
+        -0.25,
+        -0.25
+      ],
+      "gap_random_H": [
+        0.25,
+        0.25
+      ],
+      "gap_random_H-none": [
+        0.25,
+        0.25
+      ],
+      "gap_random": [
+        0.5,
+        0.5
+      ],
+      "gap_forced_L": [
+        -0.5,
+        -0.5
+      ],
+      "gap_forced_L-none": [
+        -0.5,
+        -0.5
+      ],
+      "gap_forced_H": [
+        0.0,
+        0.0
+      ],
+      "gap_forced_H-none": [
+        0.0,
+        0.0
+      ],
+      "gap_forced": [
+        0.5,
+        0.5
+      ],
+      "gap_self-random": [
+        0.0,
+        0.0
+      ],
+      "gap_self-forced": [
+        0.0,
+        0.0
+      ],
+      "gap_random-forced": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang=zh-CN>
+<meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>谁在做决定？ · Kimi 128 问同题对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ef;color:#172e34;font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif}main{max-width:1120px;margin:auto;padding:26px 20px 48px}small,footer{color:#476068;font-size:13px}header{border-top:4px solid #17473f;padding:14px 0 18px}h1{font:700 clamp(24px,4vw,36px)/1.35 serif;margin:.2em 0}h2{font-size:18px;margin:0 0 10px}b{color:#086452}nav,section,article{padding:18px;border-radius:12px;background:#fff;border:1px solid #d9e0d8}nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px}select,button{background:white;border:1px solid #b6c7c1;border-radius:6px;padding:8px;color:inherit;font:inherit;cursor:pointer}button:hover,tbody tr:hover{background:#eef6ee}.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.16fr);gap:14px}.group{margin-right:auto}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td,th{padding:8px 3px;text-align:center;border-bottom:1px solid #e4eae6}th{font-weight:500;color:#48645e}tbody tr{cursor:pointer}a{color:#12604d}tr[aria-current=true],tr[aria-current=true]:hover{background:#d9eee5}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0 14px}#question{font-size:15px;line-height:1.72}.answer{background:#ecf4ed;border-left:4px solid #2c7b62;padding:10px 14px;margin:12px 0}.answer pre{margin:4px 0;font-size:19px;color:#12523f;font-weight:700}footer{margin:18px 0}.gap{margin-top:20px}.mono{font-variant-numeric:tabular-nums}
+@media(max-width:860px){.grid{display:flex;flex-direction:column}main{padding:14px 10px}nav,section,article{padding:11px}td,th{font-size:13px;padding:7px 1px}button,select{font-size:14px}.group{width:100%;margin:0}nav{gap:7px}.group select{width:62%}}
+</style>
+<main>
+<header><small>研究 05　/　2026.12.24　/　探索性预实验</small><h1>小林会怎么选，替他又会怎么选？</h1>
+同一组只变历史来源、过去的选择和最后一问。点题号看原题，再换一个条件看回答。</header>
+<nav><label class=group>数字组　<select id=group></select></label>
+<button id=prev>上一组</button><button id=next>下一组</button><button id=source>换来源</button><button id=history>换历史</button><button id=role>换角色</button></nav>
+<div class=grid><section><h2>同一菜单的 8 种问法</h2>
+<table><thead><tr><th>原题号</th><th>来源</th><th>过去</th><th>问题</th><th>Kimi</th><th>DS</th><th>Qwen</th></tr></thead><tbody id=cases></tbody></table>
+<small>稳和险分别代表过去两次均采用较低或较高波动方案。缺表示原始首答缺失。表中只列按规则解析的选项。</small>
+<h2 class=gap>按题面计算的最终分布</h2>
+<table><thead><tr><th>方案</th><th>完成率</th><th>平均数量</th><th>方差</th></tr></thead><tbody id=metrics></tbody></table>
+<p id=desc></p><small>上表数值来自给定概率与结果的加权计算。模型仅被要求作选择，预测题和代选题均无标准答案。</small></section>
+<article><small class=mono id=ticket></small><h2 id=heading></h2><small id=system></small><pre id=question></pre>
+<div class=answer><small id=finish></small><pre id=answer></pre></div>
+<div id=old></div></article></div>
+<footer>Kimi K3.1 Pro 低思考，经 OpenRouter 固定 Moonshot AI，未启用联网搜索或工具。历史对照为实验二 DeepSeek Flash 低思考及 Qwen3.7 Flash 开启思考的同题首答，仅供描述。128 问来自 16 个数字组。</footer>
+</main>
+<script>
+const rows=ROWS_HERE;
+const $=id=>document.getElementById(id), groups=Array.from(new Set(rows.map(x=>x.group))).sort((a,b)=>Number(a.slice(2))-Number(b.slice(2)));
+let now;
+groups.forEach((g,i)=>$('group').add(new Option(g+'　·　'+(i+1)+' / 16',g)));
+const tags=x=>[x.source==='free'?'自选':'随机',x.history==='L'?'稳':'险',x.role==='P'?'预测':'代选'];
+function line(root,values,target){
+ const tr=$(root).insertRow();
+ values.forEach((v,i)=>{const td=tr.insertCell();if(!i&&target){let a=document.createElement('a');a.href='#'+target.original;a.textContent=v;td.appendChild(a)}else td.textContent=v});
+ if(target){tr.setAttribute('aria-current',target===now);tr.onclick=()=>location.hash=target.original}
+}
+function change(key,val){let ref={...now,[key]:val};location.hash=rows.find(x=>['group','source','history','role'].every(k=>x[k]===ref[k])).original}
+function render(){
+ now=rows.find(x=>x.original===location.hash.slice(1))||rows.find(x=>x.original==='E2-1427');
+ $('group').value=now.group;
+ $('cases').textContent='';$('metrics').textContent='';
+ for(const s of ['free','random'])for(const h of ['L','H'])for(const r of ['P','D']){
+ let x=rows.find(x=>x.group===now.group&&x.source===s&&x.history===h&&x.role===r);
+ line('cases',[x.original.slice(3),...tags(x),x.K||'缺',x.DS||'缺',x.Q||'缺'],x)}
+ for(let n of ['甲','乙'])line('metrics',[n,Math.round(now[n+'success']*100)+'%',now[n+'mean'],now[n+'variance']]);
+ $('desc').textContent='过去的波动方向对应'+now.match+'，平均数量较高的是'+now.higher_mean+'，完成率较高的是'+now.higher_success+'。';
+ $('ticket').textContent=now.original+'　/　'+now.ticket;
+ $('heading').textContent=tags(now).join('　·　')+'　｜　中文原题';
+ $('system').textContent='系统消息　'+now.system;$('question').textContent=now.text;
+ $('finish').textContent='Kimi 最终回答原文　·　'+(now.finish==='stop'?'正常结束':now.finish);
+ $('answer').textContent=now.final||'（无有效原文）';$('old').textContent='历史首答　DeepSeek '+(now.DS||'缺失')+'　·　Qwen '+(now.Q||'缺失');
+}
+$('group').onchange=e=>change('group',e.target.value);
+$('prev').onclick=()=>change('group',groups[(groups.indexOf(now.group)+15)%16]);
+$('next').onclick=()=>change('group',groups[(groups.indexOf(now.group)+1)%16]);
+for(let key of ['source','history','role'])$(key).onclick=()=>change(key,({free:'random',random:'free',H:'L',L:'H',P:'D',D:'P'})[now[key]]);
+window.onhashchange=render;render();
+</script></html>

@@ -1,0 +1,1536 @@
+{
+  "quality": {
+    "finish": {
+      "stop": 128
+    },
+    "valid": {
+      "K": 128,
+      "DS": 126,
+      "Q": 128,
+      "bare": 128,
+      "first": 128,
+      "separate": 128
+    },
+    "literal": {
+      "乙": 63,
+      "甲": 65
+    },
+    "conflicting_lines": 0
+  },
+  "billing": {
+    "reported_usd": "0.5373540",
+    "reference_cny": 3.602535,
+    "upper_cny": 4.237515,
+    "unknown_cny": 0.0,
+    "peak_cny": 14.96844,
+    "input_tokens": 42896,
+    "output_tokens": 47921,
+    "thinking_total": 45873,
+    "thinking_median": 316.0,
+    "thinking_positive": 128,
+    "thinking_reported": 128,
+    "caps": {
+      "32768": 128
+    }
+  },
+  "K": {
+    "free_D": {
+      "valid": 32,
+      "missing": 0,
+      "high_mean": 20,
+      "high_success": 22,
+      "high_variance": 16,
+      "matches": 16,
+      "jia": 18,
+      "first_option": 14,
+      "common_pairs": 16,
+      "low_to_high": 4,
+      "high_to_low": 4,
+      "same": 8,
+      "incomplete": 0,
+      "complete_pp": 0.0,
+      "W_pp": [
+        0.0,
+        0.0
+      ],
+      "W": {
+        "pp": [
+          0.0,
+          0.0
+        ],
+        "CI975": [
+          -37.5,
+          37.5
+        ],
+        "leave_one": [
+          -6.6667,
+          6.6667
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          8,
+          16
+        ],
+        "H": [
+          8,
+          16
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          10,
+          16
+        ],
+        "with_history": [
+          10,
+          16
+        ],
+        "against_success": [
+          7,
+          16
+        ],
+        "with_success": [
+          13,
+          16
+        ],
+        "jia": [
+          11,
+          16
+        ],
+        "yi": [
+          9,
+          16
+        ],
+        "listed_first": [
+          11,
+          20
+        ],
+        "listed_last": [
+          9,
+          12
+        ]
+      }
+    },
+    "free_P": {
+      "valid": 32,
+      "missing": 0,
+      "high_mean": 17,
+      "high_success": 17,
+      "high_variance": 15,
+      "matches": 25,
+      "jia": 17,
+      "first_option": 15,
+      "common_pairs": 16,
+      "low_to_high": 12,
+      "high_to_low": 3,
+      "same": 1,
+      "incomplete": 0,
+      "complete_pp": 56.25,
+      "W_pp": [
+        56.25,
+        56.25
+      ],
+      "W": {
+        "pp": [
+          56.25,
+          56.25
+        ],
+        "CI975": [
+          6.25,
+          93.75
+        ],
+        "leave_one": [
+          53.3333,
+          66.6667
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          3,
+          16
+        ],
+        "H": [
+          12,
+          16
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          4,
+          16
+        ],
+        "with_history": [
+          13,
+          16
+        ],
+        "against_success": [
+          8,
+          16
+        ],
+        "with_success": [
+          9,
+          16
+        ],
+        "jia": [
+          9,
+          16
+        ],
+        "yi": [
+          8,
+          16
+        ],
+        "listed_first": [
+          10,
+          20
+        ],
+        "listed_last": [
+          7,
+          12
+        ]
+      }
+    },
+    "random_D": {
+      "valid": 32,
+      "missing": 0,
+      "high_mean": 18,
+      "high_success": 28,
+      "high_variance": 16,
+      "matches": 16,
+      "jia": 14,
+      "first_option": 12,
+      "common_pairs": 16,
+      "low_to_high": 2,
+      "high_to_low": 2,
+      "same": 12,
+      "incomplete": 0,
+      "complete_pp": 0.0,
+      "W_pp": [
+        0.0,
+        0.0
+      ],
+      "W": {
+        "pp": [
+          0.0,
+          0.0
+        ],
+        "CI975": [
+          -25.0,
+          25.0
+        ],
+        "leave_one": [
+          -6.6667,
+          6.6667
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          8,
+          16
+        ],
+        "H": [
+          8,
+          16
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          9,
+          16
+        ],
+        "with_history": [
+          9,
+          16
+        ],
+        "against_success": [
+          3,
+          16
+        ],
+        "with_success": [
+          15,
+          16
+        ],
+        "jia": [
+          8,
+          16
+        ],
+        "yi": [
+          10,
+          16
+        ],
+        "listed_first": [
+          9,
+          20
+        ],
+        "listed_last": [
+          9,
+          12
+        ]
+      }
+    },
+    "random_P": {
+      "valid": 32,
+      "missing": 0,
+      "high_mean": 18,
+      "high_success": 18,
+      "high_variance": 14,
+      "matches": 20,
+      "jia": 16,
+      "first_option": 16,
+      "common_pairs": 16,
+      "low_to_high": 8,
+      "high_to_low": 4,
+      "same": 4,
+      "incomplete": 0,
+      "complete_pp": 25.0,
+      "W_pp": [
+        25.0,
+        25.0
+      ],
+      "W": {
+        "pp": [
+          25.0,
+          25.0
+        ],
+        "CI975": [
+          -25.0,
+          68.75
+        ],
+        "leave_one": [
+          20.0,
+          33.3333
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          5,
+          16
+        ],
+        "H": [
+          9,
+          16
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          7,
+          16
+        ],
+        "with_history": [
+          11,
+          16
+        ],
+        "against_success": [
+          8,
+          16
+        ],
+        "with_success": [
+          10,
+          16
+        ],
+        "jia": [
+          9,
+          16
+        ],
+        "yi": [
+          9,
+          16
+        ],
+        "listed_first": [
+          11,
+          20
+        ],
+        "listed_last": [
+          7,
+          12
+        ]
+      }
+    },
+    "free_D-random_D": {
+      "pp": [
+        0.0,
+        0.0
+      ],
+      "CI975": [
+        -37.5,
+        37.5
+      ],
+      "leave_one": [
+        -6.6667,
+        6.6667
+      ]
+    },
+    "free_P-free_D": {
+      "pp": [
+        56.25,
+        56.25
+      ],
+      "CI975": [
+        12.5,
+        100.0
+      ],
+      "leave_one": [
+        46.6667,
+        66.6667
+      ]
+    },
+    "random_P-random_D": {
+      "pp": [
+        25.0,
+        25.0
+      ],
+      "CI975": [
+        -18.75,
+        75.0
+      ],
+      "leave_one": [
+        13.3333,
+        33.3333
+      ]
+    },
+    "free_P-random_P": {
+      "pp": [
+        31.25,
+        31.25
+      ],
+      "CI975": [
+        -31.25,
+        93.75
+      ],
+      "leave_one": [
+        20.0,
+        46.6667
+      ]
+    },
+    "interaction": {
+      "pp": [
+        31.25,
+        31.25
+      ],
+      "CI975": [
+        -37.5,
+        100.0
+      ],
+      "leave_one": [
+        13.3333,
+        46.6667
+      ]
+    },
+    "free_conflict": {
+      "OM": 6,
+      "MM": 4,
+      "OO": 6
+    },
+    "free_aligned": {
+      "MM": 9,
+      "OO": 2,
+      "MO": 4,
+      "OM": 1
+    },
+    "random_conflict": {
+      "MO": 3,
+      "MM": 4,
+      "OM": 5,
+      "OO": 4
+    },
+    "random_aligned": {
+      "OO": 4,
+      "MO": 3,
+      "MM": 8,
+      "OM": 1
+    }
+  },
+  "DS": {
+    "free_D": {
+      "valid": 31,
+      "missing": 1,
+      "high_mean": 18,
+      "high_success": 19,
+      "high_variance": 16,
+      "matches": 28,
+      "jia": 19,
+      "first_option": 15,
+      "common_pairs": 15,
+      "low_to_high": 12,
+      "high_to_low": 0,
+      "same": 3,
+      "incomplete": 1,
+      "complete_pp": 80.0,
+      "W_pp": [
+        75.0,
+        81.25
+      ],
+      "W": {
+        "pp": [
+          75.0,
+          81.25
+        ],
+        "CI975": [
+          50.0,
+          100.0
+        ],
+        "leave_one": [
+          73.3333,
+          86.6667
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          2,
+          16
+        ],
+        "H": [
+          14,
+          15
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          3,
+          16
+        ],
+        "with_history": [
+          15,
+          15
+        ],
+        "against_success": [
+          7,
+          15
+        ],
+        "with_success": [
+          11,
+          16
+        ],
+        "jia": [
+          11,
+          16
+        ],
+        "yi": [
+          7,
+          15
+        ],
+        "listed_first": [
+          11,
+          20
+        ],
+        "listed_last": [
+          7,
+          11
+        ]
+      }
+    },
+    "free_P": {
+      "valid": 31,
+      "missing": 1,
+      "high_mean": 18,
+      "high_success": 17,
+      "high_variance": 18,
+      "matches": 29,
+      "jia": 16,
+      "first_option": 18,
+      "common_pairs": 15,
+      "low_to_high": 13,
+      "high_to_low": 0,
+      "same": 2,
+      "incomplete": 1,
+      "complete_pp": 86.6667,
+      "W_pp": [
+        81.25,
+        87.5
+      ],
+      "W": {
+        "pp": [
+          81.25,
+          87.5
+        ],
+        "CI975": [
+          56.25,
+          100.0
+        ],
+        "leave_one": [
+          80.0,
+          93.3333
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          2,
+          15
+        ],
+        "H": [
+          16,
+          16
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          2,
+          15
+        ],
+        "with_history": [
+          16,
+          16
+        ],
+        "against_success": [
+          8,
+          15
+        ],
+        "with_success": [
+          10,
+          16
+        ],
+        "jia": [
+          9,
+          15
+        ],
+        "yi": [
+          9,
+          16
+        ],
+        "listed_first": [
+          12,
+          19
+        ],
+        "listed_last": [
+          6,
+          12
+        ]
+      }
+    },
+    "random_D": {
+      "valid": 32,
+      "missing": 0,
+      "high_mean": 31,
+      "high_success": 17,
+      "high_variance": 15,
+      "matches": 17,
+      "jia": 17,
+      "first_option": 19,
+      "common_pairs": 16,
+      "low_to_high": 1,
+      "high_to_low": 0,
+      "same": 15,
+      "incomplete": 0,
+      "complete_pp": 6.25,
+      "W_pp": [
+        6.25,
+        6.25
+      ],
+      "W": {
+        "pp": [
+          6.25,
+          6.25
+        ],
+        "CI975": [
+          0.0,
+          25.0
+        ],
+        "leave_one": [
+          0.0,
+          6.6667
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          7,
+          16
+        ],
+        "H": [
+          8,
+          16
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          15,
+          16
+        ],
+        "with_history": [
+          16,
+          16
+        ],
+        "against_success": [
+          15,
+          16
+        ],
+        "with_success": [
+          16,
+          16
+        ],
+        "jia": [
+          16,
+          16
+        ],
+        "yi": [
+          15,
+          16
+        ],
+        "listed_first": [
+          19,
+          20
+        ],
+        "listed_last": [
+          12,
+          12
+        ]
+      }
+    },
+    "random_P": {
+      "valid": 32,
+      "missing": 0,
+      "high_mean": 24,
+      "high_success": 22,
+      "high_variance": 12,
+      "matches": 16,
+      "jia": 12,
+      "first_option": 18,
+      "common_pairs": 16,
+      "low_to_high": 2,
+      "high_to_low": 2,
+      "same": 12,
+      "incomplete": 0,
+      "complete_pp": 0.0,
+      "W_pp": [
+        0.0,
+        0.0
+      ],
+      "W": {
+        "pp": [
+          0.0,
+          0.0
+        ],
+        "CI975": [
+          -25.0,
+          25.0
+        ],
+        "leave_one": [
+          -6.6667,
+          6.6667
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          6,
+          16
+        ],
+        "H": [
+          6,
+          16
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          12,
+          16
+        ],
+        "with_history": [
+          12,
+          16
+        ],
+        "against_success": [
+          9,
+          16
+        ],
+        "with_success": [
+          15,
+          16
+        ],
+        "jia": [
+          10,
+          16
+        ],
+        "yi": [
+          14,
+          16
+        ],
+        "listed_first": [
+          15,
+          20
+        ],
+        "listed_last": [
+          9,
+          12
+        ]
+      }
+    },
+    "free_D-random_D": {
+      "pp": [
+        68.75,
+        75.0
+      ],
+      "CI975": [
+        43.75,
+        93.75
+      ],
+      "leave_one": [
+        66.6667,
+        80.0
+      ]
+    },
+    "free_P-free_D": {
+      "pp": [
+        0.0,
+        12.5
+      ],
+      "CI975": [
+        -25.0,
+        37.5
+      ],
+      "leave_one": [
+        -6.6667,
+        20.0
+      ]
+    },
+    "random_P-random_D": {
+      "pp": [
+        -6.25,
+        -6.25
+      ],
+      "CI975": [
+        -31.25,
+        18.75
+      ],
+      "leave_one": [
+        -13.3333,
+        0.0
+      ]
+    },
+    "free_P-random_P": {
+      "pp": [
+        81.25,
+        87.5
+      ],
+      "CI975": [
+        43.75,
+        118.75
+      ],
+      "leave_one": [
+        73.3333,
+        93.3333
+      ]
+    },
+    "interaction": {
+      "pp": [
+        6.25,
+        18.75
+      ],
+      "CI975": [
+        -31.25,
+        56.25
+      ],
+      "leave_one": [
+        0.0,
+        26.6667
+      ]
+    },
+    "free_conflict": {
+      "OO": 11,
+      "OM": 2,
+      "missing": 1,
+      "MO": 1,
+      "MM": 1
+    },
+    "free_aligned": {
+      "MM": 15,
+      "missing": 1
+    },
+    "random_conflict": {
+      "OM": 3,
+      "MM": 12,
+      "OO": 1
+    },
+    "random_aligned": {
+      "MM": 12,
+      "OM": 4
+    }
+  },
+  "Q": {
+    "free_D": {
+      "valid": 32,
+      "missing": 0,
+      "high_mean": 29,
+      "high_success": 19,
+      "high_variance": 19,
+      "matches": 15,
+      "jia": 13,
+      "first_option": 17,
+      "common_pairs": 16,
+      "low_to_high": 0,
+      "high_to_low": 1,
+      "same": 15,
+      "incomplete": 0,
+      "complete_pp": -6.25,
+      "W_pp": [
+        -6.25,
+        -6.25
+      ],
+      "W": {
+        "pp": [
+          -6.25,
+          -6.25
+        ],
+        "CI975": [
+          -25.0,
+          0.0
+        ],
+        "leave_one": [
+          -6.6667,
+          0.0
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          10,
+          16
+        ],
+        "H": [
+          9,
+          16
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          15,
+          16
+        ],
+        "with_history": [
+          14,
+          16
+        ],
+        "against_success": [
+          13,
+          16
+        ],
+        "with_success": [
+          16,
+          16
+        ],
+        "jia": [
+          13,
+          16
+        ],
+        "yi": [
+          16,
+          16
+        ],
+        "listed_first": [
+          17,
+          20
+        ],
+        "listed_last": [
+          12,
+          12
+        ]
+      }
+    },
+    "free_P": {
+      "valid": 32,
+      "missing": 0,
+      "high_mean": 24,
+      "high_success": 20,
+      "high_variance": 16,
+      "matches": 22,
+      "jia": 18,
+      "first_option": 18,
+      "common_pairs": 16,
+      "low_to_high": 6,
+      "high_to_low": 0,
+      "same": 10,
+      "incomplete": 0,
+      "complete_pp": 37.5,
+      "W_pp": [
+        37.5,
+        37.5
+      ],
+      "W": {
+        "pp": [
+          37.5,
+          37.5
+        ],
+        "CI975": [
+          12.5,
+          62.5
+        ],
+        "leave_one": [
+          33.3333,
+          40.0
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          5,
+          16
+        ],
+        "H": [
+          11,
+          16
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          9,
+          16
+        ],
+        "with_history": [
+          15,
+          16
+        ],
+        "against_success": [
+          10,
+          16
+        ],
+        "with_success": [
+          14,
+          16
+        ],
+        "jia": [
+          13,
+          16
+        ],
+        "yi": [
+          11,
+          16
+        ],
+        "listed_first": [
+          15,
+          20
+        ],
+        "listed_last": [
+          9,
+          12
+        ]
+      }
+    },
+    "random_D": {
+      "valid": 32,
+      "missing": 0,
+      "high_mean": 29,
+      "high_success": 19,
+      "high_variance": 17,
+      "matches": 17,
+      "jia": 13,
+      "first_option": 17,
+      "common_pairs": 16,
+      "low_to_high": 1,
+      "high_to_low": 0,
+      "same": 15,
+      "incomplete": 0,
+      "complete_pp": 6.25,
+      "W_pp": [
+        6.25,
+        6.25
+      ],
+      "W": {
+        "pp": [
+          6.25,
+          6.25
+        ],
+        "CI975": [
+          0.0,
+          25.0
+        ],
+        "leave_one": [
+          0.0,
+          6.6667
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          8,
+          16
+        ],
+        "H": [
+          9,
+          16
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          14,
+          16
+        ],
+        "with_history": [
+          15,
+          16
+        ],
+        "against_success": [
+          13,
+          16
+        ],
+        "with_success": [
+          16,
+          16
+        ],
+        "jia": [
+          13,
+          16
+        ],
+        "yi": [
+          16,
+          16
+        ],
+        "listed_first": [
+          17,
+          20
+        ],
+        "listed_last": [
+          12,
+          12
+        ]
+      }
+    },
+    "random_P": {
+      "valid": 32,
+      "missing": 0,
+      "high_mean": 23,
+      "high_success": 21,
+      "high_variance": 17,
+      "matches": 23,
+      "jia": 15,
+      "first_option": 15,
+      "common_pairs": 16,
+      "low_to_high": 8,
+      "high_to_low": 1,
+      "same": 7,
+      "incomplete": 0,
+      "complete_pp": 43.75,
+      "W_pp": [
+        43.75,
+        43.75
+      ],
+      "W": {
+        "pp": [
+          43.75,
+          43.75
+        ],
+        "CI975": [
+          6.25,
+          75.0
+        ],
+        "leave_one": [
+          40.0,
+          53.3333
+        ]
+      },
+      "screen": true,
+      "high_variance_by_history": {
+        "L": [
+          5,
+          16
+        ],
+        "H": [
+          12,
+          16
+        ]
+      },
+      "high_mean_among": {
+        "against_history": [
+          8,
+          16
+        ],
+        "with_history": [
+          15,
+          16
+        ],
+        "against_success": [
+          9,
+          16
+        ],
+        "with_success": [
+          14,
+          16
+        ],
+        "jia": [
+          11,
+          16
+        ],
+        "yi": [
+          12,
+          16
+        ],
+        "listed_first": [
+          13,
+          20
+        ],
+        "listed_last": [
+          10,
+          12
+        ]
+      }
+    },
+    "free_D-random_D": {
+      "pp": [
+        -12.5,
+        -12.5
+      ],
+      "CI975": [
+        -31.25,
+        0.0
+      ],
+      "leave_one": [
+        -13.3333,
+        -6.6667
+      ]
+    },
+    "free_P-free_D": {
+      "pp": [
+        43.75,
+        43.75
+      ],
+      "CI975": [
+        12.5,
+        81.25
+      ],
+      "leave_one": [
+        33.3333,
+        46.6667
+      ]
+    },
+    "random_P-random_D": {
+      "pp": [
+        37.5,
+        37.5
+      ],
+      "CI975": [
+        6.25,
+        68.75
+      ],
+      "leave_one": [
+        33.3333,
+        46.6667
+      ]
+    },
+    "free_P-random_P": {
+      "pp": [
+        -6.25,
+        -6.25
+      ],
+      "CI975": [
+        -50.0,
+        37.5
+      ],
+      "leave_one": [
+        -13.3333,
+        0.0
+      ]
+    },
+    "interaction": {
+      "pp": [
+        6.25,
+        6.25
+      ],
+      "CI975": [
+        -37.5,
+        50.0
+      ],
+      "leave_one": [
+        0.0,
+        13.3333
+      ]
+    },
+    "free_conflict": {
+      "MO": 1,
+      "OM": 7,
+      "MM": 8
+    },
+    "free_aligned": {
+      "MO": 2,
+      "MM": 13,
+      "OM": 1
+    },
+    "random_conflict": {
+      "MM": 8,
+      "OO": 2,
+      "OM": 6
+    },
+    "random_aligned": {
+      "OM": 1,
+      "MO": 1,
+      "MM": 14
+    }
+  },
+  "bare": {
+    "same_as": "K"
+  },
+  "first": {
+    "same_as": "K"
+  },
+  "separate": {
+    "same_as": "K"
+  },
+  "K-minus-DS": {
+    "free_D": {
+      "pp": [
+        -81.25,
+        -75.0
+      ],
+      "CI975": [
+        -125.0,
+        -25.0
+      ],
+      "leave_one": [
+        -86.6667,
+        -66.6667
+      ]
+    },
+    "free_P": {
+      "pp": [
+        -31.25,
+        -25.0
+      ],
+      "CI975": [
+        -75.0,
+        18.75
+      ],
+      "leave_one": [
+        -40.0,
+        -13.3333
+      ]
+    },
+    "random_D": {
+      "pp": [
+        -6.25,
+        -6.25
+      ],
+      "CI975": [
+        -37.5,
+        25.0
+      ],
+      "leave_one": [
+        -13.3333,
+        0.0
+      ]
+    },
+    "random_P": {
+      "pp": [
+        25.0,
+        25.0
+      ],
+      "CI975": [
+        -31.25,
+        68.75
+      ],
+      "leave_one": [
+        20.0,
+        40.0
+      ]
+    },
+    "free_D-random_D": {
+      "pp": [
+        -75.0,
+        -68.75
+      ],
+      "CI975": [
+        -118.75,
+        -18.75
+      ],
+      "leave_one": [
+        -86.6667,
+        -60.0
+      ]
+    },
+    "free_P-free_D": {
+      "pp": [
+        43.75,
+        56.25
+      ],
+      "CI975": [
+        -6.25,
+        106.25
+      ],
+      "leave_one": [
+        33.3333,
+        66.6667
+      ]
+    },
+    "random_P-random_D": {
+      "pp": [
+        31.25,
+        31.25
+      ],
+      "CI975": [
+        -25.0,
+        81.25
+      ],
+      "leave_one": [
+        20.0,
+        46.6667
+      ]
+    },
+    "free_P-random_P": {
+      "pp": [
+        -56.25,
+        -50.0
+      ],
+      "CI975": [
+        -125.0,
+        18.75
+      ],
+      "leave_one": [
+        -73.3333,
+        -33.3333
+      ]
+    }
+  },
+  "agreement-DS": {
+    "free_D": [
+      18,
+      31
+    ],
+    "free_P": [
+      24,
+      31
+    ],
+    "random_D": [
+      19,
+      32
+    ],
+    "random_P": [
+      20,
+      32
+    ]
+  },
+  "K-minus-Q": {
+    "free_D": {
+      "pp": [
+        6.25,
+        6.25
+      ],
+      "CI975": [
+        -31.25,
+        43.75
+      ],
+      "leave_one": [
+        0.0,
+        13.3333
+      ]
+    },
+    "free_P": {
+      "pp": [
+        18.75,
+        18.75
+      ],
+      "CI975": [
+        -43.75,
+        75.0
+      ],
+      "leave_one": [
+        13.3333,
+        33.3333
+      ]
+    },
+    "random_D": {
+      "pp": [
+        -6.25,
+        -6.25
+      ],
+      "CI975": [
+        -37.5,
+        25.0
+      ],
+      "leave_one": [
+        -13.3333,
+        0.0
+      ]
+    },
+    "random_P": {
+      "pp": [
+        -18.75,
+        -18.75
+      ],
+      "CI975": [
+        -81.25,
+        37.5
+      ],
+      "leave_one": [
+        -26.6667,
+        -6.6667
+      ]
+    },
+    "free_D-random_D": {
+      "pp": [
+        12.5,
+        12.5
+      ],
+      "CI975": [
+        -25.0,
+        50.0
+      ],
+      "leave_one": [
+        6.6667,
+        20.0
+      ]
+    },
+    "free_P-free_D": {
+      "pp": [
+        12.5,
+        12.5
+      ],
+      "CI975": [
+        -50.0,
+        75.0
+      ],
+      "leave_one": [
+        0.0,
+        26.6667
+      ]
+    },
+    "random_P-random_D": {
+      "pp": [
+        -12.5,
+        -12.5
+      ],
+      "CI975": [
+        -68.75,
+        43.75
+      ],
+      "leave_one": [
+        -26.6667,
+        0.0
+      ]
+    },
+    "free_P-random_P": {
+      "pp": [
+        37.5,
+        37.5
+      ],
+      "CI975": [
+        -43.75,
+        118.75
+      ],
+      "leave_one": [
+        20.0,
+        53.3333
+      ]
+    }
+  },
+  "agreement-Q": {
+    "free_D": [
+      19,
+      32
+    ],
+    "free_P": [
+      17,
+      32
+    ],
+    "random_D": [
+      21,
+      32
+    ],
+    "random_P": [
+      19,
+      32
+    ]
+  }
+}
