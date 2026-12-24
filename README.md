@@ -1,5 +1,7 @@
 # 模型猜到一个人会怎么选，替他做决定时还会照着选吗？
 
+**最新本地进度 · 2026-12-24**　[Kimi K3.1 Pro 低思考](reports/risk-05-kimi31/README.md)来源判断 48/48，文字规则同样全对。[问答与历史对照](reports/risk-05-kimi31/replay/Kimi.html)分开三选一、实验二二选一和[未发送的代理决策候选题](reports/risk-05-kimi31/next/README.md)。Kimi K3.2 Flash 未运行。
+
 **2026-12-24 · [Qwen 阶段已存档](docs/qwen-archive-20261224.md)**　六轮预实验已归档 2,869 次请求，版本诊断保留 37 个未发位置。新模型另立批次。下文按时间保留历史判断。
 
 **最新本地进展 · 2026-12-24**　[同期来源判断](reports/risk-05-qmatch/README.md)已完成。[240 次实际问答](reports/risk-05-qmatch/replay/Qmatch.html)可切换事前评分与事后核查。3.7 Flash 又有 3/16 次把自主选择答成抽签。4 Max 有 127/192 次未遵守单词格式，不能从原评分判断版本优劣。下一步先分辨明示决定权和历史波动规律，未获其他费用授权。下文保留历史状态。

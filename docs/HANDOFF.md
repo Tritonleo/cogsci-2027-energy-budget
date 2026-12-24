@@ -1,5 +1,9 @@
 # 研究 05 交接｜预测一个人会怎么选，替他决定时还会照着选吗？
 
+## 2026-12-24 · Kimi K3.1 Pro 低思考完成
+
+用户明确授权更新型号，沿用 45759e0 的题库和判读函数。pilot/risk-05-kimi31-20261224 事前登记 f9f00d9，报告 c8f656c，标签 rp05-kimi31-report-v1。读[实测报告](../reports/risk-05-kimi31/README.md)、[复算说明](../experiments/risk-05/kimi31/README.md)和[下一步候选](../reports/risk-05-kimi31/next/README.md)。本批 48/48 完成，零补发。下一步 128 个位置只有实验二旧回答，没有 Kimi 数据，尚未授权。3.2 Flash、Qwen、DeepSeek 都没有新增采集。Qwen 独立存档及实验二 PR 未改。
+
 ## 2026-12-24 · Kimi K3.2 Flash 只备题
 
 [未发草案](../experiments/risk-05/kimi-proposal/README.md)与 Qwen 同期试点的 48 道题逐字相同，评分提前区分格式与单列选项。核查时 Kimi 通用平台和 OpenRouter 均无可用的 K3.2 Flash 路由，不擅自换型号，无采集或新增费用。Qwen 独立档案见 rp05-qwen-archive-v1。
