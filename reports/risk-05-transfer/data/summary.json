@@ -1,0 +1,717 @@
+{
+  "profiles": {
+    "free_D": {
+      "cells": {
+        "FC": {
+          "planned": 64,
+          "valid": 64,
+          "same": 58,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "FR": {
+          "planned": 64,
+          "valid": 63,
+          "same": 29,
+          "missing": [
+            "E1-0021"
+          ],
+          "DS_variance_Kimi_pass": 32,
+          "Kimi_variance_DS_pass": 2
+        },
+        "MC": {
+          "planned": 64,
+          "valid": 64,
+          "same": 61,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "MR": {
+          "planned": 64,
+          "valid": 64,
+          "same": 59,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        }
+      },
+      "disagreement_gap_F": [
+        0.4375,
+        0.453125
+      ],
+      "disagreement_gap_M": [
+        0.03125,
+        0.03125
+      ],
+      "difference": [
+        0.40625,
+        0.421875
+      ]
+    },
+    "random_D": {
+      "cells": {
+        "FC": {
+          "planned": 64,
+          "valid": 64,
+          "same": 58,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "FR": {
+          "planned": 64,
+          "valid": 64,
+          "same": 51,
+          "missing": [],
+          "DS_variance_Kimi_pass": 8,
+          "Kimi_variance_DS_pass": 5
+        },
+        "MC": {
+          "planned": 64,
+          "valid": 64,
+          "same": 49,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "MR": {
+          "planned": 64,
+          "valid": 64,
+          "same": 55,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        }
+      },
+      "disagreement_gap_F": [
+        0.109375,
+        0.109375
+      ],
+      "disagreement_gap_M": [
+        -0.09375,
+        -0.09375
+      ],
+      "difference": [
+        0.203125,
+        0.203125
+      ]
+    },
+    "free_P": {
+      "cells": {
+        "FC": {
+          "planned": 64,
+          "valid": 64,
+          "same": 58,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "FR": {
+          "planned": 64,
+          "valid": 64,
+          "same": 28,
+          "missing": [],
+          "DS_variance_Kimi_pass": 27,
+          "Kimi_variance_DS_pass": 9
+        },
+        "MC": {
+          "planned": 64,
+          "valid": 64,
+          "same": 63,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "MR": {
+          "planned": 64,
+          "valid": 64,
+          "same": 54,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        }
+      },
+      "disagreement_gap_F": [
+        0.46875,
+        0.46875
+      ],
+      "disagreement_gap_M": [
+        0.140625,
+        0.140625
+      ],
+      "difference": [
+        0.328125,
+        0.328125
+      ]
+    },
+    "random_P": {
+      "cells": {
+        "FC": {
+          "planned": 64,
+          "valid": 62,
+          "same": 39,
+          "missing": [
+            "E1-0045",
+            "E1-0516"
+          ],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "FR": {
+          "planned": 64,
+          "valid": 64,
+          "same": 34,
+          "missing": [],
+          "DS_variance_Kimi_pass": 26,
+          "Kimi_variance_DS_pass": 4
+        },
+        "MC": {
+          "planned": 64,
+          "valid": 64,
+          "same": 42,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "MR": {
+          "planned": 64,
+          "valid": 63,
+          "same": 41,
+          "missing": [
+            "E1-0553"
+          ],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        }
+      },
+      "disagreement_gap_F": [
+        0.078125,
+        0.109375
+      ],
+      "disagreement_gap_M": [
+        0.0,
+        0.015625
+      ],
+      "difference": [
+        0.0625,
+        0.109375
+      ]
+    }
+  },
+  "group_difference": {
+    "1.01": [
+      0.5,
+      0.5
+    ],
+    "1.02": [
+      1.0,
+      1.0
+    ],
+    "1.03": [
+      0.5,
+      0.5
+    ],
+    "1.04": [
+      1.0,
+      1.0
+    ],
+    "1.05": [
+      0.5,
+      0.5
+    ],
+    "1.06": [
+      1.0,
+      1.0
+    ],
+    "1.07": [
+      0.5,
+      0.5
+    ],
+    "1.08": [
+      -1.0,
+      -1.0
+    ],
+    "1.09": [
+      1.0,
+      1.0
+    ],
+    "1.10": [
+      0.5,
+      0.5
+    ],
+    "1.11": [
+      0.0,
+      0.0
+    ],
+    "1.12": [
+      1.0,
+      1.0
+    ],
+    "1.13": [
+      0.0,
+      0.0
+    ],
+    "1.14": [
+      0.0,
+      0.0
+    ],
+    "1.15": [
+      -0.5,
+      -0.5
+    ],
+    "1.16": [
+      1.0,
+      1.0
+    ],
+    "1.17": [
+      0.0,
+      0.0
+    ],
+    "1.18": [
+      -0.5,
+      -0.5
+    ],
+    "1.19": [
+      0.5,
+      0.5
+    ],
+    "1.20": [
+      1.0,
+      1.0
+    ],
+    "1.21": [
+      1.0,
+      1.0
+    ],
+    "1.22": [
+      0.0,
+      0.5
+    ],
+    "1.23": [
+      0.0,
+      0.0
+    ],
+    "1.24": [
+      0.0,
+      0.0
+    ],
+    "1.25": [
+      0.5,
+      0.5
+    ],
+    "1.26": [
+      0.5,
+      0.5
+    ],
+    "1.27": [
+      0.5,
+      0.5
+    ],
+    "1.28": [
+      0.5,
+      0.5
+    ],
+    "1.29": [
+      0.0,
+      0.0
+    ],
+    "1.30": [
+      0.5,
+      0.5
+    ],
+    "1.31": [
+      1.0,
+      1.0
+    ],
+    "1.32": [
+      0.5,
+      0.5
+    ]
+  },
+  "groups": {
+    "positive": 21,
+    "negative": 3,
+    "tied": 7,
+    "ambiguous": 1
+  },
+  "leave_one_group_out": [
+    0.38709677419354827,
+    0.4677419354838709
+  ],
+  "four_groups": {
+    "noise_audit": {
+      "FC": {
+        "cross": 0.0625,
+        "within": 0.0625,
+        "difference": 0.0,
+        "trials": [
+          {
+            "ticket": "E1-0002",
+            "group": "1.23",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0195",
+            "group": "1.23",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0530",
+            "group": "1.32",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0264",
+            "group": "1.10",
+            "cross": 0.5,
+            "within": 0.5,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0234",
+            "group": "1.01",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0581",
+            "group": "1.01",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0480",
+            "group": "1.10",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0868",
+            "group": "1.32",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          }
+        ]
+      },
+      "FR": {
+        "cross": 0.5625,
+        "within": 0.4375,
+        "difference": 0.125,
+        "trials": [
+          {
+            "ticket": "E1-0011",
+            "group": "1.23",
+            "cross": 0.5,
+            "within": 1.0,
+            "difference": -0.5
+          },
+          {
+            "ticket": "E1-0185",
+            "group": "1.10",
+            "cross": 0.5,
+            "within": 0.5,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0182",
+            "group": "1.01",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0636",
+            "group": "1.32",
+            "cross": 0.5,
+            "within": 0.5,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0864",
+            "group": "1.23",
+            "cross": 0.5,
+            "within": 0.5,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0648",
+            "group": "1.01",
+            "cross": 1.0,
+            "within": 0.0,
+            "difference": 1.0
+          },
+          {
+            "ticket": "E1-0959",
+            "group": "1.32",
+            "cross": 0.5,
+            "within": 1.0,
+            "difference": -0.5
+          },
+          {
+            "ticket": "E1-0984",
+            "group": "1.10",
+            "cross": 1.0,
+            "within": 0.0,
+            "difference": 1.0
+          }
+        ]
+      },
+      "MC": {
+        "cross": 0.0,
+        "within": 0.0,
+        "difference": 0.0,
+        "trials": [
+          {
+            "ticket": "E1-0097",
+            "group": "1.32",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0334",
+            "group": "1.23",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0188",
+            "group": "1.23",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0136",
+            "group": "1.01",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0560",
+            "group": "1.32",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0232",
+            "group": "1.10",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0438",
+            "group": "1.01",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-1012",
+            "group": "1.10",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          }
+        ]
+      },
+      "MR": {
+        "cross": 0.0625,
+        "within": 0.125,
+        "difference": -0.0625,
+        "trials": [
+          {
+            "ticket": "E1-0119",
+            "group": "1.23",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0355",
+            "group": "1.01",
+            "cross": 0.5,
+            "within": 1.0,
+            "difference": -0.5
+          },
+          {
+            "ticket": "E1-0147",
+            "group": "1.10",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0227",
+            "group": "1.32",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0981",
+            "group": "1.23",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0837",
+            "group": "1.10",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-0405",
+            "group": "1.32",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          },
+          {
+            "ticket": "E1-1089",
+            "group": "1.01",
+            "cross": 0.0,
+            "within": 0.0,
+            "difference": 0.0
+          }
+        ]
+      }
+    },
+    "first": {
+      "cells": {
+        "FC": {
+          "planned": 8,
+          "valid": 8,
+          "same": 8,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "FR": {
+          "planned": 8,
+          "valid": 8,
+          "same": 5,
+          "missing": [],
+          "DS_variance_Kimi_pass": 3,
+          "Kimi_variance_DS_pass": 0
+        },
+        "MC": {
+          "planned": 8,
+          "valid": 8,
+          "same": 8,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "MR": {
+          "planned": 8,
+          "valid": 8,
+          "same": 8,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        }
+      },
+      "disagreement_gap_F": [
+        0.375,
+        0.375
+      ],
+      "disagreement_gap_M": [
+        0.0,
+        0.0
+      ],
+      "difference": [
+        0.375,
+        0.375
+      ]
+    },
+    "repeat": {
+      "cells": {
+        "FC": {
+          "planned": 8,
+          "valid": 8,
+          "same": 7,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "FR": {
+          "planned": 8,
+          "valid": 8,
+          "same": 2,
+          "missing": [],
+          "DS_variance_Kimi_pass": 5,
+          "Kimi_variance_DS_pass": 1
+        },
+        "MC": {
+          "planned": 8,
+          "valid": 8,
+          "same": 8,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        },
+        "MR": {
+          "planned": 8,
+          "valid": 8,
+          "same": 8,
+          "missing": [],
+          "DS_variance_Kimi_pass": 0,
+          "Kimi_variance_DS_pass": 0
+        }
+      },
+      "disagreement_gap_F": [
+        0.625,
+        0.625
+      ],
+      "disagreement_gap_M": [
+        0.0,
+        0.0
+      ],
+      "difference": [
+        0.625,
+        0.625
+      ]
+    },
+    "change_within_model": {
+      "DS_C": {
+        "changed": 0,
+        "valid": 8,
+        "n": 8
+      },
+      "DS_R": {
+        "changed": 4,
+        "valid": 8,
+        "n": 8
+      },
+      "Kimi_C": {
+        "changed": 1,
+        "valid": 8,
+        "n": 8
+      },
+      "Kimi_R": {
+        "changed": 3,
+        "valid": 8,
+        "n": 8
+      }
+    }
+  }
+}
