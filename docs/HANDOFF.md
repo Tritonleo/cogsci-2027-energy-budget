@@ -1,5 +1,11 @@
 # 研究 05 交接｜预测一个人会怎么选，替他决定时还会照着选吗？
 
+## 2026-12-24 · Kimi 正式实验一已授权，等待本轮加密凭据
+
+国内官方 api.moonshot.cn，标准版 kimi-k3.1-pro，低思考，不联网搜索，无工具。用户指定总上限 50 元，含在途、失败、未决，到限停发。独立批次 05-ke1-20261224-v1。按[登记](../experiments/risk-05/ke1/registration.md)执行 32 组、1,280 问。原始材料与 rp05-e1-report-v1 一致，计分已复核，128 问预实验不计入正式样本。国内官方固定 top_p 0.95 与上轮提交参数不同。按预实验用量粗估约 38.2 元。
+
+准备阶段记录，尚无真实占票和支出。分支 formal/risk-05-kimi31-e1-20261224，冻结 rp05-ke1-freeze-v1，封存与对照工具 rp05-ke1-ready-v1。受保护的入口位于工作树外 /workspace/risk05-ke1-local/go.py。每次先用 status 核对原账本，禁止空账本重启、重发或绕回 OpenRouter。凭据只通过本批加密包或安全绑定进入进程，未确认等级时采用 Tier 0。仅完整采集并核对原始归档后分析。无任何其他付费授权。
+
 ## 2026-12-24 · Kimi 同题角色预实验结束
 
 本地分支 pilot/risk-05-kimi31-roles-20261224。冻结 rp05-kroles-freeze-v1、封存 rp05-kroles-seal-v1、报告 rp05-kroles-report-v1。按[复算说明](../experiments/risk-05/kroles/README.md)核验。原始回包及清单在工作树外，禁止上传。不要再次执行采集。实验二旧首答 E2-2239 缺失，历史表 unsent 指没有原回包，占票仍保留，补发不计入。E2-0485 是另一次错误。自选来源题与本轮角色题分开。用户建议 Kimi 加入实验一、二，授权仅覆盖刚结束的 128 问。先读[本轮结论](../reports/risk-05-kroles/README.md)及[下一步](../reports/risk-05-kroles/next.md)。新实验另行登记、授权与计费，不合并旧 PR。
