@@ -1,0 +1,18 @@
+{
+  "run": "05-ke1-20261224-v1",
+  "model": "kimi-k3.1-pro",
+  "region": "CN",
+  "start": "2026-12-24T10:03:38.820596+00:00",
+  "end": "2026-12-24T10:27:05.549555+00:00",
+  "requested_reasoning_effort": "low",
+  "order": "ad3acd3b96cd3aef05d954c84395d510a0ec5275c9b66cd35748b7f7b72be320",
+  "held": 1280,
+  "verified": 1278,
+  "archived": 1280,
+  "peak_micro": 49949206,
+  "estimate_tenths_micro": 347827208,
+  "held_unknown_micro": 2334720,
+  "limit_micro": 50000000,
+  "upper_micro": 38977460,
+  "files": 1283
+}
