@@ -1,5 +1,6 @@
 # CogSci 论文取舍｜过去选得稳，今天该怎样替他选？
 
+n**2026-12-25 更新**　[三份评审综合与新实验草案](../reports/risk-05-synthesis/README.md)。优先检验相同记录在不同可选菜单与决定权下如何影响代选。分配记录仍有残余影响。旧 256 问暂缓，无付费授权。下文保留历史判断。
 **工作题目**　少落空，还是少波动？代理决策中风险偏好的迁移
 *Fewer Failures or Less Variability? Transferring Risk Preferences in Delegated Choice*
 
