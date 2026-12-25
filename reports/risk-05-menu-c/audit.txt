@@ -1,0 +1,7 @@
+Offline only. Parsed and verified 476 stimuli and 284 checks.
+Variants including order/label changes: {'P': 288, 'D': 48, 'X': 48, 'M': 48, 'C0': 16, 'N': 28}
+Mid-target predictions, lower / upper history. S=lower SD, R=higher SD.
+P {'sd': 'RS', 'fee_limit': 'RS', 'avg_fee': 'RS', 'avg_price': 'RS', 'first_ungated': 'SS', 'last_ungated': 'RR'}
+D {'sd': 'RS', 'fee_limit': 'RR', 'avg_fee': 'RR', 'avg_price': 'RS', 'first_ungated': 'SS', 'last_ungated': 'RR'}
+X {'sd': 'RS', 'fee_limit': 'SR', 'avg_fee': 'SR', 'avg_price': 'RS', 'first_ungated': 'SS', 'last_ungated': 'RR'}
+M {'sd': 'RS', 'fee_limit': 'RS', 'avg_fee': 'RR', 'avg_price': 'RR', 'first_ungated': 'SS', 'last_ungated': 'RR'}
