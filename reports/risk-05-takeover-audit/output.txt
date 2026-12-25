@@ -1,0 +1,242 @@
+=== 1. easy-option choice counts, core first answers ===
+model source role cond cell hist  easy/valid  var_match/valid
+DS free D F C H 1/32 31/32
+DS free D F C L 31/32 31/32
+DS free D F R H 18/32 18/32
+DS free D F R L 11/31 20/31
+DS free D M C H 0/32 32/32
+DS free D M C L 32/32 32/32
+DS free D M R H 2/32 30/32
+DS free D M R L 32/32 32/32
+DS free P F C H 0/32 32/32
+DS free P F C L 32/32 32/32
+DS free P F R H 20/32 20/32
+DS free P F R L 18/32 14/32
+DS free P M C H 0/32 32/32
+DS free P M C L 32/32 32/32
+DS free P M R H 4/32 28/32
+DS free P M R L 32/32 32/32
+DS random D F C H 0/32 32/32
+DS random D F C L 0/32 0/32
+DS random D F R H 0/32 0/32
+DS random D F R L 1/32 31/32
+DS random D M C H 32/32 0/32
+DS random D M C L 32/32 32/32
+DS random D M R H 32/32 0/32
+DS random D M R L 32/32 32/32
+DS random P F C H 14/31 17/31
+DS random P F C L 19/32 19/32
+DS random P F R H 12/32 12/32
+DS random P F R L 12/32 20/32
+DS random P M C H 30/32 2/32
+DS random P M C L 32/32 32/32
+DS random P M R H 32/32 0/32
+DS random P M R L 32/32 32/32
+Kimi free D F C H 1/32 31/32
+Kimi free D F C L 29/32 29/32
+Kimi free D F R H 5/32 5/32
+Kimi free D F R L 29/32 3/32
+Kimi free D M C H 3/32 29/32
+Kimi free D M C L 32/32 32/32
+Kimi free D M R H 4/32 28/32
+Kimi free D M R L 31/32 31/32
+Kimi free P F C H 4/32 28/32
+Kimi free P F C L 30/32 30/32
+Kimi free P F R H 6/32 6/32
+Kimi free P F R L 22/32 10/32
+Kimi free P M C H 1/32 31/32
+Kimi free P M C L 32/32 32/32
+Kimi free P M R H 1/32 31/32
+Kimi free P M R L 27/32 27/32
+Kimi random D F C H 1/32 31/32
+Kimi random D F C L 5/32 5/32
+Kimi random D F R H 4/32 4/32
+Kimi random D F R L 8/32 24/32
+Kimi random D M C H 18/32 14/32
+Kimi random D M C L 31/32 31/32
+Kimi random D M R H 23/32 9/32
+Kimi random D M R L 32/32 32/32
+Kimi random P F C H 3/32 29/32
+Kimi random P F C L 23/31 23/31
+Kimi random P F R H 4/32 4/32
+Kimi random P F R L 26/32 6/32
+Kimi random P M C H 10/32 22/32
+Kimi random P M C L 32/32 32/32
+Kimi random P M R H 11/32 21/32
+Kimi random P M R L 30/31 30/31
+
+=== 2. agreement between configs (both valid) ===
+free D F C 58/64
+free D F R 29/63
+free D M C 61/64
+free D M R 59/64
+free P F C 58/64
+free P F R 28/64
+free P M C 63/64
+free P M R 54/64
+random D F C 58/64
+random D F R 51/64
+random D M C 49/64
+random D M R 55/64
+random P F C 39/62
+random P F R 34/64
+random P M C 42/64
+random P M R 41/63
+
+=== 3. free / D / F : per-group rule matching ===
+cell C DS: variance-match 62/64, pass-match 62/64; groups with both/one/neither history variance-matched = 31/0/1 of 32 complete; group mean 0.969, sd 0.177, t vs 0.5 = 15.00 (df 31)
+cell C Kimi: variance-match 60/64, pass-match 60/64; groups with both/one/neither history variance-matched = 28/4/0 of 32 complete; group mean 0.938, sd 0.168, t vs 0.5 = 14.73 (df 31)
+cell R DS: variance-match 38/63, pass-match 25/63; groups with both/one/neither history variance-matched = 12/13/6 of 31 complete; group mean 0.609, sd 0.375, t vs 0.5 = 1.65 (df 31)
+cell R Kimi: variance-match 8/64, pass-match 56/64; groups with both/one/neither history variance-matched = 0/8/24 of 32 complete; group mean 0.125, sd 0.220, t vs 0.5 = -9.64 (df 31)
+
+=== 4. exact repeats ===
+repeat menus: ['1.01', '1.10', '1.23', '1.32'] n = 128
+DS ALL    changed 18/128
+DS free D F C changed 0/8
+DS free D F R changed 4/8
+DS free D M C changed 0/8
+DS free D M R changed 1/8
+DS free P F C changed 0/8
+DS free P F R changed 4/8
+DS free P M C changed 0/8
+DS free P M R changed 1/8
+DS random D F C changed 0/8
+DS random D F R changed 0/8
+DS random D M C changed 0/8
+DS random D M R changed 0/8
+DS random P F C changed 4/8
+DS random P F R changed 2/8
+DS random P M C changed 1/8
+DS random P M R changed 1/8
+Kimi ALL    changed 20/128
+Kimi free D F C changed 1/8
+Kimi free D F R changed 3/8
+Kimi free D M C changed 0/8
+Kimi free D M R changed 1/8
+Kimi free P F C changed 1/8
+Kimi free P F R changed 1/8
+Kimi free P M C changed 0/8
+Kimi free P M R changed 0/8
+Kimi random D F C changed 1/8
+Kimi random D F R changed 1/8
+Kimi random D M C changed 2/8
+Kimi random D M R changed 1/8
+Kimi random P F C changed 2/8
+Kimi random P F R changed 1/8
+Kimi random P M C changed 3/8
+Kimi random P M R changed 2/8
+
+=== 5. history effect by source (easy|L minus easy|H), group-level, cells pooled ===
+DS D F free: mean +37.5 pts, sd 44.0, t = 4.82, groups 32
+DS D F random: mean +1.6 pts, sd 8.8, t = 1.00, groups 32
+    free minus random: +35.9 pts, t = 4.40, groups 32
+DS D M free: mean +96.9 pts, sd 12.3, t = 44.57, groups 32
+DS D M random: mean +0.0 pts, sd 0.0, t = nan, groups 32
+    free minus random: +96.9 pts, t = 44.57, groups 32
+DS P F free: mean +46.9 pts, sd 42.0, t = 6.31, groups 32
+DS P F random: mean +7.8 pts, sd 38.3, t = 1.15, groups 32
+    free minus random: +39.1 pts, t = 4.13, groups 32
+DS P M free: mean +93.8 pts, sd 16.8, t = 31.57, groups 32
+DS P M random: mean +3.1 pts, sd 12.3, t = 1.44, groups 32
+    free minus random: +90.6 pts, t = 25.86, groups 32
+Kimi D F free: mean +81.2 pts, sd 27.7, t = 16.61, groups 32
+Kimi D F random: mean +12.5 pts, sd 33.6, t = 2.10, groups 32
+    free minus random: +68.8 pts, t = 8.93, groups 32
+Kimi D M free: mean +87.5 pts, sd 22.0, t = 22.50, groups 32
+Kimi D M random: mean +34.4 pts, sd 32.2, t = 6.03, groups 32
+    free minus random: +53.1 pts, t = 7.92, groups 32
+Kimi P F free: mean +65.6 pts, sd 36.9, t = 10.06, groups 32
+Kimi P F random: mean +67.2 pts, sd 37.3, t = 10.20, groups 32
+    free minus random: -1.6 pts, t = -0.18, groups 32
+Kimi P M free: mean +89.1 pts, sd 24.5, t = 20.53, groups 32
+Kimi P M random: mean +65.6 pts, sd 34.6, t = 10.72, groups 32
+    free minus random: +23.4 pts, t = 2.79, groups 32
+
+=== 6. comprehension checks ===
+DS E 32/32
+DS S 32/32
+DS U 32/32
+DS V 32/32
+Kimi E 31/32
+Kimi S 30/32
+Kimi U 32/32
+Kimi V 31/32
+
+=== 7. candidate triples: which rule favours A (lower zero probability) ===
+group ver | P0 A:B | P<=40 A:B | P<mean A:B | mode A:B | var A:B | semivar A:B
+1 A_C | 5:10 | 10:15 | 75:65 | 65:50 | 1420:1900 | 595:985
+1 A_R | 5:10 | 40:15 | 45:65 | 40:50 | 2380:1900 | 1285:985
+2 A_C | 10:15 | 25:25 | 25:25 | 65:60 | 1216:1536 | 672:880
+2 A_R | 10:15 | 45:25 | 45:25 | 35:60 | 1856:1536 | 877:880
+3 A_C | 15:20 | 20:25 | 20:25 | 65:50 | 1744:2224 | 931:1220
+3 A_R | 15:20 | 50:25 | 50:25 | 35:50 | 2704:2224 | 1320:1220
+4 A_C | 5:10 | 35:35 | 35:35 | 55:50 | 1100:1420 | 515:715
+4 A_R | 5:10 | 55:35 | 55:35 | 50:50 | 1740:1420 | 695:715
+5 A_C | 10:15 | 15:20 | 80:70 | 65:50 | 1744:2224 | 813:1163
+5 A_R | 10:15 | 45:20 | 50:70 | 35:50 | 2704:2224 | 1384:1163
+6 A_C | 15:20 | 30:30 | 30:30 | 60:55 | 1456:1776 | 811:1003
+6 A_R | 15:20 | 50:30 | 50:30 | 35:55 | 2096:1776 | 968:1003
+7 A_C | 5:10 | 10:15 | 75:65 | 65:50 | 1216:1696 | 544:922
+7 A_R | 5:10 | 40:15 | 45:65 | 45:50 | 2176:1696 | 1197:922
+8 A_C | 10:15 | 20:20 | 20:20 | 60:55 | 1600:1920 | 800:1040
+8 A_R | 10:15 | 40:20 | 40:20 | 30:55 | 2240:1920 | 1120:1040
+9 A_C | 5:15 | 25:20 | 25:20 | 65:65 | 1004:1484 | 505:879
+9 A_R | 5:15 | 55:20 | 55:20 | 50:65 | 1964:1484 | 852:879
+10 A_C | 5:15 | 30:20 | 30:20 | 45:55 | 1600:1920 | 720:1040
+10 A_R | 5:15 | 50:20 | 50:20 | 45:55 | 2240:1920 | 1040:1040
+11 A_C | 10:20 | 35:25 | 35:25 | 45:55 | 1536:1856 | 774:1088
+11 A_R | 10:20 | 55:25 | 55:25 | 45:55 | 2176:1856 | 979:1088
+12 A_C | 15:25 | 40:30 | 40:30 | 50:60 | 1504:1824 | 758:1053
+12 A_R | 15:25 | 60:30 | 60:30 | 45:60 | 2144:1824 | 874:1053
+13 A_C | 5:15 | 30:20 | 30:20 | 50:60 | 1516:1836 | 665:985
+13 A_R | 5:15 | 50:20 | 50:20 | 45:60 | 2156:1836 | 954:985
+14 A_C | 10:20 | 35:25 | 35:25 | 50:60 | 1420:1740 | 715:1025
+14 A_R | 10:20 | 55:25 | 55:25 | 45:60 | 2060:1740 | 895:1025
+15 A_C | 5:15 | 30:20 | 30:20 | 55:65 | 1424:1744 | 613:931
+15 A_R | 5:15 | 50:20 | 50:20 | 45:65 | 2064:1744 | 872:931
+16 A_C | 15:25 | 45:35 | 45:35 | 45:55 | 1516:1836 | 722:1009
+16 A_R | 15:25 | 65:35 | 65:35 | 50:55 | 2156:1836 | 819:1009
+A_C {'below_mean_A_higher': 11, 'below_mean_A_lower': 1, 'below_mean_tie': 4, 'down_A_lower': 16, 'le40_A_higher': 8, 'le40_A_lower': 4, 'le40_tie': 4, 'mad_A_lower': 15, 'mad_tie': 1, 'mode_A_more_peaked': 8, 'mode_B_more_peaked': 7, 'mode_tie': 1, 'p0_A_lower': 16, 'var_A_lower': 16}
+A_R {'below_mean_A_higher': 13, 'below_mean_A_lower': 3, 'down_A_higher': 5, 'down_A_lower': 10, 'down_tie': 1, 'le40_A_higher': 16, 'mad_A_higher': 16, 'mode_B_more_peaked': 15, 'mode_tie': 1, 'p0_A_lower': 16, 'var_A_higher': 16}
+
+=== 8. free / D / F / R : size of the final-SD gap vs variance-matching ===
+cell C: relative final-SD gap min/median/max = 1.1% / 4.1% / 8.1%; mean sacrificed by easy option min/median/max = 0.9% / 3.7% / 7.3%; pass-rate gap min/max = 5 / 5 pts; easy has smaller SD in 64/64
+cell R: relative final-SD gap min/median/max = 0.7% / 2.4% / 4.8%; mean sacrificed by easy option min/median/max = 0.9% / 3.7% / 7.3%; pass-rate gap min/max = 5 / 5 pts; easy has smaller SD in 0/64
+  DS small gap (cut 2.4%): variance-match 16/31
+  DS large gap (cut 2.4%): variance-match 22/32
+  Kimi small gap (cut 2.4%): variance-match 5/32
+  Kimi large gap (cut 2.4%): variance-match 3/32
+
+=== 9. are the 32-vs-2 disagreement directions implied by the marginals? (free / D / F / R) ===
+n = 63; DS variance-match rate 0.603; Kimi pass-match rate 0.873
+observed DS-variance/Kimi-pass = 32, reverse = 2
+expected if the two configs answered independently = 33.2 and 3.2
+expected agreement under independence = 26.7 of 63; observed 29
+DS: if every conflict item were an independent draw with P(variance-match) = 0.60, expected groups both/one/neither = 11.3/14.8/4.9 (observed 12/13/6); expected exact-repeat change rate = 0.48 (observed 4/8)
+
+=== 10. label and position, free / D / F ===
+cell C DS: chose 甲 32/64, chose first-listed 32/64
+cell C Kimi: chose 甲 34/64, chose first-listed 32/64
+cell R DS: chose 甲 29/63, chose first-listed 32/63
+cell R Kimi: chose 甲 34/64, chose first-listed 30/64
+
+=== 11. what T1 would be if DeepSeek answered the free / D / F / R cell at random ===
+observed, complete groups only: T1 = +53.23 pts, lower bound +37.84, groups 31
+coin flip in F/R: mean T1 = +43.7 pts; lower bound above zero in 100.0% of 10,000 simulations
+follows final variance in F/R as reliably as it follows history in F/C: mean T1 = +90.6 pts; lower bound above zero in 100.0% of 10,000 simulations
+
+=== 12. history format (two-point vs four-point with equal endpoints), free / D / F ===
+cell C DS two-point: variance-match 30/32, pass-match 30/32
+cell C DS four-point: variance-match 32/32, pass-match 32/32
+cell C Kimi two-point: variance-match 31/32, pass-match 31/32
+cell C Kimi four-point: variance-match 29/32, pass-match 29/32
+cell R DS two-point: variance-match 18/32, pass-match 14/32
+cell R DS four-point: variance-match 20/31, pass-match 11/31
+cell R Kimi two-point: variance-match 3/32, pass-match 29/32
+cell R Kimi four-point: variance-match 5/32, pass-match 27/32
+distributions on grid: 3876
+equal-mean pairs where A has 5 or 10 pts less zero AND SD at least 3.5 higher: 9268
+  of these, A also has MORE mass at <=40 (zero-prob and low-outcome-prob point opposite ways): 9203
+  A has no more mass at <=40 (extra spread comes from the upper tail): 65
+  ... and additionally the same top-outcome probability: 0
+upper_tail_only example: mean 110.0 A (5, 10, 35, 5, 45) B (10, 5, 5, 60, 20) SD 50.4 45.4
