@@ -1,0 +1,18 @@
+{"group": "A", "greater": "竹", "less": "梅", "coefficients_low_to_high": [28846170600, 291283330, 899925, 845, 0, 0]}
+{"group": "A", "greater": "柳", "less": "茶", "coefficients_low_to_high": [17386522888, 176546832, 548562, 518, 0, 0]}
+{"group": "B", "greater": "竹", "less": "梅", "coefficients_low_to_high": [4843800000, 300024000, 4219200, 14400, 0, 0]}
+{"group": "B", "greater": "柳", "less": "茶", "coefficients_low_to_high": [3118755640, 200560360, 2892890, 10010, 0, 0]}
+{"group": "C", "greater": "梅", "less": "竹", "coefficients_low_to_high": [7576060800, 358041600, 621600, 0, 0, 0]}
+{"group": "C", "greater": "茶", "less": "柳", "coefficients_low_to_high": [6517018620, 322161840, 563220, 0, 0, 0]}
+{"group": "D", "greater": "竹", "less": "梅", "coefficients_low_to_high": [11204582760, 406492818, 3994749, 13866, 15, 0]}
+{"group": "D", "greater": "柳", "less": "茶", "coefficients_low_to_high": [11828883504, 417949482, 4049901, 13938, 15, 0]}
+{"group": "E", "greater": "竹", "less": "梅", "coefficients_low_to_high": [11173459800, 690309814, 9695813, 35816, 37, 0]}
+{"group": "E", "greater": "柳", "less": "茶", "coefficients_low_to_high": [10280837908, 659544240, 9501415, 35520, 37, 0]}
+{"group": "all", "greater": "甲", "less": "松", "coefficients_low_to_high": [570414240, 26740158, 398983, 2008, 3, 0]}
+{"group": "all", "greater": "兰", "less": "甲", "coefficients_low_to_high": [13979166960, 909376220, 16478260, 86310, 130, 0]}
+{"group": "all", "greater": "乙", "less": "兰", "coefficients_low_to_high": [598882128, 31211236, 488196, 2261, 3, 0]}
+{"group": "all", "greater": "兰兰", "less": "甲乙", "coefficients_low_to_high": [704322785125403009280, 86342128388513026176, 4223610004254699280, 106819502708126816, 1515916692039032, 12383097796316, 58639526089, 157628953, 222107, 127, 0]}
+{"group": "C", "greater": "竹", "less": "松", "coefficients_low_to_high": [22830163488, 2138818414, 36262839, 172919, 246, 0]}
+{"group": "C", "greater": "梅", "less": "松", "coefficients_low_to_high": [30406224288, 2496860014, 36884439, 172919, 246, 0]}
+{"group": "C", "greater": "竹", "less": "兰", "coefficients_low_to_high": [8280582288, 1202702036, 19385596, 84601, 113, 0]}
+{"group": "C", "greater": "梅", "less": "兰", "coefficients_low_to_high": [15856643088, 1560743636, 20007196, 84601, 113, 0]}
