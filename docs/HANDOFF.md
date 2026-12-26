@@ -4,7 +4,31 @@
 
 用户已连接 GitHub，后续由项目助手负责本仓库的 Git 分支整合、冲突处理、验证和合并。每轮先核对远端 `main`、相关分支和待合并 PR，再按研究阶段整理变更。已有交接包可能使用不同的提交编号，先比对文件树、标签和冻结清单，避免重复合入。合并前检查新增历史中的私人身份、密钥、服务回包和实验原始记录，运行相应离线复核。合并后核实远端提交，保留历史分支与标签，不强推。若某轮另有指定交接人或暂停发布的要求，遵循该轮安排。
 
-本次交接时，三份评审已整合到本地历史。[K v5 的 64 问预实验](../reports/risk-05-k-v5-pilot/README.md)已交接，之后另有[36 问输出上限诊断](../reports/risk-05-k-limit/README.md)。核对时远端 `main` 为 `bf9c663`，没有待合并的 PR。下次同步先复查远端是否已有交接内容。原提交 `1c336d0` 和交接提交 `a5ff66f` 对应同一份 64 问结果，后续 36 问的冻结和结果提交分别为 `669f563` 和 `9097d2a`。本地历史包含私人 Git 署名，公开合并时保留本地历史，在交接分支上按已合入的文件树衔接后续变更，避免直接推送带私人信息的历史。两批采集均已结束，分支合并不触发付费实验。
+本次同步前核对的远端 `main` 为 `bf9c663`，尚无 K 组数据或待合并 PR。三份独立评审保留原分支历史。[64 问预实验](../reports/risk-05-k-v5-pilot/README.md)沿用交接包的 `a5ff66f`，已在本次主线历史内，无需再次合入该包。其后是[36 问输出上限诊断](../reports/risk-05-k-limit/README.md)。两批均已结束，复算时只运行离线步骤。[下一组八道对照](../reports/risk-05-k-limit/next-offline.md)仅为离线草案。
+
+### 本地记录与公开提交对照
+
+部分本地提交含私人署名，交接时采用中性署名并逐个核对文件树。下表每行的两份文件树完全一致。报告和冻结记录中的原编号保留，查阅公开历史请使用最右列。
+
+|本地阶段标签|原提交|公开提交|
+|---|---|---|
+|`rp05-menu-c-draft-v1`|`08699a9`|[`08699a9`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/08699a91c2eba55a7ee8f5976e51de5f18446e4f)|
+|`rp05-menu-c-theory-v1`|`d4913ad`|[`d4913ad`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/d4913ad9713cd1ece51b6fa3a76789a5ad52163d)|
+|`rp05-menu-c-person-draft-v1`|`b7b8225`|[`b7b8225`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/b7b82258b54b514bcf9b456d9f6c042e70f81b9d)|
+|`rp05-k-mini-proposal-v1`|`69697a6`|[`187b561`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/187b5615709b16553da1e5f6bb9e82908ccd2cb6)|
+|`rp05-idea-report-v1`|`9cf9c52`|[`5735d09`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/5735d094eb9b0cf17884175b4164f1e95720f010)|
+|`rp05-k-floor-proposal-v2`|`fdc9c32`|[`e6aeeaa`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/e6aeeaae3b8b47c601b8483a9018f96504fa2bea)|
+|`rp05-k-complement-proposal-v3`|`99cbc15`|[`646c67f`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/646c67fd4acb7180d5dd0bd064647d470c0767c5)|
+|`rp05-k-log-proposal-v4`|`e7615aa`|[`32ffb0b`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/32ffb0b4a5d2e39f09ed3723758e9334ed8dbae4)|
+|`rp05-k-distance-proposal-v5`|`b47d935`|[`2d0d9f4`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/2d0d9f478274c38320685d3fdaa450af9eedbaba)|
+|`rp05-k-v5-pilot-registration-v1`|`b454bad`|[`c6d9459`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/c6d9459f8a99fdffc80fd1215e3cbb20305652b0)|
+|`rp05-k-v5-pilot-freeze-v1`|`c6e1182`|[`2134b5e`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/2134b5e7aeb7f27e477e01f388aff7d227b4725a)|
+|`rp05-k-v5-pilot-resume-24`|`7fa532f`|[`d7a19a3`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/d7a19a32334021104e1a1c52099e338177159d63)|
+|`rp05-k-v5-pilot-results-v1`|`1c336d0`|[`a5ff66f`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/a5ff66f234a5552626e8b727c181776e080041bb)|
+|`rp05-k-v5-limit-freeze-v1`|`669f563`|[`d2768ef`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/d2768ef828db8d3e8b62fe5bd68e9e825fc34f22)|
+|`rp05-k-v5-limit-results-v1`|`9097d2a`|[`ffaeb9e`](https://github.com/Tritonleo/cogsci-2027-energy-budget/commit/ffaeb9ec811af02c76302dcce2c11490b082aa68)|
+
+## 此前交接记录
 
 **2026-12-25 更新**　[三份评审综合与新实验草案](../reports/risk-05-synthesis/README.md)。优先检验相同记录在不同可选菜单与决定权下如何影响代选。分配记录仍有残余影响。旧 256 问暂缓，无付费授权。下文保留历史判断。
 2026-12-24。先读[论文取舍](cogsci-05.md)，再读[两家官方配置复核](../reports/risk-05-transfer/README.md)和[下一步](risk05-next.md)。主问题是风险线索发生冲突时，过去的选择怎样迁移到今天的代选。先检验分歧超过多少自身不稳定性。无需从头重做已有题。
