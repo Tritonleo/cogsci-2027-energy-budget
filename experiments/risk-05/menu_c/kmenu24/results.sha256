@@ -1,0 +1,11 @@
+31d8ecdd1f0f46bb9754d94128e8dd16d208100f693a19eacecfa9cfef056770  experiments/risk-05/menu_c/kmenu24/execution.sha256
+9852973545816415ace59b690cf9d08fa0ea90141272f4d561b0c4b5ca3ed2d9  experiments/risk-05/menu_c/kmenu24/audit_menu24.py
+5de5936a20e21ccf8cc024b91c8b6b63554d8611dad02258702c903470afd854  experiments/risk-05/menu_c/kmenu24/test_audit.py
+ab58a8618c3e02da5999d1f87f53174baf242c6ecdec81f18bbbd7b5732cd883  reports/risk-05-k-menu-24/results/README.md
+68af18a141f51e766fb9225ce906cac424ca8e549a5b1751ce6874f92165da07  reports/risk-05-k-menu-24/results/items.csv
+062ea3fc908695ee98c670d0d170bbc9252595101a10dd596c87d8543e27c73f  reports/risk-05-k-menu-24/results/summary.json
+82a7f27c54cbbf7f9863ac28ab46f46d85866e3a9695488813a7b05c4bd057d8  reports/risk-05-k-menu-24/results/rules.csv
+15e0d3a96257cdb15261b6645b38a7185dd7df1c8a5fa4c56afdc6d50e01acfe  reports/risk-05-k-menu-24/results/costs.csv
+8c33f5092c024353684ff4b68556597cbc22aa8881e3d08ac9f370518d6614c3  reports/risk-05-k-menu-24/results/observations.jsonl
+45070704725f30f2438ddca7d7f0787c572a222ca779233e03a0cff8565fe571  paper/replay.py
+fafafb76667f4e60e8574fc5fd639abbef00c25f24644f66ba5d92d5741d6262  paper/check_design.py
