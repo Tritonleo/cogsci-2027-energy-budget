@@ -1,0 +1,14 @@
+7a42d5bdedb5e99b898c60a2e0bbe813d2497b8d1ec040737d4f521bbdc0baf2  experiments/risk-05/menu_c/kmenu24/plan.py
+0025ad5bb8669a845600427ca6570d9ab495d427ca41b53e8cf57f30cdb80900  experiments/risk-05/menu_c/kmenu24/score.py
+5b30a89644b7093f2ae84a7edaa311cd480075adae16f10a2627c57aba232af1  experiments/risk-05/menu_c/kmenu24/test_plan.py
+f60a8085be0483b5bdcc044bcad787c2e07a6a79150f765e3a1a47264fe1ca18  reports/risk-05-k-menu-24/README.md
+19d9ffa2e561078351f11e38823876d4bc9afd2717260def9078e044e5381d62  reports/risk-05-k-menu-24/questions.md
+ca7b81880e062955a15e1be1b7b2cf1da9b08eb884dfbb0de591327ea521fce9  reports/risk-05-k-menu-24/REPRODUCE.md
+c9b47595c90964ee636f08be60c8539a61d0c478e3ae505141e0b6e224e6cf03  reports/risk-05-k-menu-24/data/cost.csv
+18fe0e13da304db427bb89fc5e8729c4ef8b4a7dc96350aa23d8f85dc1a4a323  reports/risk-05-k-menu-24/data/messages.jsonl
+30b1b660264e00716f80a5159e060e1070e393d0465176e1816f90829e03a48b  reports/risk-05-k-menu-24/data/predictions.csv
+947ba444a8a00e000c0ce93787a2af172dc18a37947decd70dcc0e5a7478992b  reports/risk-05-k-menu-24/data/schedule.jsonl
+af0838b0c4636e1cb541dcc8bca62fe3ab5ee7a14c46892dc4aae425f7916213  reports/risk-05-k-menu-24/data/sensitivity.csv
+948b259cf12ca2d01d27e357934a183296419a5d62d1a286aa0c816a7c52dc03  experiments/risk-05/menu_c/klimit/menu_check.py
+96ea8520846367d0aeba0f1114b9b4040859ac8ee0893ac00860e2e1cbeccaf3  reports/risk-05-k-limit/next-offline.md
+26b5e5c9145f65ea75d1218de6d812f8e03de8c13309bece700dfb9c4d7cb02c  reports/risk-05-k-limit/data/observations.csv

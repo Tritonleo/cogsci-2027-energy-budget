@@ -1,5 +1,7 @@
 # 少落空，还是少波动？代理决策中风险偏好的迁移
 
+**2026-12-26 预算审阅稿**　[K 组 8 题各问 3 次](reports/risk-05-k-menu-24/README.md) · [完整题目](reports/risk-05-k-menu-24/questions.md)。检验预测是否随过去能选的方案稳定改变。当前仅有离线预测，未获本轮预算授权，未发题。
+
 **2026-12-26 晚更新**　[输出上限诊断已完成](reports/risk-05-k-limit/README.md)。独立新批共 36 问。官方 DeepSeek Flash 的自由预测在同期短版 4/12 有效，长版 12/12 有效且全部与关系参照吻合。长版两次原样复问仅一次一致。已准备[八道离线对照](reports/risk-05-k-limit/next-offline.md)，未发送。旧批结论保留，当前无待发付费请求。
 
 **2026-12-26 更新**　[K v5 预实验已封存](reports/risk-05-k-v5-pilot/README.md) · [逐题原文和回答](reports/risk-05-k-v5-pilot/data/items.csv) · [离线复现](reports/risk-05-k-v5-pilot/REPRODUCE.md)。64 问均有用量记录，52 条有效，12 条截断。两家均未达到事前规定的四题模式和质量门槛。暂停扩样，本批付费授权已用毕。下文保留此前方向与记录。
