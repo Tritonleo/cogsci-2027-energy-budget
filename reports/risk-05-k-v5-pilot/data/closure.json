@@ -1,0 +1,9 @@
+{
+  "run": "rp05-k-v5-pilot-01",
+  "stop": "complete",
+  "reserved": 64,
+  "archived": 64,
+  "unsettled": 0,
+  "upper_micro": 6567934,
+  "peak_micro": 7633320
+}

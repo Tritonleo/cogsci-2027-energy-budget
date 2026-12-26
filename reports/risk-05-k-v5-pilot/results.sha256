@@ -1,0 +1,17 @@
+2e050ff1089ca54ddd81b4cad28981444009d7ce2e982cee947f1b3f50c33895  experiments/risk-05/menu_c/kpilot/restart.md
+1c5655f1a84c345ec456bf29994fd968e78e83f14e49542738466d0dca3bb2c0  experiments/risk-05/menu_c/kpilot/resume.py
+0e1ea591d548d01e0bf7109698b48e2550a067caa6287f8d35845747f29eb3ea  experiments/risk-05/menu_c/kpilot/export_results.py
+60b2938b9ec1bb46a45ffca5d16a9887274ea71ec2fbc2f6d3ec325d9201253e  experiments/risk-05/menu_c/kpilot/reproduce.py
+e4e87c4e2466f55a3a33119c6bb4ee354764bf331f21887fb6c03a5475aca1e8  experiments/risk-05/menu_c/kpilot/reader.py
+86611ac9f2ba424c68da3e61406adc3d0feb3d4f25ee53b76f33a4c6f75767f0  experiments/risk-05/menu_c/kpilot/audit_results.py
+cb1c331fc91c9d020190bbdd4aeeaf4f9da608289a7552d7c88e9c8a3cd700de  reports/risk-05-k-v5-pilot/README.md
+a3ab375b11e7be137222b9d49ccc65f3399ea4471f9e9c3d9b323f84f5266403  reports/risk-05-k-v5-pilot/REPRODUCE.md
+6004a0065c869a0511a3657fa914688764ac70ae639a099abc8f0c5237cdfbe0  reports/risk-05-k-v5-pilot/reader.html
+3fe7894aa1b1a2bcce8e1cf7c46b17282c4217bf23644104160ba0cf0a411cd6  reports/risk-05-k-v5-pilot/data/closure.json
+a3575cd8d1d792cac254adcd1cf785bcef7ddc72f85052fcf025ce26a27e60be  reports/risk-05-k-v5-pilot/data/contrasts.csv
+57cff502b38ae06e96291f2492bebec3eab82c7654ad8a412129acd593fae1e0  reports/risk-05-k-v5-pilot/data/costs.csv
+0689255098b6c0f63fde13579710087a6377f2a3494334a729f0bc423a02b689  reports/risk-05-k-v5-pilot/data/items.csv
+55389e30c5eb18b36a1592781a13936565be742e0c8ececbf7e08066cd636803  reports/risk-05-k-v5-pilot/data/observations.csv
+83f142e5e5aca07d96e3c8b9f92e61027e74e825087cae5e7e9707fc6c9720c7  reports/risk-05-k-v5-pilot/data/repeats.csv
+f5c8e43a0abd3bb5d9dfe7c10f322d7b24fcc351e10113bc7f90cdc3bd6bbfb3  reports/risk-05-k-v5-pilot/data/summary.json
+7597b353bbfac7cba9cf7a2c05e68ef55019035585bc1f6b2e7814a6cb8f680e  reports/risk-05-k-v5-pilot/data/task_blocks.csv
