@@ -1,5 +1,9 @@
 # CogSci 论文取舍｜过去选得稳，今天该怎样替他选？
 
+## 2026-12-26 夜｜新稿以选择情境及证据归属为中心
+
+[论文英文工作稿](../paper/manuscript.md) · [中文决定和六页结构](../paper/decision.md) · [K 组 24 问实测](../reports/risk-05-k-menu-24/results/README.md)。换标签后，先前两组的多数反转都消失了。现有数据支持报告行为和识别限制，无法建立稳定的个人偏好迁移。放下“少落空或少波动”作为当前投稿题目。下文保留历史方案。
+
 **2026-12-25 更新**　[三份评审综合与新实验草案](../reports/risk-05-synthesis/README.md)。优先检验相同记录在不同可选菜单与决定权下如何影响代选。分配记录仍有残余影响。旧 256 问暂缓，无付费授权。下文保留历史判断。
 **工作题目**　少落空，还是少波动？代理决策中风险偏好的迁移
 *Fewer Failures or Less Variability? Transferring Risk Preferences in Delegated Choice*

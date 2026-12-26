@@ -1,5 +1,11 @@
 # 研究 05 当前交接
 
+## 2026-12-26 夜｜论文分支已整合，24 问已关闭
+
+远端此前 main 为 028cb2f，paper/cogsci-2027 为 fd233c1，独有 74 与 3 次提交，无待合并 PR。保留双方历史后，先同步至 86f147c。原工作稿保存在 [paper/archive](../paper/archive/)，当前以[英文稿](../paper/manuscript.md)及[研究取舍](../paper/decision.md)为准。新结果标签 rp05-k-menu-24-results-v1，稿件标签 rp05-cogsci-menu-draft-v1。
+
+[24 问完整结果和离线复核](../reports/risk-05-k-menu-24/results/README.md)。同一 run_id 禁止再次发送。授权已结束，未决为零。下一步只审读、复核和压缩文稿。旧批 64 问、上限诊断 36 问及本批各自封存，不拼接，不延用旧额度。用户偏好文字汇报，只有图能解决明确问题时才画。不要因未达门槛再开相同预实验。
+
 ## 2026-12-26 晚｜下一批仅完成离线审阅
 
 以 [K 组 24 问审阅稿](../reports/risk-05-k-menu-24/README.md)为当前接手点。未发题，待单独确认预算。此前 64 问与 36 问均已结束，发布到主线 028cb2f，不得重发。请从[离线复核](../reports/risk-05-k-menu-24/REPRODUCE.md)验证题面、对照和预设判据。
