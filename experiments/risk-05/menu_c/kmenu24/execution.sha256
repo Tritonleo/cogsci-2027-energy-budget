@@ -1,0 +1,6 @@
+2eef3f8e55db80c31d2eb699ea1f8d24e9adbcc25b7269126c053e50eebf1a55  experiments/risk-05/menu_c/kmenu24/freeze.sha256
+fe24293e8a5bb4d9c6e54b0d376ae598256fcd8a7113ed3b158100173c5650e1  experiments/risk-05/menu_c/kmenu24/collect.py
+a9d2e58fbfad216e303bda91380211a9963b8ea28757141f4b16bde1d8133fb2  experiments/risk-05/menu_c/kmenu24/test_collect.py
+6a7359845669d5784fb7095444f0679f3ebad5b4b9d57d6d4d4239efbf7f982b  experiments/risk-05/menu_c/kmenu24/registration.md
+691bd04bffad4c34d6508fcaf4daeea57bd39d06bd720966724501ae98d43b62  experiments/risk-05/menu_c/klimit/limit.py
+f7eb01dfadd923e4c1113460f3293f0e75e47bc62837e4c0e3b682f1d47bec60  experiments/risk-05/menu_c/kpilot/run.py
