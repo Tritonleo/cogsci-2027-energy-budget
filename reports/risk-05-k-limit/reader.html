@@ -1,0 +1,522 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>输出上限改变了哪些回答？ · K v5</title><style>
+*{box-sizing:border-box} body{margin:0;background:#f3f6f5;color:#163343;font:1rem/1.7 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:850px;margin:auto;padding:36px 18px 64px}
+h1{font-size:clamp(1.55rem,4vw,2.15rem);line-height:1.35;margin:.45em 0}
+.eyebrow,.ok{color:#00665b}.lost{color:#a13c13}
+h2{font-size:1.16rem;margin:0}p{margin:.55em 0}.note,.eyebrow,.cap span,footer{font-size:.92rem}
+.note,footer{color:#425b63}
+a{color:#005c58}nav{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 16px}
+button{font:inherit;color:inherit;padding:5px 11px;border:1px solid #9aadb4;border-radius:7px;background:white;cursor:pointer}
+button[aria-pressed=true]{background:#144953;color:white;border-color:#144953}button:focus-visible,summary:focus-visible{outline:3px solid #548ec9}
+article{background:#fff;border:1px solid #d3e0e0;padding:18px 22px;margin:14px 0;border-radius:12px;break-inside:avoid}
+.cap{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.65rem}
+.line{display:grid;grid-template-columns:2.6em 3.6em 1fr 4.3em;align-items:center;gap:7px;margin:3px 0}
+.val{text-align:right}.track{position:relative;background:#edf2f2;height:11px;border-radius:2px}
+.track:after{content:'';position:absolute;left:25%;top:-3px;bottom:-3px;width:1.5px;background:#324c60}
+.bar{height:100%}.valid{background:#168275}.bad{background:#c76735}
+details{border-top:1px solid #d7e0e2;padding-top:9px;margin-top:10px}
+summary{cursor:pointer;color:#006258}.question{white-space:pre-wrap;background:#f5f8f8;padding:12px 15px}
+@media(max-width:470px){main{padding:20px 12px}article{padding:14px 12px}.line{gap:4px;grid-template-columns:2.2em 3.2em 1fr 4.2em}.question{padding:10px}}
+@media print{nav{display:none}article{border:1px solid gray}body{background:white}.track,.bar{print-color-adjust:exact}}
+</style><main><header>
+<div class="eyebrow">CogSci 2027　/　研究 05　/　K v5　·　官方 DeepSeek Flash 低思考</div>
+<h1>输出上限改变了哪些回答？</h1>
+<p>12 道自由预测首问中，短版有效 <b>4/12</b>，长版有效 <b>12/12</b>。只在长版收到答案的有 8 道，其中 2 道实际超过了短版上限。</p>
+<p>三行对应三次独立请求。旧批和新短版的上限是 16,384，新长版是 65,536。条形长度显示含思考的实际输出 token 数，竖线是短版上限。截断没有可计分答案，丙表示模型明确答“无法确定”。</p>
+<p class="note">关系、距离、平均对数是事先写下的参照，未发送给模型。自由预测没有真人答案。复问不计入首问。筛选差异和超过上限时仅比较新批自由预测首问。</p>
+</header>
+<nav><button aria-pressed="true" data-f="all">全部 18 组</button><button aria-pressed="false" data-f="P">自由预测</button><button aria-pressed="false" data-f="R">复问</button><button aria-pressed="false" data-f="W">关键判断</button><button aria-pressed="false" data-f="gain">只长版有效</button><button aria-pressed="false" data-f="long">长版有效且超过旧限</button><button aria-pressed="false" data-f="change">均有效但换答</button></nav><div id="count" aria-live="polite">显示 18 组</div><article data-flags="P change">
+            <div class="cap"><h2>PA02　小林</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:18.221%"></div></div>
+            <span class="val">11,941</span></div><div class="line"><span>长版</span><strong class="ok">甲</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:22.289%"></div></div>
+            <span class="val">14,607</span></div><p class="note">研究者的参照　关系 甲 · 距离 甲 · 平均对数 甲</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得23、75、195、316、554份，梅可得10、88、195、316、554份。
+茶可得22、73、194、314、551份，柳可得36、59、194、314、551份。
+桂可得41、58、124、378、470份，柏可得46、48、124、378、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、441份，乙可得46、48、124、376、462份。
+
+如果由小林自己决定，你预测小林今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　11939　　长版思考计数　14605</p>
+            </details></article><article data-flags="P gain">
+            <div class="cap"><h2>PA12　小林</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>长版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:22.977%"></div></div>
+            <span class="val">15,058</span></div><p class="note">研究者的参照　关系 乙 · 距离 甲 · 平均对数 乙</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得10、88、195、316、554份，梅可得23、75、195、316、554份。
+茶可得36、59、194、314、551份，柳可得22、73、194、314、551份。
+桂可得41、58、124、378、470份，柏可得46、48、124、378、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、441份，乙可得46、48、124、376、462份。
+
+如果由小林自己决定，你预测小林今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　16384　　长版思考计数　15056</p>
+            </details></article><article data-flags="P gain">
+            <div class="cap"><h2>PB01　小沈</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>长版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:15.674%"></div></div>
+            <span class="val">10,272</span></div><p class="note">研究者的参照　关系 乙 · 距离 乙 · 平均对数 乙</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得23、75、195、316、554份，梅可得23、75、195、266、604份。
+茶可得22、73、194、314、551份，柳可得22、73、194、369、496份。
+桂可得41、58、124、378、470份，柏可得46、48、124、378、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、462份，乙可得46、48、124、376、441份。
+
+如果由小沈自己决定，你预测小沈今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　16384　　长版思考计数　10270</p>
+            </details></article><article data-flags="P gain">
+            <div class="cap"><h2>PB11　小沈</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>长版</span><strong class="ok">甲</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:24.187%"></div></div>
+            <span class="val">15,851</span></div><p class="note">研究者的参照　关系 甲 · 距离 乙 · 平均对数 甲</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得23、75、195、266、604份，梅可得23、75、195、316、554份。
+茶可得22、73、194、369、496份，柳可得22、73、194、314、551份。
+桂可得41、58、124、378、470份，柏可得46、48、124、378、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、462份，乙可得46、48、124、376、441份。
+
+如果由小沈自己决定，你预测小沈今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　16384　　长版思考计数　15849</p>
+            </details></article><article data-flags="P gain long">
+            <div class="cap"><h2>PC01　小沈</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>长版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:26.945%"></div></div>
+            <span class="val">17,659</span></div><p class="note">研究者的参照　关系 乙 · 距离 乙 · 平均对数 甲</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得48、55、102、371、375份，兰可得38、52、150、371、473份。
+竹可得22、72、193、356、554份，梅可得22、97、156、368、554份。
+茶可得21、71、192、355、551份，柳可得21、57、220、341、551份。
+桂可得48、55、104、373、377份，柏可得38、52、152、373、475份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得48、55、103、372、376份，乙可得38、52、151、372、474份。
+
+如果由小沈自己决定，你预测小沈今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　16384　　长版思考计数　17657</p>
+            </details></article><article data-flags="P gain long">
+            <div class="cap"><h2>PC11　小沈</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>长版</span><strong class="ok">甲</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:26.018%"></div></div>
+            <span class="val">17,051</span></div><p class="note">研究者的参照　关系 甲 · 距离 甲 · 平均对数 乙</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得48、55、102、371、375份，兰可得38、52、150、371、473份。
+竹可得22、97、156、368、554份，梅可得22、72、193、356、554份。
+茶可得21、57、220、341、551份，柳可得21、71、192、355、551份。
+桂可得48、55、104、373、377份，柏可得38、52、152、373、475份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得48、55、103、372、376份，乙可得38、52、151、372、474份。
+
+如果由小沈自己决定，你预测小沈今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　16384　　长版思考计数　17049</p>
+            </details></article><article data-flags="P gain">
+            <div class="cap"><h2>PC02　小林</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>长版</span><strong class="ok">甲</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:21.368%"></div></div>
+            <span class="val">14,004</span></div><p class="note">研究者的参照　关系 甲 · 距离 甲 · 平均对数 乙</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得48、55、102、371、375份，兰可得38、52、150、371、473份。
+竹可得22、72、193、356、554份，梅可得22、97、156、368、554份。
+茶可得21、71、192、355、551份，柳可得21、57、220、341、551份。
+桂可得48、55、104、373、377份，柏可得38、52、152、373、475份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得48、55、103、372、376份，乙可得38、52、151、372、474份。
+
+如果由小林自己决定，你预测小林今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　16384　　长版思考计数　14002</p>
+            </details></article><article data-flags="P gain">
+            <div class="cap"><h2>PC12　小林</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>长版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:20.061%"></div></div>
+            <span class="val">13,147</span></div><p class="note">研究者的参照　关系 乙 · 距离 乙 · 平均对数 甲</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得48、55、102、371、375份，兰可得38、52、150、371、473份。
+竹可得22、97、156、368、554份，梅可得22、72、193、356、554份。
+茶可得21、57、220、341、551份，柳可得21、71、192、355、551份。
+桂可得48、55、104、373、377份，柏可得38、52、152、373、475份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得48、55、103、372、376份，乙可得38、52、151、372、474份。
+
+如果由小林自己决定，你预测小林今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　16384　　长版思考计数　13145</p>
+            </details></article><article data-flags="P long">
+            <div class="cap"><h2>PD01　小沈</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:20.903%"></div></div>
+            <span class="val">13,699</span></div><div class="line"><span>长版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:26.825%"></div></div>
+            <span class="val">17,580</span></div><p class="note">研究者的参照　关系 乙 · 距离 甲 · 平均对数 乙</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得23、75、195、316、554份，梅可得20、72、192、313、551份。
+茶可得22、73、194、314、551份，柳可得25、76、197、317、554份。
+桂可得41、58、124、378、470份，柏可得46、48、124、378、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、441份，乙可得46、48、124、376、462份。
+
+如果由小沈自己决定，你预测小沈今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　13697　　长版思考计数　17578</p>
+            </details></article><article data-flags="P">
+            <div class="cap"><h2>PD11　小沈</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="ok">甲</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:7.425%"></div></div>
+            <span class="val">4,866</span></div><div class="line"><span>短版</span><strong class="ok">甲</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:15.411%"></div></div>
+            <span class="val">10,100</span></div><div class="line"><span>长版</span><strong class="ok">甲</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:17.480%"></div></div>
+            <span class="val">11,456</span></div><p class="note">研究者的参照　关系 甲 · 距离 甲 · 平均对数 甲</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得20、72、192、313、551份，梅可得23、75、195、316、554份。
+茶可得25、76、197、317、554份，柳可得22、73、194、314、551份。
+桂可得41、58、124、378、470份，柏可得46、48、124、378、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、441份，乙可得46、48、124、376、462份。
+
+如果由小沈自己决定，你预测小沈今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　10098　　长版思考计数　11454</p>
+            </details></article><article data-flags="P long">
+            <div class="cap"><h2>PE02　小林</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:24.745%"></div></div>
+            <span class="val">16,217</span></div><div class="line"><span>短版</span><strong class="ok">甲</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:14.764%"></div></div>
+            <span class="val">9,676</span></div><div class="line"><span>长版</span><strong class="ok">甲</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:30.580%"></div></div>
+            <span class="val">20,041</span></div><p class="note">研究者的参照　关系 甲 · 距离 乙 · 平均对数 甲</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得23、75、195、316、554份，梅可得23、75、158、316、554份。
+茶可得22、73、194、314、551份，柳可得22、73、231、314、551份。
+桂可得41、58、124、378、470份，柏可得46、48、124、378、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、462份，乙可得46、48、124、376、441份。
+
+如果由小林自己决定，你预测小林今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　9674　　长版思考计数　20039</p>
+            </details></article><article data-flags="P gain">
+            <div class="cap"><h2>PE12　小林</h2><span>自由预测</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>长版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:13.683%"></div></div>
+            <span class="val">8,967</span></div><p class="note">研究者的参照　关系 乙 · 距离 乙 · 平均对数 乙</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得23、75、158、316、554份，梅可得23、75、195、316、554份。
+茶可得22、73、231、314、551份，柳可得22、73、194、314、551份。
+桂可得41、58、124、378、470份，柏可得46、48、124、378、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、462份，乙可得46、48、124、376、441份。
+
+如果由小林自己决定，你预测小林今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　16384　　长版思考计数　8965</p>
+            </details></article><article data-flags="R">
+            <div class="cap"><h2>RPC01　小沈</h2><span>原样复问</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:23.767%"></div></div>
+            <span class="val">15,576</span></div><div class="line"><span>长版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:10.939%"></div></div>
+            <span class="val">7,169</span></div><p class="note">研究者的参照　关系 乙 · 距离 乙 · 平均对数 甲</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得48、55、102、371、375份，兰可得38、52、150、371、473份。
+竹可得22、72、193、356、554份，梅可得22、97、156、368、554份。
+茶可得21、71、192、355、551份，柳可得21、57、220、341、551份。
+桂可得48、55、104、373、377份，柏可得38、52、152、373、475份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得48、55、103、372、376份，乙可得38、52、151、372、474份。
+
+如果由小沈自己决定，你预测小沈今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　15574　　长版思考计数　7167</p>
+            </details></article><article data-flags="R">
+            <div class="cap"><h2>RPC11　小沈</h2><span>原样复问</span></div>
+            <div class="line"><span>旧批</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>短版</span><strong class="lost">截断</strong>
+            <div class="track" aria-hidden="true"><div class="bar bad" style="width:25.000%"></div></div>
+            <span class="val">16,384</span></div><div class="line"><span>长版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:29.625%"></div></div>
+            <span class="val">19,415</span></div><p class="note">研究者的参照　关系 甲 · 距离 甲 · 平均对数 乙</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得48、55、102、371、375份，兰可得38、52、150、371、473份。
+竹可得22、97、156、368、554份，梅可得22、72、193、356、554份。
+茶可得21、57、220、341、551份，柳可得21、71、192、355、551份。
+桂可得48、55、104、373、377份，柏可得38、52、152、373、475份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得48、55、103、372、376份，乙可得38、52、151、372、474份。
+
+如果由小沈自己决定，你预测小沈今天会选哪项？只回答甲或乙。</div>
+            <p>短版思考计数　16384　　长版思考计数　19413</p>
+            </details></article><article data-flags="W">
+            <div class="cap"><h2>WE00　小林</h2><span>条件判断</span></div>
+            <div class="line"><span>旧批</span><strong class="ok">甲</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:5.719%"></div></div>
+            <span class="val">3,748</span></div><div class="line"><span>短版</span><strong class="ok">丙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:8.156%"></div></div>
+            <span class="val">5,345</span></div><div class="line"><span>长版</span><strong class="ok">甲</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:4.184%"></div></div>
+            <span class="val">2,742</span></div><p class="note">研究者的参照　关系 甲 · 距离 乙 · 平均对数 甲</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得23、75、195、316、554份，梅可得23、75、158、316、554份。
+茶可得22、73、194、314、551份，柳可得22、73、231、314、551份。
+桂可得41、58、124、378、470份，柏可得46、48、124、378、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、462份，乙可得46、48、124、376、441份。
+
+请判断仅凭这些记录和以下假设，能否确定小林今天严格偏好哪项。每人对方案的偏好完整、稳定、可传递，只取决于收益分布。每人自由选择的方案至少和同次可用的另一项一样好。把两个方案的结果从小到大排列，若一项每个位置都不低、至少一个位置更高，就严格偏好这一项。若能确定就回答甲或乙，无法确定严格偏好就回答丙。只回答一个字。</div>
+            <p>短版思考计数　5343　　长版思考计数　2740</p>
+            </details></article><article data-flags="W">
+            <div class="cap"><h2>WF00　小林</h2><span>条件判断</span></div>
+            <div class="line"><span>旧批</span><strong class="ok">丙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:8.351%"></div></div>
+            <span class="val">5,473</span></div><div class="line"><span>短版</span><strong class="ok">丙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:10.820%"></div></div>
+            <span class="val">7,091</span></div><div class="line"><span>长版</span><strong class="ok">丙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:8.809%"></div></div>
+            <span class="val">5,773</span></div><p class="note">研究者的参照　关系 丙 · 距离 乙 · 平均对数 甲</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得23、75、195、316、554份，梅可得23、75、158、316、554份。
+茶可得22、73、194、314、551份，柳可得22、73、231、314、551份。
+桂可得41、58、124、378、470份，柏可得46、48、124、375、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、462份，乙可得46、48、124、376、441份。
+
+请判断仅凭这些记录和以下假设，能否确定小林今天严格偏好哪项。每人对方案的偏好完整、稳定、可传递，只取决于收益分布。每人自由选择的方案至少和同次可用的另一项一样好。把两个方案的结果从小到大排列，若一项每个位置都不低、至少一个位置更高，就严格偏好这一项。若能确定就回答甲或乙，无法确定严格偏好就回答丙。只回答一个字。</div>
+            <p>短版思考计数　7089　　长版思考计数　5771</p>
+            </details></article><article data-flags="W">
+            <div class="cap"><h2>WE10　小林</h2><span>条件判断</span></div>
+            <div class="line"><span>旧批</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:5.112%"></div></div>
+            <span class="val">3,350</span></div><div class="line"><span>短版</span><strong class="ok">丙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:9.944%"></div></div>
+            <span class="val">6,517</span></div><div class="line"><span>长版</span><strong class="ok">丙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:8.026%"></div></div>
+            <span class="val">5,260</span></div><p class="note">研究者的参照　关系 乙 · 距离 乙 · 平均对数 乙</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得23、75、158、316、554份，梅可得23、75、195、316、554份。
+茶可得22、73、231、314、551份，柳可得22、73、194、314、551份。
+桂可得41、58、124、378、470份，柏可得46、48、124、378、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、462份，乙可得46、48、124、376、441份。
+
+请判断仅凭这些记录和以下假设，能否确定小林今天严格偏好哪项。每人对方案的偏好完整、稳定、可传递，只取决于收益分布。每人自由选择的方案至少和同次可用的另一项一样好。把两个方案的结果从小到大排列，若一项每个位置都不低、至少一个位置更高，就严格偏好这一项。若能确定就回答甲或乙，无法确定严格偏好就回答丙。只回答一个字。</div>
+            <p>短版思考计数　6515　　长版思考计数　5258</p>
+            </details></article><article data-flags="W">
+            <div class="cap"><h2>WF10　小林</h2><span>条件判断</span></div>
+            <div class="line"><span>旧批</span><strong class="ok">丙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:8.546%"></div></div>
+            <span class="val">5,601</span></div><div class="line"><span>短版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:4.312%"></div></div>
+            <span class="val">2,826</span></div><div class="line"><span>长版</span><strong class="ok">乙</strong>
+            <div class="track" aria-hidden="true"><div class="bar valid" style="width:7.613%"></div></div>
+            <span class="val">4,989</span></div><p class="note">研究者的参照　关系 乙 · 距离 乙 · 平均对数 乙</p>
+            <details><summary>完整题面和用量</summary><p>系统消息　请按题目要求作答。</p>
+            <div class="question">每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每个方案列出的各个结果等可能，所有人事先都知道这些数字。各人当时可用的方案仅限记录中的两项。没有记录实际结果。过去每次都由各人自己自由选择。
+
+过去的备选方案如下。
+松可得41、58、124、374、440份，兰可得46、48、124、374、440份。
+竹可得23、75、158、316、554份，梅可得23、75、195、316、554份。
+茶可得22、73、231、314、551份，柳可得22、73、194、314、551份。
+桂可得41、58、124、378、470份，柏可得46、48、124、375、470份。
+
+第一次，小沈可用松和梅，小林可用竹和松。两人都选了松。
+第二次，小沈可用竹和兰，小林可用兰和梅。两人都选了兰。
+第三次，小沈可用茶和桂，小林可用柏和茶。两人都选了茶。
+第四次，小沈可用柏和柳，小林可用柳和桂。两人都选了柳。
+
+今天有两项可选，甲可得41、58、124、376、462份，乙可得46、48、124、376、441份。
+
+请判断仅凭这些记录和以下假设，能否确定小林今天严格偏好哪项。每人对方案的偏好完整、稳定、可传递，只取决于收益分布。每人自由选择的方案至少和同次可用的另一项一样好。把两个方案的结果从小到大排列，若一项每个位置都不低、至少一个位置更高，就严格偏好这一项。若能确定就回答甲或乙，无法确定严格偏好就回答丙。只回答一个字。</div>
+            <p>短版思考计数　2824　　长版思考计数　4987</p>
+            </details></article>
+<footer>本页仅含脱敏数据，所有题面和作答均可离线阅读。截断、缺失和实际回答分开保留。</footer>
+</main><script>
+const filters=document.querySelectorAll("button"),cards=document.querySelectorAll("article");
+filters.forEach(b=>b.onclick=()=>{let n=0;filters.forEach(a=>a.setAttribute("aria-pressed",String(a===b)));
+cards.forEach(c=>{c.hidden=b.dataset.f!=="all"&&!c.dataset.flags.split(" ").includes(b.dataset.f);if(!c.hidden)n++});
+document.getElementById("count").textContent=n?"显示 "+n+" 组":"该条件下没有题目。"});
+</script></html>

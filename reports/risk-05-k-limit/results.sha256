@@ -1,0 +1,14 @@
+f5d95385feba905161035126e326943dd62dd0c3241505fa5c7e67ece1fe2efe  experiments/risk-05/menu_c/klimit/freeze.sha256
+9a80e7a1267e30aa99b34f109bd3b14aa12ca3bc385e82f4f9fc6ca70bf09296  experiments/risk-05/menu_c/klimit/limit_reader.py
+948b259cf12ca2d01d27e357934a183296419a5d62d1a286aa0c816a7c52dc03  experiments/risk-05/menu_c/klimit/menu_check.py
+f238ab9ef8dba491f0cfefa14d207877756229fad7da892ca35501f00d9da6c8  experiments/risk-05/menu_c/klimit/review.py
+9156b7a68353ea7275c60ca12b2de7c5fdc19ce7b938e0ebeaaebcbd4d4898d3  experiments/risk-05/menu_c/klimit/test_review.py
+80995bd5547f0122ac381bf79eb0ac3da68c2f6c43e99bdbf031a90312640985  experiments/risk-05/menu_c/klimit/test_limit.py
+7932ad03a3f6bd5b65c09062383435c8ea084fce5f6d0e6b35675e4bd4282db5  reports/risk-05-k-limit/README.md
+70fcb57af176d891bd3a4c19c5245ba1eb255bc19d1f7d0723e63842f98182ec  reports/risk-05-k-limit/REPRODUCE.md
+96ea8520846367d0aeba0f1114b9b4040859ac8ee0893ac00860e2e1cbeccaf3  reports/risk-05-k-limit/next-offline.md
+d265398bd9dabae47e41c344a11e3fc7abcb8a6daf276b84c1820bc06ecd0fb4  reports/risk-05-k-limit/reader.html
+20f4a9c02c405a013a7cc74653e043ca99656db50145b4bc337217a2631542d0  reports/risk-05-k-limit/data/costs.csv
+6dedafc8f2a32824d739a57b99055af44b862b3bf8bde9234e6096f44df984b6  reports/risk-05-k-limit/data/items.csv
+26b5e5c9145f65ea75d1218de6d812f8e03de8c13309bece700dfb9c4d7cb02c  reports/risk-05-k-limit/data/observations.csv
+f725d254303a099785cf418099a3bb301ae418862830db9254afe994f0869eac  reports/risk-05-k-limit/data/summary.json
