@@ -1,0 +1,9 @@
+﻿index,id,repeat,state,finish,answer,input,cached,output,thinking,factor,upper_micro,estimate_e8
+1,G19-11A,1,settled,stop,乙,298,0,7018,7016,1,28370,2837000
+2,G19-00A,1,settled,stop,甲,298,0,8292,8290,1,33466,3346600
+3,G19-10A,1,settled,stop,乙,298,0,5996,5994,1,24282,2428200
+4,G19-01A,1,settled,stop,甲,298,0,4466,4464,1,18162,1816200
+5,G17-11A,1,pending,,,,,,,,532480,
+6,G17-00A,1,pending,,,,,,,,532480,
+7,G17-10A,1,pending,,,,,,,,532480,
+8,G17-01A,1,pending,,,,,,,,532480,
