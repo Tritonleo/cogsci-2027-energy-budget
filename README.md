@@ -1,5 +1,7 @@
 # 相同的选择，不同的备选项｜什么改变了模型对一个人的预测？
 
+**2026-12-27｜[论文修订与理论推导](paper/decision.md)**　[英文稿](paper/manuscript.md)区分比较归属、复问稳定性和偏好推断。事后证明在 24 组中后验抽样与均值捷径可逐题等价，另给出打破等价的单向条件。既有判据及 1,600 条实答未变。双栏匿名稿六页加一页文献，尚未投稿。
+
 **2026-12-27 晚｜[Kimi 800 问独立复核](reports/risk-05-k-final-kimi/RESULTS.md)** · [逐题实答](reports/risk-05-k-final-kimi/tables/questions_answers.csv) · [两家按组对照](reports/risk-05-k-final-kimi/tables/group_comparison.csv)
 
 同一套题上，两种官方配置的预测都对被问者的历史更敏感，但复问分歧率为 Kimi 28.65%、DeepSeek 2.08%。Kimi 的关系参照与绝对距离匹配只在四组冲突，分别获 33 和 31 次支持。两批独立计分。
