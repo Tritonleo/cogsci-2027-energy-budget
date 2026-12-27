@@ -1,15 +1,15 @@
-# 论文工作区　相同的选择，不同的备选项
+# 论文工作区　同样的选择，谁的机会改变了预测？
 
-[英文工作稿](manuscript.md) · [中文主线与实验取舍](decision.md) · [24 问实测](../reports/risk-05-k-menu-24/results/README.md) · [24 问事前审阅稿](../reports/risk-05-k-menu-24/README.md) · [逻辑核验](check_design.py)
+[英文稿](manuscript.md) · [中文主线](decision.md) · [正式实验报告](../reports/risk-05-k-final/RESULTS.md) · [逐题记录](../reports/risk-05-k-final/tables/questions_answers.csv)
 
-2026-12-26。论文分支与主线已互相整合。保留[旧稿全文](archive/outcome-representation-v0.1.md)及[旧写作笔记](archive/working-notes-v0.1.md)。旧笔记的分支状态与相对路径按当时版本理解。旧稿的两项实验、Qwen 与角色对照不再承担新主张，原报告及负结果继续保留。新的中心问题是观察者如何用过去放弃的机会来预测一个人的选择。实验任务始终标明是预测、条件判断还是代选。
+2026-12-27。工作稿使用独立正式实验和旧试点的完整记录。旧 24 问未过门槛，正式实验通过两级判据。两批的多项差别不能用于识别某一项改动的效果。历史文本按当时相对路径理解，原版见标签 rp05-cogsci-menu-draft-v1，另保留[旧试点稿](archive/paired-menus-24-v0.2.md)和[初稿](archive/outcome-representation-v0.1.md)。当前没有新采集授权。
 
 ## 新稿可核查的依据
 
 - [Jern 等 2017](https://doi.org/10.1016/j.cognition.2017.06.017)和[勘误](https://doi.org/10.1016/j.cognition.2018.03.012)提供逆向决策框架。沿用“行动相对哪些可选项提供证据”的问题，不援引未经勘误核实的拟合数字。Regenwetter、Dana 与 Davis-Stober 的[传递性综述](https://doi.org/10.1037/a0021150)说明判定随机选择违反某种偏好性质须格外谨慎。本文不据换答判定人的偏好不传递。
-- [Kim 等](https://arxiv.org/abs/2401.07345v3)用设定偏好生成数据，[Ellis 与 Huang](https://arxiv.org/abs/2603.29317v4)比较真人选择与文字指示。这两篇属于预印本。[Sun 等](https://aclanthology.org/2026.findings-emnlp.2177/)区分情境变化与特定注意机制。以上书目、摘要和投稿页于 2026-12-26 复核。更早的[文献记录](../docs/risk05-evidence-literature.md)保留核对范围。
-- [旧 64 问](../reports/risk-05-k-v5-pilot/README.md)与[上限诊断 36 问](../reports/risk-05-k-limit/README.md)分别报告。新稿的 Kimi 数字只来自旧批 Kimi 的 12 道自由预测首问及 2 道复问。新批只测官方 DeepSeek Flash。版本是采集时的服务别名，不能推定权重始终不变。
-- 在仓库根目录执行 `python3 -B paper/check_design.py`，不需要凭据。验证两人的反向预测、只读前两次的反例、部分交换产生的偏好循环、整套记录独立交叉的相容性和两个差值恒等式。后两项是新推导，不属于 24 问的事前评分。
+- [Kim 等](https://arxiv.org/abs/2401.07345v3)用设定偏好生成数据，[Ellis 与 Huang](https://arxiv.org/abs/2603.29317v4)比较真人选择与文字指示。这两篇属于预印本。[Sun 等](https://aclanthology.org/2026.findings-emnlp.2177/)区分情境变化与特定注意机制。[Zheng 等](https://arxiv.org/abs/2309.03882v4)讨论选择题代号偏差。相关研究摘要于 2026-12-27 复核。更早的[文献记录](../docs/risk05-evidence-literature.md)保留核对范围。
+- [旧 64 问](../reports/risk-05-k-v5-pilot/README.md)与[上限诊断 36 问](../reports/risk-05-k-limit/README.md)分别报告。另有[旧 24 问](../reports/risk-05-k-menu-24/results/README.md)未过预设门槛。新 800 问只测官方 DeepSeek Flash。版本是采集时的服务别名，不能推定权重始终不变。
+- 在仓库根目录执行 `python3 -B paper/check_design.py`，不需要凭据。验证两人的反向预测、只读前两次的反例、部分交换产生的偏好循环、整套记录独立交叉的相容性和两个差值恒等式。这些分析针对旧 24 问。新四格实验以单独冻结的材料及判据为准。
 
 ## 提交前必须办的事
 
@@ -22,9 +22,9 @@
 
 ## 离线复现方式
 
-在完整仓库运行 `python3 -B paper/replay.py` 可独立检查论文中的数字。该脚本直接按每题三次中选择某一实际分布的次数重算差异，不导入原模型采集脚本。运行 `python3 -B paper/operating_characteristics.py` 只会计算未来四格方案的理想化情形，不产生模型回答。
+运行 `python3 -B experiments/risk-05/menu_c/kfinal/crosscheck.py --complete` 和 `python3 -B experiments/risk-05/menu_c/kfinal/verify_report.py` 复核正式实验。完整方法见[复现说明](../reports/risk-05-k-final/tables/README.md)。在完整仓库运行 `python3 -B paper/replay.py` 可独立检查旧试点数字。该脚本直接按每题三次中选择某一实际分布的次数重算差异，不导入原模型采集脚本。运行 `python3 -B paper/operating_characteristics.py` 只计算设计阶段四格方案的理想化情形，不产生模型回答。
 
-双盲复核副本只选下列文件。脚本不包含身份信息或联网入口，仍须在提交前另行检查文本可检索性、托管网址和附件元数据。
+正式数据的最小独立复核使用同层次目录下的 `experiments/risk-05/menu_c/kfinal/crosscheck.py`、`reports/risk-05-k-final/data/` 和 `reports/risk-05-k-final/records/` 中的 JSON、JSONL 及 CSV。运行 crosscheck.py 加 --complete 复核。请勿在盲审包带入采集脚本、Git 元数据、公开项目地址或私有原始回包。旧试点另需以下资料，仍需检查材料的可检索性和附件元数据。
 
 - `paper/check_design.py`、`paper/replay.py`
 - `reports/risk-05-k-v5-pilot/data/items.csv`、`reports/risk-05-k-limit/data/items.csv`

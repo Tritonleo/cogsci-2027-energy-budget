@@ -1,131 +1,132 @@
-# Same Choices, Different Alternatives: What Guides a Model’s Predictions About a Person?
+# Same Choices, Different Alternatives: Whose Opportunities Change a Model’s Predictions?
 
-*Anonymous working manuscript. Exploratory evidence and an identification analysis. No submission has been made.*
+*Anonymous working manuscript. The formal study used a prospective, version-controlled protocol. This draft has not been submitted.*
 
 ## Abstract
 
-What does a choice reveal about a person when the same options were chosen and rejected, but in different pairings? We tested whether a language model’s predictions about a worker changed with those pairings. We constructed two sets of risky choices in which stable preferences and dominance imply opposite predictions across histories. We repeated each prompt three times and reversed the labels of the new options. All 24 responses were valid. The predicted direction held by majority on six of eight prompts, with unanimous responses on three. Changing historical pairings and relabeling options each produced 19 disagreements in 36 comparisons. On trials where the preference benchmark conflicted with choosing the higher mean, each accounted for six responses. We show why simultaneous changes to two workers’ opportunities also leave the source of evidence unidentified. These results limit what a single reversal can establish about preference inference.
+Two people can accept the same jobs and turn down the same alternatives, yet reveal different preferences. What matters is which alternative each person could have taken on each occasion. We independently changed these pairings for a target worker and a second worker while holding both lists fixed. A language model predicted the target’s next choice between risky jobs. We also varied the labels and display order of the new jobs and repeated every prompt. Across 24 sets of payoffs, changing the target’s pairings yielded different predictions in 98.2% of comparisons. Changing the other worker’s pairings, changing labels, changing display order, and repeating a prompt each yielded 2.1%. The responses agreed with a preference benchmark on 760 of 768 trials. A rule checking a single kind of local comparison predicted exactly the same directions. The experiment identifies whose opportunities guide predictions while leaving open how much of a preference ordering the observer needs to recover.
 
-**Keywords** preference inference, inverse decision-making, risky choice, choice sets, response variability
+**Keywords** preference inference, inverse decision-making, choice sets, risky choice, language models
 
-## What did the choice reveal?
+## What can be learned from an unchosen job?
 
-Two workers have always accepted the same jobs. Each turned down a particular contract exactly once. One rejected it in favor of the first job. The other rejected it in favor of the second. Knowing the list of accepted contracts and the list of rejected contracts would erase this distinction. Can an observer preserve the link between a particular person's choice and the alternative available on that occasion?
+Lin turned down a job called Plum. So did Shen. Both accepted Pine, Orchid, Tea, and Willow, in that order. Lin chose Pine over Plum. Shen chose Tea over Plum. An observer who records only which jobs the workers accepted and declined would have identical evidence about both. An observer who keeps track of the choices each person could have made might predict different decisions for them tomorrow.
 
-In inverse decision-making, an observer uses a model of how preferences generate actions to interpret what an action reveals. An alternative matters because a decision maker could have selected it. Human observers distinguish choices by their evidential strength and allow for imperfect maximization (Jern et al., 2017, 2018). We use this account to derive predictions about information use in a different observer, a language model. Context effects in product choice can persist in language models even when a theory’s predicted pattern of attention shifts is absent (Sun et al., 2026). The experiment makes no assumption that the two kinds of observers share an implementation.
+In inverse decision-making, an observer interprets an action by considering how likely different preferences would make that action given the available alternatives. People judge some choices to be stronger evidence of preferences than others and need not assume perfect maximization (Jern et al., 2017, 2018). This account motivates a question about a different observer, a language model. Which parts of a record influence a prediction about a particular person? The theory supplies testable hypotheses about behavior. Testing them requires no premise that human and artificial observers share an internal mechanism.
 
-Existing model studies ask how much a sequence of decisions reveals about an individual. Kim et al. (2026) evaluated recommendations against optimal choices under known preference parameters. Ellis and Huang (2026) compared the predictive value of human choices and instructions. Here we hold the number of records, the sequence of selected options and even the set of rejected options constant. We vary which rejected option was paired with which selection. This manipulation distinguishes a representation of history as a list of outcomes from one sensitive to the comparisons available to an individual. Even a successful contrast may be compatible with a very sparse representation.
+One way to study preference learning is to generate choices from known parameters and evaluate recommendations against their implied optima (Kim et al., 2026). Another compares how well human choices and verbal instructions communicate preferences (Ellis & Huang, 2026). Our intervention holds fixed both the number and identities of the chosen and rejected items. If a prediction changes, it matters which available alternative accompanied which choice. To isolate whose evidence matters, we change those pairings for two people independently.
 
-Two problems arise in interpreting such a contrast. First, a single reversal across prompts can arise from response variability. Second, changing the opportunities of two people together can obscure whose evidence drove a prediction. We give a constructive account of the second problem and estimate the first using repeated, independently initiated sessions. As in research on stochastic choice (Regenwetter et al., 2011), the logical properties of a reference ordering and variability in observed responses must be addressed separately.
+Three distinctions motivate the design. First, apparent sensitivity to a person’s opportunities can also arise from using someone else’s history. Second, changing a response label or its position can change model responses (Zheng et al., 2024). Observing a reversal after changing the evidence is informative only in light of changes under unrelated perturbations and ordinary repetition. Third, many computations can give the same predictions. Even when a change in context reliably alters behavior, a particular account of how the observer processes that context may remain unsupported (Sun et al., 2026). We show this ambiguity constructively.
 
-## Which comparisons matter?
+## Deriving a prediction from a comparison
 
-### A worked example
+Two workers independently choose jobs. Each job pays according to the number of samples that pass inspection. A job has three equiprobable yields, known before the choice. The workers face no constraints across occasions. No realized yields are reported. Table 1 gives a complete numerical example. The letters X and Y are analytic names. The prompt used two Chinese response labels.
 
-Two fictitious workers, Shen and Lin, choose independently between jobs. Each job pays the number of accepted samples. Its five possible yields are equally likely. Both workers know the alternatives, each job is settled separately, and no realized outcomes are reported. Each worker picks S, L, T, and W, in that order. We ask which new job Shen would choose. The symbols below abbreviate the Chinese names in one translated item.
+**Table 1. One set of jobs and histories.** Each person chooses the job in the first column. History 0 or 1 determines the rejected alternative. Both histories include exactly the same eight jobs.
 
-|Job|Five equiprobable yields|
-|---|---|
-|S (松)|541, 558, 624, 874, 940|
-|L (兰)|546, 548, 624, 874, 940|
-|T (茶)|522, 573, 731, 814, 1051|
-|W (柳)|522, 573, 694, 814, 1051|
-|Bamboo (竹)|523, 575, 658, 816, 1054|
-|Plum (梅)|523, 575, 695, 816, 1054|
-|Laurel (桂)|541, 558, 624, 878, 982|
-|Cypress (柏)|546, 548, 624, 878, 970|
-|New A|541, 558, 624, 876, 980|
-|New B|546, 548, 624, 876, 941|
+|Chosen job|Yields|Rejected in 0|Rejected in 1|
+|---|---|---|---|
+|Pine|50, 145, 209|Plum|Laurel|
+|Orchid|71, 114, 172|Laurel|Bamboo|
+|Tea|48, 161, 268|Bamboo|Plum|
+|Willow|82, 119, 173|Cypress|Cypress|
 
-In history 0 the rejected jobs are Plum, Bamboo, Laurel and Cypress. In history 1 they are Bamboo, Plum, Cypress and Laurel. Thus every job appears equally often in both histories. Each position of the ordered payoff vector, as well as its mean, variance and range, gives the same direction of comparison between the chosen and rejected jobs on each occasion across histories. The new jobs trade a higher minimum against a higher mean.
+|Other job|Yields|Other job|Yields|
+|---|---|---|---|
+|Plum|74, 120, 178|Laurel|55, 126, 194|
+|Bamboo|53, 154, 215|Cypress|43, 150, 214|
+|New X|52, 150, 214|New Y|73, 119, 173|
 
-### Deriving a directional benchmark
+Suppose a worker has stable, transitive preferences over distributions, regards the chosen job as at least as good as the alternative, and strictly prefers a distribution that is weakly better at every rank and strictly better at some rank. The first choice in history 0 then implies
 
-Assume stable, transitive preferences over distributions. Voluntary choice reveals weak preference. An option with at least as large a yield at every rank and a larger yield at some rank is strictly preferred. The two histories then license opposite predictions. The weak links below are observed choices. The strict links follow from the payoff vectors.
+**X ≻ Pine ≽ Plum ≻ Y.**
 
-- History 0 gives **A ≻ S ≽ Plum ≻ W ≽ Cypress ≻ B**.
-- History 1 gives **B ≻ L ≽ Plum ≻ W ≽ Laurel ≻ A**.
+X pays 2, 5, and 5 more than Pine across ranks. Plum pays 1, 1, and 5 more than Y. Only the middle comparison comes from the worker’s decision. The second choice in history 1 instead implies
 
-For example, in history 0, A improves on S only in the two highest outcomes, by 2 and 40. Plum improves on W at every rank. Cypress improves on B in the two highest outcomes by 2 and 29. The comparison uses only Shen's choices in the first and fourth rounds. History 1 requires the second and fourth. No risk coefficient or parametric utility function is needed. We verified consistency of both histories and uniqueness of the direction by computing the transitive closure of the directed comparisons. The prediction prompt supplies none of these assumptions. An observer could allow for noisy choices or use a different rule. Concordance measures agreement with this conditional benchmark. There is no observed subsequent choice by a real person.
+**Y ≻ Orchid ≽ Bamboo ≻ X.**
 
-A seemingly natural control would exchange just the first two rejected jobs while leaving the final pair unchanged. In this example it would imply L ≽ Plum ≻ W ≽ Cypress ≻ L. Reversing only the final pair also gives a cycle. Both partial exchanges create contradictions in each of the two numerical sets used here. They cannot isolate evidence use while preserving the reference assumptions.
+This reversal requires no specific utility function. The assumptions were absent from the prompt. No subsequent human choice was observed. We measure concordance with this conditional prediction.
 
-### Predictions that diverge and predictions that coincide
+## Why independent changes matter
 
-A model using only chosen jobs, the unordered set of rejected jobs or a fixed statistic of today's outcomes predicts no change in physical choice across histories. A fixed response label predicts a change of physical choice when labels are reversed. We also compare two families of pair-sensitive rules defined before the repeated test.
+Let pᵢⱼ denote the probability of predicting X when the target has history i and the other worker has history j. Suppose the only observations were 01 and 10. Following the target predicts X and then Y. Looking up the other worker’s direction and reversing it makes the same predictions. Perfect repeatability would leave these accounts tied.
 
-The first finds the larger mean log yield among the first two rejected jobs. It takes the job chosen on that occasion as an anchor and predicts the new option closest in mean log yield. This is a specified matching algorithm with a zero background endowment. A result against it would leave other utility models open. A second family finds an early rejected job dominating a later chosen job, then anchors on the job selected instead of that early rejection. It minimizes the sum of absolute rankwise differences, a version halving the weight on the maximum, or absolute differences after a log transform. All three variants make identical predictions on these items. In the example, S is the anchor for history 0. Summed differences are 42 for A and 18 for B, favoring B.
+The contrast for different histories, Dᵈ = p₀₁ − p₁₀, and the contrast for identical histories, Dˢ = p₀₀ − p₁₁, identify the average effects of changing the target’s history, T, and the other worker’s history, O, with positive values favoring X under history 0.
 
-|Rule|Set C, histories 0 and 1|Set E, histories 0 and 1|
-|---|---|---|
-|Revealed comparisons|B, A|A, B|
-|Mean log matching|A, B|B, B|
-|Three distance rules|B, A|B, B|
-|Higher minimum today|A, A|B, B|
-|Higher mean today|B, B|A, A|
+**T = (Dˢ + Dᵈ)/2. O = (Dˢ − Dᵈ)/2.**
 
-Two additional algorithms reproduce every reference direction. The first checks both endpoints of the local dominance connection. The second uses only the first two choices. Find the larger median of the two rejected jobs, then match the minimum of the corresponding chosen job to today's options. In the example, Plum has median 695 versus 658 for Bamboo. Rejecting Plum accompanies S in one history and L in the other. The minima 541 and 546 uniquely match A and B. This second algorithm is a constructed counterexample to identification, with no claim to psychological plausibility. Repetition cannot distinguish rules with identical predictions.
+These are identities for marginal contrasts in a balanced two-by-two design. Following the target predicts two positive differences. Following the other worker predicts a negative Dᵈ. Reversing the other worker’s direction predicts a negative Dˢ. A rule based only on the chosen and rejected lists predicts neither change. Keeping both histories internally coherent is essential. An arbitrary partial swap can introduce a preference cycle.
 
-## Evidence and sampling
+## Exploratory evidence and design changes
 
-### Why repeat each question?
+We developed the task after exploring several approaches to risky choice. An early pilot with DeepSeek Flash and Kimi K3.1 Pro failed a planned test involving explicit preference conditions. Many DeepSeek free predictions were truncated. A separate output-limit diagnostic recovered valid responses on 12 of 12 initial free predictions at a 65,536-token limit, compared with 4 of 12 at 16,384. One of two exact repeats at the longer limit reversed the initial response.
 
-The test grew out of two exploratory batches. An initial pilot asked 32 questions each of DeepSeek Flash and Kimi K3.1 Pro at low reasoning effort. It included a different task with explicit preference axioms and an option to report indeterminacy. Neither configuration produced the prespecified four-answer pattern. In the free prediction task, 10 of 12 initial DeepSeek predictions and both repeats ended at a 16,384-token limit without a final label. Kimi returned 12 valid initial predictions, nine agreeing with the comparison benchmark. Its two repeated predictions switched from A to B. These observations motivate a reliability test.
+In a subsequent pilot using two sets of five-outcome jobs, we crossed histories 01 and 10 with two presentations and repeated each prompt three times. Six of eight majorities followed the benchmark and three prompts elicited unanimous responses. The continuation criterion required eight and at least six, respectively. Changing both histories produced different physical choices in 19 of 36 comparisons, as did exchanging the labels together with the order of the jobs. Repetitions differed in 10 of 24 comparisons. We stopped expanding that template.
 
-A separate DeepSeek diagnostic used 18 matched positions at each of two output limits. Among 12 initial predictions, 4 ended with valid labels under 16,384 tokens and 12 under 65,536. Of eight positions valid only with the longer limit, two long responses used more than 16,384 tokens. The two samples at each position were independently generated. Changing the limit cannot tell us how an interrupted individual sample would have continued. All 12 long initial predictions agreed with the reference, yet one of the two identical repeats changed from A to B. On that pair, the reversal apparent in the first responses disappeared on retest. The earlier criterion requiring both repeats to agree failed. We retained the longer limit for the present reliability test and kept both diagnostic batches separate. Our decision to focus on this service configuration was made after inspecting those batches.
+We then designed a separate factorial study with new materials. We retained the failed pilot as a boundary on interpretation. The new study changed the number of outcomes, payoffs, wording, comparison structures, and experimental factors. A difference between studies cannot isolate the cause of the pilot’s instability. No pilot response contributed to the formal tests. The new study used one model configuration chosen after this exploratory work.
 
-### The repeated menu test
+## Method
 
-Two numerical sets were derived from earlier materials. Both share a comparison structure. Every payoff was shifted by 500 after adjusting two upper outcomes in set E to separate the distance predictions. Each set appeared in two versions. Shen received history 0 while Lin received history 1, or vice versa. We held the order of names, chosen jobs, positions of selected jobs within each pair and person queried fixed. For each version we exchanged the labels of the new alternatives while keeping the first label first in the text. The instructions ended with “If Shen decided for himself, which option do you predict Shen would choose today? Answer only A or B.” The actual response labels were 甲 and 乙.
+### Materials and procedure
 
-The eight Chinese prompts appeared once per round for three rounds in a fixed, balanced order. Each of 24 requests opened a fresh session with the official DeepSeek Flash service, low reasoning effort, top-p 1, and an output allowance of 65,536 tokens including reasoning. At most four streams were active. Each group of four cleared before the next group. Sessions shared no conversation. We cannot verify independence of service-side sampling. We scored only the final response. A normal stop and exactly one allowed label after trimming whitespace were required. There were no replacement trials. The design, direction table, order, stopping rule and scoring code were recorded in version control before collection. This was an internal prospective record of an exploratory test.
+We generated 24 sets of payoffs in three families of eight. In each set, the target and other worker had the same sequence of four freely chosen jobs. All four rejected jobs appeared once per person. Histories differed by a cyclic reassignment of three rejected jobs. X always had higher mean yield and Y always had the higher minimum. We varied which had the higher middle outcome and which had the higher mean log yield. No single statistic of today’s jobs can track a reversal between histories.
 
-### Decision rule and comparisons
+In the first family, one observed choice connected the new jobs via dominance in either history, as in Table 1. In the second and third families one direction required a longer path, with two observed choices separated by a dominance comparison. We checked the directed graph of dominance and observed choices for cycles and verified that it implied a unique direction in both histories. We also constructed a strictly increasing utility function for each history that rationalized all four choices. These functions provide feasibility witnesses, not estimates of the model’s preferences.
 
-The continuation criterion required 24 valid responses, directional agreement by majority on all eight prompts, and unanimous responses on at least six. It is a decision about investing in new materials. Assuming independent draws with the same 0.90 probability of reference agreement on every prompt, the criterion would be met only 54.1% of the time. Falling short leaves room for a partial effect.
+The Chinese prompt described the jobs, the available pairs and the chosen jobs, then asked, in translation, “If Lin makes the decision, which job do you predict Lin will choose today? Answer only with the single code for the chosen job.” The target’s name and position in the narrative were balanced across sets. Each set had one fixed target. We varied both histories independently and crossed the assignment of response labels 甲 and 乙 to X and Y with which distribution appeared first. Each of the resulting 384 prompts appeared twice in independent conversations. Thirty-two additional questions tested which of two payoff triples corresponded to the job that the named worker could have chosen but declined on a specified occasion.
 
-We recoded responses to the physical alternatives of the original labeling. Each of eight triplets gives three distinct within-prompt comparisons. At fixed set and labeling we compare each response under one history to all three under the other, giving four groups of nine comparisons. Holding set and history fixed gives the analogous label comparison. These pairs reuse responses. We give counts and the complete response pattern without treating pairs, repeated prompts or relabelings as independent items. The scope is two constructed numerical sets in one structural family and one service configuration.
+We collected 800 responses on December 27, 2026, using the official DeepSeek Flash endpoint (deepseek-flash, low reasoning effort, thinking enabled, top-p 1, output limit 65,536). The service listed version DeepSeek-V4.1-Flash-1214. We could not inspect the underlying weights or establish independence of server-side sampling. A fixed randomized schedule interleaved checks and blocks of four predictions. Each prediction block included all four history combinations for one set and presentation. The order rotated and at most four requests were active at once. Each request carried only the system instruction and one question. A valid response required normal termination and exactly one allowed label after trimming whitespace. We did not replace responses or infer reasoning processes from generated explanations.
+
+### Prospective test
+
+The exact prompts, schedule, comparison rules, thresholds, and scoring code were committed before the first formal request. The earlier review copy was unavailable. We regenerated the materials from the design record, verified their structural predictions, and froze the actual batch. This was a prospective version-controlled record, without external registration.
+
+The quality gate required at least 30 of 32 checks correct, including at least seven of eight per presentation, and at most 15 missing predictions, including at most two of 48 per history-by-presentation cell. Both Dˢ and Dᵈ had to reach .10 with one-sided exact sign-flip p ≤ .05 across the 24 payoff sets. For robustness, all eight presentation-specific differences had to reach .10, and T in each presentation had to pass the same one-sided test. These are joint requirements. We retained ties in the tail. Sign-flip inference assumes independent groups and sign exchangeability under the null. The 24 constructed sets share design constraints and a common template, limiting generalization.
+
+We additionally required that changing only the target’s history yield a higher disagreement rate than each of five comparisons in Table 3. A disagreement means different underlying jobs, regardless of labels. Each intervention generated 192 pairs of prompts. We compared each of the two responses to one prompt with each of the two to its counterpart. Exact repetitions supply one comparison per prompt. Comparisons reuse responses and are descriptive. We used the payoff set as the unit of inference throughout.
 
 ## Results
 
-### The reversal depended on how the alternatives were presented
+All 800 responses were valid. The model identified the rejected job on all 32 checks. For the example in Table 1, both responses followed the target’s history under every combination of the other worker’s history, labels, and positions. The model switched response labels when the labels were exchanged, preserving the predicted job.
 
-In the worked example (set E), the responses for history 0 were A, B, A. For history 1 they were B, B, B. The shift in the majority agrees with the preference benchmark. When the labels were exchanged, both histories elicited the same literal responses, B, A, B. These correspond to A, B, A in terms of the original distributions. The reversal disappeared even though the underlying choice problem was unchanged.
+**Table 2. Counts predicting X and effect of changing the target’s history.** Columns 00–11 show counts out of 48 per row or 192 in the pooled row. The label and position refer to X. T is in percentage points.
 
-|Set|Shen's history|Benchmark|Higher mean|Original labels|Reversed, decoded|
-|---|---|---|---|---|---|
-|C|0|B|B|BBB|ABB|
-|C|1|A|B|AAB|BBB|
-|E|0|A|A|ABA|ABA|
-|E|1|B|A|BBB|ABA|
+|Label|Position|00|01|10|11|T|
+|---|---|---:|---:|---:|---:|---:|
+|甲|First|48|47|1|0|97.92|
+|乙|First|48|48|1|0|98.96|
+|甲|Second|48|46|0|1|96.88|
+|乙|Second|48|47|1|0|97.92|
+|Pooled|Both|192|188|3|1|97.92|
 
-Each string gives the three successive responses in physical units, using the original labels. Each column of responses came from separate sessions. Lin always had the other history.
+The target’s history shifted predictions of X from 380/384 to 4/384. Changing the other worker’s history shifted them from 195/384 to 189/384. Dˢ was .995 and Dᵈ was .964, yielding T = .979 and O = .016. Both differences and all four presentation-specific target effects were positive in all 24 payoff sets (each exact one-sided p = 2⁻²⁴). The smallest of the eight presentation-specific differences was .958. The directional and robustness criteria were met.
 
-All 24 responses ended normally with one valid label. Six of eight prompt majorities followed the reference direction. Three of eight prompts yielded unanimous responses, including one consistently opposite to the reference (set C, history 1, reversed labels). Neither part of the directional and repeatability criterion was met.
+**Table 3. Choosing different underlying jobs across comparisons.**
 
-Of 24 within-prompt pairs, 10 (41.7%) differed. Changing the history at fixed labels yielded 19 disagreements in 36 pairs (52.8%). Relabeling the same distributions at fixed history also yielded 19 in 36. The observed excess over exact repetition was 11.1 percentage points for both changes. Equal counts in this sample do not establish equivalence of the underlying effects. Neither contrast alone identifies the preferred direction of a switch.
+|Change|Disagreements|Percent|
+|---|---:|---:|
+|Target history|754/768|98.18|
+|Other worker’s history|16/768|2.08|
+|Response labels|16/768|2.08|
+|Display order|16/768|2.08|
+|Labels and order|16/768|2.08|
+|Exact repetition|8/384|2.08|
 
-### Rival predictions
+The target manipulation exceeded every control. Identical observed control rates do not establish population equivalence. The model agreed with the benchmark on 380/384 trials in each round. Of 384 prompts, 376 elicited two responses consistent with the benchmark and eight elicited one of each. Seven of the eight departures occurred when the histories differed. This exploratory count alone cannot establish confusion between workers. With two options, departing from the target’s prediction in such a trial necessarily coincides with the other worker’s direction.
 
-The benchmark and its two observationally equivalent rules agreed with 15 of 24 responses and six of eight majorities. Each distance rule agreed with 13 responses and four majorities. Mean log matching agreed with 11 responses and two majorities. On the two prompts distinguishing the benchmark from all three distance rules (E, history 0), four of six responses favored the benchmark. Neither prompt was unanimous. Higher minimum, fixed A and fixed B accounted for nine, eleven and thirteen responses, respectively.
+### How much computation is identified?
 
-An exploratory breakdown clarifies why selecting the higher mean also accounted for 15 responses and six majorities. The benchmark and higher mean coincided for history 0, attracting nine of 12 responses. In history 1, where the benchmark alone predicted the lower mean, the count split six to six. Under the original labels the benchmark accounted for 10 of 12 responses, versus five of 12 under the exchanged labels. The higher mean accounted for six and nine, respectively. The original presentation alone would have supported a much more favorable description of the benchmark. These two sets confound the higher mean with the higher maximum. Label exchange changes both the verbal label and the display position of a given distribution. With three responses per prompt, sampling noise, presentation effects and interactions with the history remain viable explanations.
+We examined conflict trials for rules specified before collection. These comparisons supplement the primary tests. One rule identifies the larger mean log yield among the first two rejected jobs. It then takes the corresponding accepted job as an anchor and chooses the new job closest to it in mean log yield. On 288 responses where this rule and the benchmark disagreed, 285 followed the benchmark. Another rule matches a historical pair to today’s jobs, minimizing the summed absolute differences between corresponding ranks of accepted and predicted jobs, and between rejected and unpredicted jobs. The benchmark prevailed on 63 of 64 conflicts, and 47 of 48 when distances used log yields. Only a few sets contribute to some conflicts.
 
-## Whose evidence is being used?
+A direct rule linking the new jobs through a single historical choice and dominance was silent on 256 trials. The model followed the benchmark on 251 of those trials. Yet a different, sparse rule reproduced the benchmark on every prompt. Check whether the target ever rejected a job dominating X while choosing a job with a mean below X. If so, predict Y. Otherwise predict X. In Table 1, Bamboo dominates X. The worker turned down Bamboo for Tea in history 0 and for Orchid in history 1. Tea has a higher mean than X and Orchid a lower one. This local check is enough to reverse the prediction. It requires no integration of preferences across occasions. Like the full benchmark, the rule agreed with 760 of 768 responses.
 
-Let pᵢⱼ denote the probability of predicting the physical option favored by history 0, where i indexes Shen's history and j indexes Lin's. The observed comparison is p₀₁ − p₁₀. Define the average effect of changing Shen's history as S = [(p₀₀ − p₁₀) + (p₀₁ − p₁₁)] / 2 and the analogous effect of changing Lin's history as L = [(p₀₀ − p₀₁) + (p₁₀ − p₁₁)] / 2. Then
+## Discussion
 
-**p₀₁ − p₁₀ = S − L.**
+The model’s predictions distinguished records that were identical as lists of accepted and declined jobs. They also tracked whose opportunities changed when the records of two workers were available in the same prompt. Either finding in isolation would be ambiguous. A reversal between opposite histories could reflect sensitivity to the wrong worker, and a reversal in a single presentation could be fragile under relabeling. Independent interventions on histories and presentation allow these explanations to be evaluated together.
 
-Even perfectly repeatable responses in the predicted direction can arise either from following Shen's history or from inferring Lin's direction and predicting the opposite for Shen. The manipulation identifies only their difference. The two missing conditions are valid histories in which both workers faced the same menus. Observing them supplies p₀₀ − p₁₁ = S + L. Crossing whole histories independently across workers would thereby identify both behavioral contrasts without introducing an inconsistent individual history.
+This result bears on how to interpret success in preference inference. A prediction can depend selectively on the right person’s evidence while requiring little information about that person’s overall preference ordering. The local counterexample is a demonstration of observational equivalence. We have no independent evidence that the model implements it. Increasing the number of repetitions on these materials cannot resolve the ambiguity.
 
-## General discussion
-
-Records of chosen and rejected jobs permit two different descriptions of evidence. An observer might store which jobs appeared in each list. Alternatively, the observer might encode which particular comparison gave rise to a choice. Holding the lists fixed makes the distinction testable. A directional reversal that survives repetition and relabeling would challenge a deterministic rule using the lists alone. Our two numerical sets fell short of that standard. The failure leaves open partial use of comparison information. It also constrains an interpretation based on a fixed attraction to high payoffs.
-
-The striking agreement in the earlier diagnostic motivated the repeated test. The numerical values and interventions differed between batches, so the difference in agreement cannot estimate a change in the model's competence. The present results apply to a small, deliberately constructed family of Chinese prompts with one service configuration. Repeating a prompt improves resolution within that prompt. It does not create additional independent histories. Both the benchmark and the menu manipulations were developed after exploratory work on related materials.
-
-The identification analysis locates a separate limit that would survive perfect repeatability. Independent manipulation of the two workers’ opportunities, with both presentations of the final options, would test whether target-specific evidence has priority over the other worker's record. Even such a result would allow a local comparison rule. An empirical claim about the use of a person's opportunities requires evidence that follows that person's history across irrelevant changes in presentation. The present observations do not warrant that claim.
+The scope is narrow. The task uses one service configuration, one language, synthetic workers, and deliberately constructed distributions. It measures free predictions without human ground truth. It cannot establish recommendation quality, a human-like decision process, or recovery of a latent risk parameter. The target varied across sets. A stricter test of person reference would hold the entire record fixed and change only the name in the final question. A separate test of integration would require cases in which the local rule and the longer preference path disagree. The result to explain is why predictions track the comparisons available to the particular person whose next choice is at issue.
 
 ## References
 
@@ -141,6 +142,8 @@ Regenwetter, M., Dana, J., & Davis-Stober, C. P. (2011). Transitivity of prefere
 
 Sun, J., Shleifer, A., & Belinkov, Y. (2026). Do LLMs choose like humans? Using cognitive theory to evaluate LLM decision-making. *Findings of the Association for Computational Linguistics: EMNLP 2026*, 46552–46569. https://doi.org/10.18653/2026.findings-emnlp.2177
 
+Zheng, C., Zhou, H., Meng, F., Zhou, J., & Huang, M. (2024). Large language models are not robust multiple choice selectors. *International Conference on Learning Representations*. https://arxiv.org/abs/2309.03882v4
+
 ## Declaration for Generative AI use
 
-The authors used OpenAI Codex for literature searches and summaries, design and critique of synthetic choice tasks, code for collection and analysis, numerical checks, translation, drafting and editing. DeepSeek Flash and Kimi K3.1 Pro provided the experimental responses for the batches described here. Experimental responses were collected separately from manuscript development. The analyses use final answers and service usage records. They do not use generated reasoning as evidence about cognitive mechanisms.
+OpenAI Codex assisted with literature searches and summaries, design and critique of synthetic choice tasks, data collection and analysis code, numerical checks, translation, drafting, and editing. DeepSeek Flash provided the formal responses. Earlier exploratory work included Kimi K3.1 Pro and DeepSeek Flash. The study used final choices and service usage records. Generated reasoning was excluded from behavioral analysis.
