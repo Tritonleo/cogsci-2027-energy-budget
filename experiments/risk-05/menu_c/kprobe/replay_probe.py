@@ -207,6 +207,53 @@ def replay():
     write("conditions.csv", signatures)
     write("groups.csv", by_group)
     write("names.csv", name_rows)
+    # Descriptive diagnostics only. The frozen decisions do not use these rows.
+    conflicts = []
+    for rule in ("threshold", "local", "near", "near_log", "mirror"):
+        for ref in ("X", "Y", "all"):
+            data = [
+                r
+                for r in full
+                if r["kind"] == "core"
+                and (ref == "all" or r["reference"] == ref)
+                and preds[r["id"]][rule] != r["reference"]
+            ]
+            conflicts.append(
+                {
+                    "rule": rule,
+                    "reference_side": ref,
+                    "n": len(data),
+                    "groups": len({r["id"][:3] for r in data}),
+                    "reference_hits": sum(r["ref_match"] for r in data),
+                    "rule_hits": sum(1 - r["ref_match"] for r in data),
+                }
+            )
+    write("conflicts.csv", conflicts)
+    repeat_rows = []
+    for kl in ["00", "01", "10", "11", "names", "all"]:
+        keep = [
+            u
+            for u in preds
+            if kl == "all"
+            or (kl == "names" and u.endswith("R"))
+            or (u[4:6] == kl and not u.endswith("R"))
+        ]
+        correct_pairs = Counter(
+            tuple(int("YX"[seen[u, r]] == preds[u]["reference"]) for r in (1, 2))
+            for u in keep
+        )
+        repeat_rows.append(
+            {
+                "subset": kl,
+                "pairs": len(keep),
+                "both_match": correct_pairs[1, 1],
+                "first_only": correct_pairs[1, 0],
+                "repeat_only": correct_pairs[0, 1],
+                "neither_match": correct_pairs[0, 0],
+                "changes": sum(change(u) for u in keep),
+            }
+        )
+    write("repeats.csv", repeat_rows)
     a, b, c, d = signatures
     transfer = all(
         [
