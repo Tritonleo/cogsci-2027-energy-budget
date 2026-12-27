@@ -1,4 +1,4 @@
-# Whose Choice Was It? Identifying the Evidence Observers Use to Predict Preferences
+# Whose Choice Was It? Identifying the Evidence Language Models Use to Predict Preferences
 
 2026-12-27　[英文正文](manuscript.md) · [中文解释与审稿意见落实表](decision.md) · [匿名排版源文件](typeset/main.typ) · [旧稿](archive/two-configs-v1.md) · [旧工作记录与引文说明](archive/two-configs-notes-v1.md)。工作稿，尚未投稿。
 
