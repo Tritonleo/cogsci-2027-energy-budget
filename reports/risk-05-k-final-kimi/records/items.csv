@@ -1,0 +1,5 @@
+﻿index,id,repeat,stage,state,finish,answer,input,cached,cache_write,output,thinking,upper_micro,estimate_e8
+1,G19-11A,1,1,settled,stop,甲,396,0,256,1033,1018,75392,7539200
+2,G19-00A,1,1,settled,stop,甲,396,0,256,303,287,25752,2575200
+3,G19-10A,1,1,pending,,,,,,,,4509696,
+4,G19-01A,1,1,settled,stop,甲,396,0,256,409,393,32960,3296000
