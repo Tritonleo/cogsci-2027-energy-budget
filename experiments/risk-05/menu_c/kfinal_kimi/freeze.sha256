@@ -1,0 +1,8 @@
+33269fcf388dba1b36d9ad80c1458803b91321b547239f820916fc356f6d43ca  experiments/risk-05/menu_c/kfinal_kimi/collect.py
+17b6da22e6cc2c0ae477cbdf88bbed815fe21b0ddbd6e7510eb6c869d01efbc2  experiments/risk-05/menu_c/kfinal_kimi/review.py
+24680728da5beef74b27a0a1e93958f1715d85a8e73380a9df842c7adf0214a5  experiments/risk-05/menu_c/kfinal_kimi/test_kimi.py
+f7eb01dfadd923e4c1113460f3293f0e75e47bc62837e4c0e3b682f1d47bec60  experiments/risk-05/menu_c/kpilot/run.py
+0e1ea591d548d01e0bf7109698b48e2550a067caa6287f8d35845747f29eb3ea  experiments/risk-05/menu_c/kpilot/export_results.py
+6a334f9646de50e2756c70a071a9721fbc0de7516e3d29d392ec1c31df04fdab  experiments/risk-05/menu_c/kfinal/freeze.sha256
+b1b9abfb43138d0cd3bb6779452193ea9664cca0b2454d586d406c17b480da80  reports/risk-05-k-final-kimi/README.md
+94ad32ef75eb238a34715ec8929e5b685ece7c356492066e0493a2b674d9bae5  reports/risk-05-k-final-kimi/schedule.jsonl
