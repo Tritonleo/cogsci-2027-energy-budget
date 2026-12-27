@@ -1,0 +1,154 @@
+{
+  "illustrative_margins": [
+    [
+      8,
+      28,
+      131,
+      138,
+      237
+    ],
+    [
+      90,
+      70,
+      250,
+      1110,
+      330
+    ]
+  ],
+  "DeepSeek": {
+    "tokens": {
+      "total": 5369494,
+      "median": 6749.0,
+      "mean": 6991.528645833333,
+      "maximum": 28613,
+      "checks": 251.21875
+    },
+    "beats_ties_losses": {
+      "other": [
+        24,
+        0,
+        0
+      ],
+      "label": [
+        24,
+        0,
+        0
+      ],
+      "position": [
+        24,
+        0,
+        0
+      ],
+      "both": [
+        24,
+        0,
+        0
+      ],
+      "repeat": [
+        24,
+        0,
+        0
+      ]
+    },
+    "flips": 8,
+    "flips_conflict": 7,
+    "flips_lin": 7,
+    "O_nonzero": [
+      "G08",
+      "G10",
+      "G13",
+      "G15",
+      "G17",
+      "G24"
+    ],
+    "T_label_interaction_pp": -1.0416666666666667,
+    "interaction_p": 0.765625,
+    "T_gt_abs_O": [
+      24,
+      0,
+      0
+    ],
+    "T_gt_abs_nuisance": [
+      24,
+      0,
+      0
+    ],
+    "family_perm_unrestricted": 0.27716524512863183,
+    "family_perm_cell": 0.3278463648834019
+  },
+  "Kimi": {
+    "tokens": {
+      "total": 1150973,
+      "median": 1121.0,
+      "mean": 1498.6627604166667,
+      "maximum": 14937,
+      "checks": 61.4375
+    },
+    "beats_ties_losses": {
+      "other": [
+        21,
+        1,
+        2
+      ],
+      "label": [
+        21,
+        3,
+        0
+      ],
+      "position": [
+        22,
+        2,
+        0
+      ],
+      "both": [
+        18,
+        5,
+        1
+      ],
+      "repeat": [
+        20,
+        0,
+        4
+      ]
+    },
+    "flips": 110,
+    "flips_conflict": 55,
+    "flips_lin": 64,
+    "O_nonzero": [
+      "G01",
+      "G02",
+      "G04",
+      "G05",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G23",
+      "G24"
+    ],
+    "T_label_interaction_pp": -10.416666666666666,
+    "interaction_p": 0.17963218688964844,
+    "T_gt_abs_O": [
+      22,
+      2,
+      0
+    ],
+    "T_gt_abs_nuisance": [
+      20,
+      4,
+      0
+    ],
+    "family_perm_unrestricted": 0.01592720855071104,
+    "family_perm_cell": 0.03139765279682975
+  }
+}

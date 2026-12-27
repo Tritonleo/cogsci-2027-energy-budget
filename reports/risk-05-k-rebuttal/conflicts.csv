@@ -1,0 +1,13 @@
+﻿model,rule,n,sets,refX,refY,ref_hits,history_weighted_hits
+DeepSeek,pair_l1,64,4,32,32,63,63.333333333333336
+DeepSeek,pair_log,48,3,48,0,47,47.5
+DeepSeek,max_rejection_l1,64,4,0,64,64,63.333333333333336
+DeepSeek,log_trace,288,17,240,48,285,285.0
+DeepSeek,median_trace,368,20,160,208,363,364.1666666666667
+DeepSeek,local,0,0,0,0,0,0.0
+Kimi,pair_l1,64,4,32,32,33,49.5
+Kimi,pair_log,48,3,48,0,43,40.75
+Kimi,max_rejection_l1,64,4,0,64,48,44.666666666666664
+Kimi,log_trace,288,17,240,48,235,237.25
+Kimi,median_trace,368,20,160,208,288,281.0
+Kimi,local,0,0,0,0,0,0.0
