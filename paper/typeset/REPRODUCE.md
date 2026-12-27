@@ -13,7 +13,7 @@ The replay script checks completeness, paired materials, the primary diagonal co
 
 ## Diagnostic study
 
-Read reports/probe/METHODS.md for the task, rule definitions and prospective decision thresholds. The materials are constructed. All 296 positions belong to one additional service configuration run. The observation table is reports/probe/results/answers.csv. Each row contains a trimmed final code, completion status and token counts. The factor denotes the price period. Divide estimate_e8 by 100 million for the cache-adjusted CNY estimate and upper_micro by one million for a conservative uncached estimate. These are not invoices.
+Read reports/probe/METHODS.md for the task, rule definitions and prospective decision thresholds. The materials are constructed. All 296 positions belong to one additional service configuration run. The observation table is reports/probe/results/answers.csv. 294 rows contain a trimmed final code, completion status and token counts. Two incomplete streams are marked unknown with blank answer and usage fields. For those rows upper_micro is a maximum reserve, not an observed charge. The factor denotes the price period. Divide estimate_e8 by 100 million for the cache-adjusted CNY estimate and upper_micro by one million for a conservative uncached estimate. These are not invoices.
 
 From the same directory, run the following offline checks. No access keys, network or collection code are needed.
 
@@ -24,12 +24,12 @@ python3 -B "$d/replay_probe.py"
 python3 -B "$d/compare_previous.py"
 ~~~
 
-The first program parses the actual Chinese questions. The second recomputes counts from labels and yields, checks them against frozen_score.json and recreates the diagnostic tables. The third tests the Y-based rule retrospectively on the original two services. Each X column in conditions.csv counts X answers out of 16. In groups.csv the denominator is two. Changes count discordant repeat pairs. In names.csv delta averages the two directions of changing only the final question. These observations overlap with the core experiment. The repeats and conflicts tables are descriptive. The all rows overlap the subsets. No decision threshold was added after collection began.
+The first program parses the actual Chinese questions. The second recomputes counts from labels and yields, recreates the descriptive tables and validates missingness. The third tests the Y-based rule retrospectively on the original two services. Each X column in conditions.csv counts X answers out of 16. In groups.csv the denominator is two. Changes count discordant repeat pairs. In names.csv delta averages the two directions of changing only the final question. These observations overlap with the core experiment. The repeats and conflicts tables are descriptive. The all rows overlap the subsets. No decision threshold was added after collection began.
 
-To regenerate the schedule and materials run design.py in that same program folder. A separate scoring implementation and the design simulations require NumPy (tested with 2.3.5). Both scripts locate their inputs relative to the extracted directory tree. Execution with Python 3.11 or newer is recommended.
+To regenerate the schedule and materials run design.py in that same program folder. The frozen scorer rejects the incomplete observed batch. The bounds script verifies that rejection and runs the unchanged scorer on all four hypothetical assignments in temporary files. The hypothetical labels in bounds.csv are not observations. Observed X and Y counts use available answers only. T_lower and T_upper are logical bounds over all completions, not confidence intervals. The marginal shifts in exploratory.csv are post hoc. Positive delta means that the proportion predicting X is higher before the indicated change. The sensitivity analysis and design simulations require NumPy (tested with 2.3.5). Both scripts locate their inputs relative to the extracted directory tree. Execution with Python 3.11 or newer is recommended.
 
 ~~~sh
-python3 -B "$d/score.py" reports/probe/results/answers.csv
+python3 -B "$d/bounds.py"
 python3 -B "$d/simulate.py"
 ~~~
 

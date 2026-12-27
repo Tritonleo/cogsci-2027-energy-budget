@@ -68,3 +68,7 @@ In each cue condition define pᵢⱼ as the proportion of X predictions when tar
 4. All three criteria must hold. We retain every set and do not treat requests as independent people. The cutoffs target large effects. A failed criterion cannot establish that a particular heuristic was used. Separately, descriptive direction matches for the 256 core responses group the two distance rules together and group the benchmark with the Y-based local rule.
 
 All settings and thresholds above correspond to the version fixed before collection. This English explanation was prepared after dispatch began. It does not revise that analysis.
+
+## Disposition and sensitivity analysis
+
+The first 148 responses were valid. The second half had 146 valid answers. Two streams ended without any final answer, finish reason or usage record, both on repeats in the 11 history cell. One was in cue condition 01 and one in 11. No completed response reported length truncation. No requests were replaced. The quality requirement failed. The frozen scorer deliberately refuses incomplete data. For the planned worst- and best-case bounds we separately scored all four assignments of the two binary outcomes. The observed table retains the two blanks. The complementary marginal analysis of changes in X share under each cue manipulation was exploratory. The dispersion of repeat disagreements across conditions and model matches remains descriptive.

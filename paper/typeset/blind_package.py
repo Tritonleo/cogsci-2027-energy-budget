@@ -54,6 +54,7 @@ def export(dst):
             "groups.json",
             "validate.py",
             "replay_probe.py",
+            "bounds.py",
             "score.py",
             "simulate.py",
             "compare_previous.py",
@@ -73,7 +74,9 @@ def export(dst):
         for f in [
             "answers.csv",
             "closure.json",
-            "frozen_score.json",
+            "observed.json",
+            "bounds.csv",
+            "exploratory.csv",
             "questions_answers.csv",
             "costs.csv",
             "conditions.csv",

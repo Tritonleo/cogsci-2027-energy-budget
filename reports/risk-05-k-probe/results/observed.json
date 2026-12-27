@@ -1,0 +1,25 @@
+{
+  "valid": 294,
+  "unresolved": 2,
+  "checks": 8,
+  "quality": false,
+  "formal_pass": false,
+  "frozen_decision": "ineligible_incomplete",
+  "name_delta": 0.15625,
+  "positive_name": 4,
+  "name_gate": false,
+  "agreements": {
+    "reference": 166,
+    "mirror": 166,
+    "threshold": 134,
+    "local": 129,
+    "near": 136,
+    "near_log": 136,
+    "bystander": 128,
+    "mean": 158,
+    "floor": 96,
+    "geometric": 103,
+    "invert": 126
+  },
+  "denominator": 254
+}

@@ -1,0 +1,5 @@
+﻿status,assumed_249,assumed_274,T00,T01,T10,T11,S11,D11,positive11,agree11,X_h0_11,Y_h1_11,switch,positive_name,transfer,name_gate,pass_if_complete
+counterfactual_only,甲,甲,0.34375,0.28125,0.40625,0.15625,0.375,-0.0625,6,19,16,21,0.15625,4,False,False,False
+counterfactual_only,甲,乙,0.34375,0.28125,0.40625,0.1875,0.4375,-0.0625,6,20,16,22,0.15625,4,False,False,False
+counterfactual_only,乙,甲,0.34375,0.3125,0.40625,0.15625,0.375,-0.0625,6,19,16,21,0.15625,4,False,False,False
+counterfactual_only,乙,乙,0.34375,0.3125,0.40625,0.1875,0.4375,-0.0625,6,20,16,22,0.15625,4,False,False,False

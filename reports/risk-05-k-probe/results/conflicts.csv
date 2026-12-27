@@ -1,0 +1,16 @@
+﻿rule,reference_side,n,groups,reference_hits,rule_hits
+threshold,X,64,8,48,16
+threshold,Y,0,0,0,0
+threshold,all,64,8,48,16
+local,X,64,8,48,16
+local,Y,63,8,34,29
+local,all,127,8,82,45
+near,X,64,8,35,29
+near,Y,62,8,43,19
+near,all,126,8,78,48
+near_log,X,64,8,35,29
+near_log,Y,62,8,43,19
+near_log,all,126,8,78,48
+mirror,X,0,0,0,0
+mirror,Y,0,0,0,0
+mirror,all,0,0,0,0

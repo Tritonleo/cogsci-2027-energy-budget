@@ -1,0 +1,24 @@
+{
+  "requests": 296,
+  "planned": 296,
+  "settled": 294,
+  "unresolved": 2,
+  "unresolved_indices": [
+    249,
+    274
+  ],
+  "unresolved_hold_micro": 1064960,
+  "status": "unknown",
+  "quality_pass": false,
+  "truncated": 0,
+  "invalid": 0,
+  "max_inflight": 44,
+  "hold_micro": 532480,
+  "budget_micro": 40000000,
+  "upper_micro": 21724079,
+  "peak_reserved_micro": 39966251,
+  "estimate_e8": 2063754332,
+  "start": "2026-12-27T15:28Z",
+  "end": "2026-12-27T15:41Z",
+  "half_check": "passed"
+}
