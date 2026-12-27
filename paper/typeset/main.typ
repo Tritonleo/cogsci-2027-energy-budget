@@ -2,7 +2,7 @@
 #set document(date: none)
 #show: cogsci.with(
   anonymize: true,
-  title: [Whose Choice Was It? Identifying the Evidence Language Models Use to Predict Preferences],
+  title: [Whose Choice Was It? Identifying the Evidence #box[Language Models Use to Predict Preferences]],
   author-info: [],
   abstract: [When large language models (LLMs) predict a person's next risky choice, what do they learn from the options that person declined? Two workers accepted identical jobs and rejected identical sets of alternatives. We independently varied which alternative accompanied each worker's choices, crossed response labels with display positions, and repeated every prediction. Across 24 constructed payoff sets, changing the queried worker's history shifted predictions by 97.9 percentage points for DeepSeek Flash and 54.7 for Kimi K3.1 Pro. Identical prompts elicited different predictions 2.1% and 28.6% of the time. A post hoc construction shows that an observer inferring a latent utility type and one checking a single mean threshold can produce identical response probabilities on all 384 prediction prompts. We derive a constraint on when these accounts can disagree and give a counterexample that separates them.],
   keywords: ("inverse decision-making", "preference inference", "choice variability", "identifiability", "large language models"),

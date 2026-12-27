@@ -78,7 +78,7 @@ def typ():
 #show: cogsci.with(
   anonymize: true,
   title: ["""
-        + parts[0][2:]
+        + re.sub(r"Language Models Use to Predict Preferences$", r"#box[\g<0>]", parts[0][2:])
         + """],
   author-info: [],
   abstract: ["""
