@@ -1,5 +1,9 @@
 # 研究 05 当前交接
 
+## 2026-12-27｜K 组正式批次已关闭，勿重发
+
+[中文报告](../reports/risk-05-k-final/RESULTS.md) · [逐题问答](../reports/risk-05-k-final/tables/questions_answers.csv) · [复核方法](../reports/risk-05-k-final/tables/README.md)。冻结版本 20631de，完成记录 4cb2f37。800 次均已核账，未决为零。100 元授权至此结束，不得自动续用。主张限定为本配置在新材料上选择性依赖被问者的配对历史，局部规则未排除。优先整理论文，不再自动扩样。
+
 ## 2026-12-27｜检查一次性启动标记后再接手
 
 [独立正式批次](../reports/risk-05-k-final/README.md)为 rp05-k-final-01。检查远端标签 rp05-k-final-01-started 及原工作区受保护账本。启动标签表示该批次已占用，无法单凭它判断发题数或扣费。任何情况下不得按新环境的空目录重发。
