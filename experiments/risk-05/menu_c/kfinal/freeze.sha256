@@ -1,0 +1,12 @@
+84e203704039e241bc70a3ab83a0d09bd87b5eb7c04366956398d7fb6145ebf4  experiments/risk-05/menu_c/kfinal/audit.py
+23d89642932412a303f6d753a485091c77588bfcf6e119d2684ea0ff39487f1f  experiments/risk-05/menu_c/kfinal/collect.py
+2a3c8b556cff781abed6fc752eef7660218ec62f79052f5cc8cd1d167680ae48  experiments/risk-05/menu_c/kfinal/design.py
+79b7b17713d329b0aed3a1b644ece8470ca6d2f4675b2d46561c15335ba39ad8  experiments/risk-05/menu_c/kfinal/score.py
+bb95d1abf6a18f74d99fa51595c97d797fbd56c96a543df58efb6b165816ac46  experiments/risk-05/menu_c/kfinal/test_offline.py
+691bd04bffad4c34d6508fcaf4daeea57bd39d06bd720966724501ae98d43b62  experiments/risk-05/menu_c/kfinal/../klimit/limit.py
+f7eb01dfadd923e4c1113460f3293f0e75e47bc62837e4c0e3b682f1d47bec60  experiments/risk-05/menu_c/kfinal/../kpilot/run.py
+bc5aba8ba418b98304e3898a7a5dda117ddc471c7d322490c36da6a6faf9d1ae  reports/risk-05-k-final/data/controls.json
+5d012a97420f38f5af8c87f8884234ab43c298992694a6cb448df1b971da5b47  reports/risk-05-k-final/data/groups.jsonl
+6d45630ee8d9b098edfd9c56e0eed24f265d4dd12dd7e196af8f213aecb57c0d  reports/risk-05-k-final/data/messages.jsonl
+fc7f5b18a3c6cb8489972fe7019fa0c78a401ceac2dd1a5dc58b6c1899dff59e  reports/risk-05-k-final/data/schedule.jsonl
+362f43d8217efc860a69528b4edb25c51b43a3e5a19a75e1185fc9211e936336  reports/risk-05-k-final/README.md

@@ -1,5 +1,9 @@
 # 研究 05 当前交接
 
+## 2026-12-27｜检查一次性启动标记后再接手
+
+[独立正式批次](../reports/risk-05-k-final/README.md)为 rp05-k-final-01。检查远端标签 rp05-k-final-01-started 及原工作区受保护账本。启动标签表示该批次已占用，无法单凭它判断发题数或扣费。任何情况下不得按新环境的空目录重发。
+
 ## 2026-12-26 夜｜论文分支已整合，24 问已关闭
 
 远端此前 main 为 028cb2f，paper/cogsci-2027 为 fd233c1，独有 74 与 3 次提交，无待合并 PR。保留双方历史后，先同步至 86f147c。原工作稿保存在 [paper/archive](../paper/archive/)，当前以[英文稿](../paper/manuscript.md)及[研究取舍](../paper/decision.md)为准。新结果标签 rp05-k-menu-24-results-v1，稿件标签 rp05-cogsci-menu-draft-v1。
