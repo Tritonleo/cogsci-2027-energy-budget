@@ -1,0 +1,49 @@
+﻿configuration,group,agreement_of_32,switches_of_16,target_pp,conflict_n,favor_reference,favor_l1
+DeepSeek Flash,G01,32,0,100.0,16,16,0
+DeepSeek Flash,G02,32,0,100.0,16,16,0
+DeepSeek Flash,G03,32,0,100.0,0,0,0
+DeepSeek Flash,G04,32,0,100.0,16,16,0
+DeepSeek Flash,G05,32,0,100.0,0,0,0
+DeepSeek Flash,G06,32,0,100.0,0,0,0
+DeepSeek Flash,G07,32,0,100.0,0,0,0
+DeepSeek Flash,G08,31,1,93.75,16,15,1
+DeepSeek Flash,G09,32,0,100.0,0,0,0
+DeepSeek Flash,G10,31,1,93.75,0,0,0
+DeepSeek Flash,G11,32,0,100.0,0,0,0
+DeepSeek Flash,G12,30,2,87.5,0,0,0
+DeepSeek Flash,G13,31,1,93.75,0,0,0
+DeepSeek Flash,G14,32,0,100.0,0,0,0
+DeepSeek Flash,G15,31,1,93.75,0,0,0
+DeepSeek Flash,G16,32,0,100.0,0,0,0
+DeepSeek Flash,G17,31,1,93.75,0,0,0
+DeepSeek Flash,G18,32,0,100.0,0,0,0
+DeepSeek Flash,G19,32,0,100.0,0,0,0
+DeepSeek Flash,G20,32,0,100.0,0,0,0
+DeepSeek Flash,G21,32,0,100.0,0,0,0
+DeepSeek Flash,G22,32,0,100.0,0,0,0
+DeepSeek Flash,G23,32,0,100.0,0,0,0
+DeepSeek Flash,G24,31,1,93.75,0,0,0
+Kimi K3.1 Pro,G01,20,6,25.0,16,14,2
+Kimi K3.1 Pro,G02,21,3,31.25,16,5,11
+Kimi K3.1 Pro,G03,22,8,37.5,0,0,0
+Kimi K3.1 Pro,G04,23,5,43.75,16,8,8
+Kimi K3.1 Pro,G05,28,4,75.0,0,0,0
+Kimi K3.1 Pro,G06,24,6,50.0,0,0,0
+Kimi K3.1 Pro,G07,22,10,37.5,0,0,0
+Kimi K3.1 Pro,G08,20,8,25.0,16,6,10
+Kimi K3.1 Pro,G09,29,1,81.25,0,0,0
+Kimi K3.1 Pro,G10,29,3,81.25,0,0,0
+Kimi K3.1 Pro,G11,24,8,50.0,0,0,0
+Kimi K3.1 Pro,G12,25,3,56.25,0,0,0
+Kimi K3.1 Pro,G13,24,6,50.0,0,0,0
+Kimi K3.1 Pro,G14,23,1,43.75,0,0,0
+Kimi K3.1 Pro,G15,29,3,81.25,0,0,0
+Kimi K3.1 Pro,G16,30,2,87.5,0,0,0
+Kimi K3.1 Pro,G17,20,6,25.0,0,0,0
+Kimi K3.1 Pro,G18,25,5,56.25,0,0,0
+Kimi K3.1 Pro,G19,23,3,43.75,0,0,0
+Kimi K3.1 Pro,G20,29,3,81.25,0,0,0
+Kimi K3.1 Pro,G21,24,4,50.0,0,0,0
+Kimi K3.1 Pro,G22,29,1,81.25,0,0,0
+Kimi K3.1 Pro,G23,25,5,56.25,0,0,0
+Kimi K3.1 Pro,G24,26,6,62.5,0,0,0

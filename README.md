@@ -1,5 +1,9 @@
 # 相同的选择，不同的备选项｜什么改变了模型对一个人的预测？
 
+**2026-12-27 晚｜[Kimi 800 问独立复核](reports/risk-05-k-final-kimi/RESULTS.md)** · [逐题实答](reports/risk-05-k-final-kimi/tables/questions_answers.csv) · [两家按组对照](reports/risk-05-k-final-kimi/tables/group_comparison.csv)
+
+同一套题上，两种官方配置的预测都对被问者的历史更敏感，但复问分歧率为 Kimi 28.65%、DeepSeek 2.08%。Kimi 的关系参照与绝对距离匹配只在四组冲突，分别获 33 和 31 次支持。两批独立计分。
+
 **2026-12-27｜800 问完成**　[正式结果与真实题例](reports/risk-05-k-final/RESULTS.md) · [逐题问答](reports/risk-05-k-final/tables/questions_answers.csv) · [独立复核](reports/risk-05-k-final/tables/README.md)
 
 仅改被问者的备选项搭配时，754/768 对预测换了实际收益分布。仅改旁人、标签或位置各为 16/768，原样复问 8/384。关系参照与一条局部规则在全部题面预测相同，不能识别完整偏好。新数据独立于此前未过门槛的试点。

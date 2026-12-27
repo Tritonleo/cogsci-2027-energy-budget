@@ -1,5 +1,9 @@
 # 研究 05 当前交接
 
+## 2026-12-27 晚｜两批正式实验均完成，不再发题
+
+[Kimi 报告](../reports/risk-05-k-final-kimi/RESULTS.md) · [DeepSeek 报告](../reports/risk-05-k-final/RESULTS.md)。两批各 800 问独立分析。Kimi 在首批正式结果后提出，沿用题面、顺序和冻结计分，分四段核清后完成。新旧授权全部结束。两个启动标签及私有账本保留，不得另行重放。下一步处理论文范围和匿名复现。
+
 ## 2026-12-27｜K 组正式批次已关闭，勿重发
 
 [中文报告](../reports/risk-05-k-final/RESULTS.md) · [逐题问答](../reports/risk-05-k-final/tables/questions_answers.csv) · [复核方法](../reports/risk-05-k-final/tables/README.md)。冻结版本 20631de，完成记录 4cb2f37。800 次均已核账，未决为零。100 元授权至此结束，不得自动续用。主张限定为本配置在新材料上选择性依赖被问者的配对历史，局部规则未排除。优先整理论文，不再自动扩样。
