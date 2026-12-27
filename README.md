@@ -1,5 +1,9 @@
 # 相同的选择，不同的备选项｜什么改变了模型对一个人的预测？
 
+**2026-12-27 深夜｜[K 组补充实验](reports/risk-05-k-probe/RESULTS.md)**　两次选择共同提供证据时，DeepSeek 未达到预设的迁移及换人标准。线索一致的对照同样偏弱。296 次派发，294 个有效回答，2 条缺失无法改变判断。新旧实验分开报告。[逐题实答](reports/risk-05-k-probe/results/questions_answers.csv) · [英文稿](paper/manuscript.md) · [中文论文主线](paper/decision.md)
+
+以下进度由新到旧。未发送、待冻结等文字保留的是当时状态。
+
 **2026-12-27｜[K 补充实验事前冻结](reports/risk-05-k-probe/PROTOCOL.md)**　独立授权 296 问、40 元上限，官方 DeepSeek Flash，148 问质量检查。题本与计分沿用 c204274。新版[论文](paper/manuscript.md)按作者指定标题明确研究对象为大型语言模型。
 
 **2026-12-27｜[补充实验审阅稿](reports/risk-05-k-probe/README.md)**　8 组各 16 个预测、2 个末句换人对照均复问，另 8 个事实核对，共拟 296 问。仅拟官方 DeepSeek Flash。两方向分别需要两次选择，均值捷径只可能在 X 方向冲突。模拟和中文题面离线校验完成。未冻结、未发题，无新预算。
