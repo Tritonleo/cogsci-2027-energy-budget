@@ -1,10 +1,12 @@
 # Whose Choice Was It? How Large Language Models Use Forgone Alternatives to Predict Individual Choices
 
-**2026-12-28 · v5.3**　[中英文摘要、真题和理论依据](revision-v5-3.md) · [论文全文](manuscript.md) · [实验二词项核对](../reports/risk-05-k-trace-audit/README.md)。按原标准报告所有实验。正文的局限集中于讨论倒数第二段，末段给出结论。以下早期导读供追溯。
+**2026-12-28 · v5.3**　[论文 PDF](CogSci-2027-v5.3.pdf) · [中英文摘要、真题和理论依据](revision-v5-3.md) · [论文全文](manuscript.md) · [实验二词项核对](../reports/risk-05-k-trace-audit/README.md)。按原标准报告所有实验。正文的局限集中于讨论倒数第二段，末段给出结论。以下早期导读供追溯。
 
 2026-12-28 · [v5.1 修改清单与核查依据](revision-v5-1.md) · [英文正文](manuscript.md) · [第五稿中文导读与三届 CogSci 对读](cognitive-contribution.md) · [中文解释与审稿意见落实表](decision.md) · [匿名排版源文件](typeset/main.typ) · [旧稿](archive/two-configs-v1.md) · [旧工作记录与引文说明](archive/two-configs-notes-v1.md)。工作稿，尚未投稿。
 
 [实验二结果](../reports/risk-05-k-probe/RESULTS.md) · [实验三结果](../reports/risk-05-k-last/RESULTS.md) · [实验三英文方法](../reports/risk-05-k-last/METHODS.md) · [英文附录](typeset/SUPPLEMENT.md) · [匿名材料说明](typeset/REPRODUCE.md)。共 2,216 次派发，含 72 次事实核对，2,144 个预测位置中 2,142 个有效。实验二两条缺失不填，迁移与换人检验均未通过。实验三 320 问全部有效，近档预测方向和换答的两项事前检验均未通过。已结束采集。
+
+本页 PDF 对应标签 `rp05-k-cognition-draft-v5.3` 的源文件。可从该标签按下方命令重建。最新分析另见[逐对换答复核](../reports/risk-05-k-paired/README.md)与[实验二的历史实答对照](../reports/risk-05-k-shift/README.md)。其中拟议的同批复现实验未实施。
 
 ## 可复核内容
 

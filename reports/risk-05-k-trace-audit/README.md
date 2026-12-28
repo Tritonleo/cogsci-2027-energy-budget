@@ -1,6 +1,6 @@
 # 只改均值线索与只改配对，哪一种更能改变预测？
 
-**v5.3 复核**　[逐题词项标记](terms.csv)只含公开刺激号、重复轮次和三项 0/1。内部核查可用 `python3 -B term_flags.py PRIVATE_DIRECTORY NEW_CSV` 从已有实验二原始记录另存至新位置。匿名包中的 `paper/typeset/revision_checks.py` 用标记复算各最终答案、同答、换答的共现数。词表没有改动，未附原始服务流。
+**v5.3 复核**　[原核查计划](PLAN.md)只报告汇总数。为复算论文新增的词项分析，v5.3 另附[逐题词项标记](terms.csv)，只含公开刺激号、重复轮次和三项 0/1。内部核查可用 `python3 -B term_flags.py PRIVATE_DIRECTORY NEW_CSV` 从已有实验二原始记录另存至新位置。匿名包中的 `paper/typeset/revision_checks.py` 用标记复算各最终答案、同答、换答的共现数。词表没有改动，未附原始服务流。
 
 **2026 年 12 月 28 日 · 现有记录的事后核查 · 无新增实验**
 

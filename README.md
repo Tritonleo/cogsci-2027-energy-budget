@@ -1,6 +1,6 @@
 # 相同的选择，不同的备选项｜什么改变了模型对一个人的预测？
 
-**2026-12-28｜[第五稿 v5.3 中英文摘要、实答与认知解释](paper/revision-v5-3.md)**　[英文稿](paper/manuscript.md)区分把一次比较归给谁和如何衡量这次比较的证据。加入原样换答时的词项复核。沿用原题与原检验，已结束采集。
+**2026-12-28｜[第五稿 v5.3 中英文摘要、实答与认知解释](paper/revision-v5-3.md)**　[英文论文 PDF](paper/CogSci-2027-v5.3.pdf) · [正文源码](paper/manuscript.md) · [逐对换答分析](reports/risk-05-k-paired/README.md) · [实验二词项复核](reports/risk-05-k-trace-audit/README.md)。区分把一次比较归给谁和如何衡量这次比较的证据。沿用原题与原检验，已结束采集。
 
 **2026-12-28｜[中英文摘要审阅稿](paper/abstract-pairing-review.md) · [实验二同批复现草案](reports/risk-05-k-shift/README.md)**　原题揭示模型对特定人物选择机会的敏感性。另列两类历史同向偏移的离线复现设计。上次末批已结清，新增方案仅供审阅，未获授权。
 
