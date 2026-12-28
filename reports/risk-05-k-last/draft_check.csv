@@ -1,0 +1,9 @@
+﻿group,job,old_min,far_min,var_rank_changes,max_rank_changes,semivar_rank_changes,floor_rank_changes
+B01,柏,68,56,0,3,0,0
+B02,柏,80,69,0,0,0,0
+B03,兰,113,104,0,0,0,0
+B04,竹,118,105,0,3,0,0
+B05,柳,102,92,0,0,0,0
+B06,杉,131,131,4,2,0,0
+B07,松,75,75,2,2,0,0
+B08,梅,86,77,2,0,0,0

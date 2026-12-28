@@ -1,5 +1,7 @@
 # 相同的选择，不同的备选项｜什么改变了模型对一个人的预测？
 
+**2026-12-28｜[最后一次补充实验事前方案](reports/risk-05-k-last/README.md)**　计划在同一批中比较被问者和旁人的相反先例。16 组新数字各有近远两档、四格历史，同场重测 32 份旧题。160 题各两次，共 320 问，单批上限 60 元。未看本批结果。保留原补测的未通过判断。[全量题面](reports/risk-05-k-last/questions.md) · [事后复核](reports/risk-05-k-stability/README.md)
+
 **2026-12-27 深夜｜[K 组补充实验](reports/risk-05-k-probe/RESULTS.md)**　两次选择共同提供证据时，DeepSeek 未达到预设的迁移及换人标准。线索一致的对照同样偏弱。296 次派发，294 个有效回答，2 条缺失无法改变判断。新旧实验分开报告。[逐题实答](reports/risk-05-k-probe/results/questions_answers.csv) · [英文稿](paper/manuscript.md) · [中文论文主线](paper/decision.md)
 
 以下进度由新到旧。未发送、待冻结等文字保留的是当时状态。
