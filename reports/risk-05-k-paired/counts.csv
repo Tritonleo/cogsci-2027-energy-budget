@@ -1,0 +1,14 @@
+﻿service,contrast,planned,repeated_reversal,XXYY,YYXX,same,within_change,incomplete
+DeepSeek,target,192,185,185,0,0,7,0
+DeepSeek,other,192,0,0,0,184,8,0
+DeepSeek,exchange,96,89,89,0,0,7,0
+DeepSeek,both,96,95,95,0,0,1,0
+Kimi,target,192,68,68,0,28,96,0
+Kimi,other,192,11,5,6,95,86,0
+Kimi,exchange,96,34,34,0,16,46,0
+Kimi,both,96,35,35,0,12,49,0
+DeepSeek,transfer_exchange_00,8,2,2,0,3,3,0
+DeepSeek,transfer_exchange_10,8,3,3,0,3,2,0
+DeepSeek,transfer_exchange_01,8,1,1,0,2,5,0
+DeepSeek,transfer_exchange_11,8,1,0,1,2,5,0
+DeepSeek,transfer_repair_both_workers,64,13,12,1,16,33,2
