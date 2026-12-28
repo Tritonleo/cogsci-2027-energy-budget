@@ -1,7 +1,7 @@
 """Render manuscript.md via the unmodified CogSci template. Typst 0.15.2, stock fonts."""
 
 from pathlib import Path
-import csv, re, sys, json
+import csv, re, sys
 
 HERE = Path(__file__).resolve().parent
 MD = HERE.parent / "manuscript.md"
@@ -78,7 +78,7 @@ def typ():
 #show: cogsci.with(
   anonymize: true,
   title: ["""
-        + re.sub(r"Language Models Use to Predict Preferences$", r"#box[\g<0>]", parts[0][2:])
+        + re.sub(r"Preference Inference in Large Language Models$", r"#box[\g<0>]", parts[0][2:])
         + """],
   author-info: [],
   abstract: ["""
@@ -160,7 +160,7 @@ def typ():
             quote = "\n\n".join(escape(t.replace("> ", "")) for t in p.split("\n>\n"))
             chunks.append("#quote(block:true)[" + quote + "]")
         elif refs:
-            if p.startswith("Kim, J."):
+            if p.startswith("Karlsson, L."):
                 chunks.append("#colbreak()")
             chunks.append(re.sub(r"\*([^*]+)\*", r"_\1_", escape(p)))
         else:

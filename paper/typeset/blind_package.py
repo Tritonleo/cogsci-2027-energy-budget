@@ -15,6 +15,7 @@ def clean(text):
         ("risk-05-k-final", "deepseek"),
         ("risk-05-k-rebuttal", "diagnostics"),
         ("risk-05-k-probe", "probe"),
+        ("risk-05-k-stability", "stability"),
         ("the published 32fff3c tables", "the included response tables"),
         ("experiments/risk-05/menu_c/kprobe", "offline/data/new/probe"),
     ]:
@@ -38,6 +39,8 @@ def export(dst):
         copy("reports/risk-05-k-final/data/groups.jsonl")
         copy("paper/typeset/REPRODUCE.md", "README.md", True)
         copy("paper/typeset/replay.py", edit=True)
+        copy("paper/typeset/evidence.py", edit=True)
+        copy("reports/risk-05-k-stability/audit.py", edit=True)
         for f in [
             "audit.py",
             "audit.json",
@@ -67,6 +70,7 @@ def export(dst):
             "predictions.csv",
             "previous_mirror.csv",
             "questions.jsonl",
+            "questions.md",
             "schedule.csv",
             "simulation.csv",
         ]:

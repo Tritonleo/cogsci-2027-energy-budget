@@ -1,4 +1,6 @@
-# CogSci 论文取舍｜过去选得稳，今天该怎样替他选？
+# CogSci 论文取舍｜谁的选择，什么证据？
+
+**2026-12-28｜[论文 v4](../paper/manuscript.md)**　Whose Choice Was It? A Behavioral Test of Preference Inference in Large Language Models。以社会推断实验研究智能工具的可观测行为。将观察者响应谁的经历和什么比较可以区分偏好分开。原题可由两个观察者给出相同预测分布。补测中交换两种候选偏好都赞同的配对，预测仍系统移动。此推论取决于候选类型和选择误差模型，属于事后分析。[人类范式及 2024–2026 年 CogSci 文献对读](../paper/cognitive-contribution.md)。
 
 **2026-12-28｜[最后一批事前方案](../reports/risk-05-k-last/README.md)**　固定支持 X 的两次选择，仅把链外的相反先例交给不同人物。分开检验比较归属对选择方向和复问稳定性的影响。无论结果如何，不把行为依赖写成稳定效用恢复，也不据此证明人机共享心理机制。本批后停止新实验。
 
