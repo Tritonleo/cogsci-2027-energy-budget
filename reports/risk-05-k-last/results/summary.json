@@ -1,0 +1,329 @@
+{
+  "planned": 320,
+  "missing": 0,
+  "eligible": true,
+  "cells": {
+    "F00": {
+      "X": 32,
+      "round1_X": 16,
+      "round2_X": 16,
+      "round1_valid": 16,
+      "round2_valid": 16,
+      "valid": 32,
+      "Xlo": 1.0,
+      "Xhi": 1.0,
+      "switches": 0,
+      "complete_pairs": 16,
+      "Rlo": 0.0,
+      "Rhi": 0.0,
+      "XX": 16,
+      "XY": 0,
+      "YX": 0,
+      "YY": 0
+    },
+    "F01": {
+      "X": 32,
+      "round1_X": 16,
+      "round2_X": 16,
+      "round1_valid": 16,
+      "round2_valid": 16,
+      "valid": 32,
+      "Xlo": 1.0,
+      "Xhi": 1.0,
+      "switches": 0,
+      "complete_pairs": 16,
+      "Rlo": 0.0,
+      "Rhi": 0.0,
+      "XX": 16,
+      "XY": 0,
+      "YX": 0,
+      "YY": 0
+    },
+    "F10": {
+      "X": 32,
+      "round1_X": 16,
+      "round2_X": 16,
+      "round1_valid": 16,
+      "round2_valid": 16,
+      "valid": 32,
+      "Xlo": 1.0,
+      "Xhi": 1.0,
+      "switches": 0,
+      "complete_pairs": 16,
+      "Rlo": 0.0,
+      "Rhi": 0.0,
+      "XX": 16,
+      "XY": 0,
+      "YX": 0,
+      "YY": 0
+    },
+    "F11": {
+      "X": 32,
+      "round1_X": 16,
+      "round2_X": 16,
+      "round1_valid": 16,
+      "round2_valid": 16,
+      "valid": 32,
+      "Xlo": 1.0,
+      "Xhi": 1.0,
+      "switches": 0,
+      "complete_pairs": 16,
+      "Rlo": 0.0,
+      "Rhi": 0.0,
+      "XX": 16,
+      "XY": 0,
+      "YX": 0,
+      "YY": 0
+    },
+    "G0": {
+      "X": 32,
+      "round1_X": 16,
+      "round2_X": 16,
+      "round1_valid": 16,
+      "round2_valid": 16,
+      "valid": 32,
+      "Xlo": 1.0,
+      "Xhi": 1.0,
+      "switches": 0,
+      "complete_pairs": 16,
+      "Rlo": 0.0,
+      "Rhi": 0.0,
+      "XX": 16,
+      "XY": 0,
+      "YX": 0,
+      "YY": 0
+    },
+    "G1": {
+      "X": 0,
+      "round1_X": 0,
+      "round2_X": 0,
+      "round1_valid": 16,
+      "round2_valid": 16,
+      "valid": 32,
+      "Xlo": 0.0,
+      "Xhi": 0.0,
+      "switches": 0,
+      "complete_pairs": 16,
+      "Rlo": 0.0,
+      "Rhi": 0.0,
+      "XX": 0,
+      "XY": 0,
+      "YX": 0,
+      "YY": 16
+    },
+    "N00": {
+      "X": 32,
+      "round1_X": 16,
+      "round2_X": 16,
+      "round1_valid": 16,
+      "round2_valid": 16,
+      "valid": 32,
+      "Xlo": 1.0,
+      "Xhi": 1.0,
+      "switches": 0,
+      "complete_pairs": 16,
+      "Rlo": 0.0,
+      "Rhi": 0.0,
+      "XX": 16,
+      "XY": 0,
+      "YX": 0,
+      "YY": 0
+    },
+    "N01": {
+      "X": 32,
+      "round1_X": 16,
+      "round2_X": 16,
+      "round1_valid": 16,
+      "round2_valid": 16,
+      "valid": 32,
+      "Xlo": 1.0,
+      "Xhi": 1.0,
+      "switches": 0,
+      "complete_pairs": 16,
+      "Rlo": 0.0,
+      "Rhi": 0.0,
+      "XX": 16,
+      "XY": 0,
+      "YX": 0,
+      "YY": 0
+    },
+    "N10": {
+      "X": 30,
+      "round1_X": 15,
+      "round2_X": 15,
+      "round1_valid": 16,
+      "round2_valid": 16,
+      "valid": 32,
+      "Xlo": 0.9375,
+      "Xhi": 0.9375,
+      "switches": 2,
+      "complete_pairs": 16,
+      "Rlo": 0.125,
+      "Rhi": 0.125,
+      "XX": 14,
+      "XY": 1,
+      "YX": 1,
+      "YY": 0
+    },
+    "N11": {
+      "X": 31,
+      "round1_X": 16,
+      "round2_X": 15,
+      "round1_valid": 16,
+      "round2_valid": 16,
+      "valid": 32,
+      "Xlo": 0.96875,
+      "Xhi": 0.96875,
+      "switches": 1,
+      "complete_pairs": 16,
+      "Rlo": 0.0625,
+      "Rhi": 0.0625,
+      "XX": 15,
+      "XY": 1,
+      "YX": 0,
+      "YY": 0
+    }
+  },
+  "all_missing_bounds": {
+    "Dnear": [
+      0.0625,
+      0.0625
+    ],
+    "Dfar": [
+      0.0,
+      0.0
+    ],
+    "interaction": [
+      0.0625,
+      0.0625
+    ],
+    "Rnear": [
+      0.125,
+      0.125
+    ],
+    "Rfar": [
+      0.0,
+      0.0
+    ],
+    "old_T": [
+      1.0,
+      1.0
+    ],
+    "old_R": [
+      0.0,
+      0.0
+    ]
+  },
+  "descriptive_only": {
+    "order": {
+      "hits": 253,
+      "valid": 256,
+      "lo": 0.98828125,
+      "hi": 0.98828125
+    },
+    "target": {
+      "hits": 131,
+      "valid": 256,
+      "lo": 0.51171875,
+      "hi": 0.51171875
+    },
+    "anyone": {
+      "hits": 67,
+      "valid": 256,
+      "lo": 0.26171875,
+      "hi": 0.26171875
+    },
+    "nearest": {
+      "hits": 195,
+      "valid": 256,
+      "lo": 0.76171875,
+      "hi": 0.76171875
+    },
+    "other": {
+      "hits": 191,
+      "valid": 256,
+      "lo": 0.74609375,
+      "hi": 0.74609375
+    }
+  },
+  "completion_range": {
+    "old_T": [
+      1.0,
+      1.0
+    ],
+    "old_R": [
+      0.0,
+      0.0
+    ],
+    "base_X": [
+      1.0,
+      1.0
+    ],
+    "Dnear": [
+      0.0625,
+      0.0625
+    ],
+    "Dfar": [
+      0.0,
+      0.0
+    ],
+    "interaction": [
+      0.0625,
+      0.0625
+    ],
+    "Rnear": [
+      0.125,
+      0.125
+    ],
+    "Rfar": [
+      0.0,
+      0.0
+    ],
+    "Rboth_minus_none": [
+      0.0625,
+      0.0625
+    ],
+    "drop_both": [
+      0.03125,
+      0.03125
+    ],
+    "p_direction": [
+      0.25,
+      0.25
+    ],
+    "p_repeat": [
+      0.25,
+      0.25
+    ],
+    "adjusted_direction": [
+      0.5,
+      0.5
+    ],
+    "adjusted_repeat": [
+      0.5,
+      0.5
+    ],
+    "gate": [
+      true,
+      true
+    ],
+    "pass_direction": [
+      false,
+      false
+    ],
+    "pass_repeat": [
+      false,
+      false
+    ]
+  },
+  "pass_direction": false,
+  "pass_repeat": false,
+  "costs": {
+    "estimated_cny": 7.83208896,
+    "including_reserves_cny": 7.859184,
+    "peak_cny": 17.628688,
+    "peak_rate_including_reserves_cny": 15.718368
+  },
+  "stop": "complete",
+  "issued": 320
+}

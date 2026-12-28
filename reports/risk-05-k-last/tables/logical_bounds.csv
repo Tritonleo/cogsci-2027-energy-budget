@@ -1,0 +1,13 @@
+﻿contrast,lo,hi
+Dnear,0.0625,0.0625
+Dfar,0.0,0.0
+Rnear,0.125,0.125
+Rfar,0.0,0.0
+old_T,1.0,1.0
+drop_both,0.03125,0.03125
+Rboth_minus_none,0.0625,0.0625
+Fdrop_both,0.0,0.0
+FRboth_minus_none,0.0,0.0
+old_R,0.0,0.0
+interaction,0.0625,0.0625
+Rnear_minus_Rfar,0.125,0.125

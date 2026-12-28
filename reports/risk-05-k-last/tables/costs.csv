@@ -1,0 +1,4 @@
+﻿subset,issued,settled,valid,truncated,invalid,unknown,unsent,input,cached,output,max_output,factor1,factor2,estimated_cny,uncached_with_holds_cny,peak_rate_with_holds_cny
+round1,160,160,160,0,0,0,0,57504,7168,947080,13295,160,0,3.83879936,3.845824,7.691648
+round2,160,160,160,0,0,0,0,57504,20480,988964,19660,160,0,3.9932896,4.01336,8.02672
+total,320,320,320,0,0,0,0,115008,27648,1936044,19660,320,0,7.83208896,7.859184,15.718368

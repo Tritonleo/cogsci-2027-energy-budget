@@ -1,0 +1,2 @@
+﻿assumed_by_schedule,old_T,old_R,base_X,gate,Dnear,Rnear,Dfar,Rfar,interaction,Rboth_minus_none,drop_both,p_direction,p_repeat,adjusted_direction,adjusted_repeat,pass_direction,pass_repeat
+observed,1.0,0.0,1.0,True,0.0625,0.125,0.0,0.0,0.0625,0.0625,0.03125,0.25,0.25,0.5,0.5,False,False
