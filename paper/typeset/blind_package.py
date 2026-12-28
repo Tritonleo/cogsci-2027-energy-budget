@@ -14,6 +14,7 @@ def clean(text):
         ("risk-05-k-final-kimi", "kimi"),
         ("risk-05-k-final", "deepseek"),
         ("risk-05-k-rebuttal", "diagnostics"),
+        ("risk-05-k-trace-audit", "terms"),
         ("risk-05-k-probe", "probe"),
         ("risk-05-k-stability", "stability"),
         ("risk-05-k-last", "attribution"),
@@ -45,6 +46,7 @@ def export(dst):
         copy("paper/typeset/replay.py", edit=True)
         copy("paper/typeset/evidence.py", edit=True)
         copy("paper/typeset/revision_checks.py", edit=True)
+        copy("reports/risk-05-k-trace-audit/terms.csv")
         copy("reports/risk-05-k-stability/audit.py", edit=True)
         for f in [
             "audit.py",

@@ -108,3 +108,5 @@ python3 -B paper/typeset/revision_checks.py
 ~~~
 
 It deletes all upward crossings and checks reachability for both sets of materials. It also verifies the new numerical example, Kimi within-set contrasts, the direction of every threshold conflict, both Figure 2 series and repeat-call prefix cache counts. All are offline diagnostics. No decision rule or response was altered.
+
+The same script joins reports/terms/terms.csv to Experiment 2 final codes on stimulus and repeat. A 1 marks a term family present at least once in the provider-returned text. The 254 rows contain no text or service metadata. The table allows independent recalculation of co-occurrence and switches from indicators. The supplement gives the search dictionary. Private source streams are excluded.

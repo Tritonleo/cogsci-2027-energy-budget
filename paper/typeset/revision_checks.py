@@ -1,4 +1,4 @@
-"""Post hoc checks for the crossing argument, Figure 2, Kimi and token counts.
+"""Post hoc checks for the crossing argument, Figure 2, Kimi, term flags and token counts.
 
 Only reads the published observation tables and materials. No requests.
 """
@@ -126,6 +126,38 @@ def transfer():
         print(r["kl"], "history 0 and 1", Counter(a), Counter(b))
 
 
+def terms():
+    codes = {
+        (r["id"], r["repeat"]): r["physical"]
+        for r in rows(PROBE / "results/questions_answers.csv")
+        if r["kind"] == "core" and r["finish"] == "stop"
+    }
+    flags = rows(REPORTS / "risk-05-k-trace-audit/terms.csv")
+    assert len(codes) == len(flags) == 254
+    assert set(codes) == {(r["id"], r["repeat"]) for r in flags}
+    by_job = Counter()
+    pairs = defaultdict(dict)
+    for r in flags:
+        values = [r[k] for k in ("mean", "dominance", "transitivity")]
+        assert set(values) <= {"0", "1"} and r["mean"] == "1"
+        job = codes[r["id"], r["repeat"]]
+        both = r["dominance"] == "1"
+        by_job[job, "total"] += 1
+        by_job[job, "both"] += both
+        by_job[job, "three"] += both and r["transitivity"] == "1"
+        pairs[r["id"]][r["repeat"]] = job, both
+    counts = Counter()
+    for v in pairs.values():
+        if len(v) == 2:
+            (a, x), (b, y) = v["1"], v["2"]
+            counts[a != b, x and y] += 1
+    assert len(pairs) == 128
+    assert counts == {(True, True): 36, (False, True): 85, (False, False): 5}
+    for job, expected in (("X", (158, 156, 100)), ("Y", (96, 93, 66))):
+        assert tuple(by_job[job, k] for k in ("total", "both", "three")) == expected
+    print("Mean and dominance terms in both responses: 36/36 switches, 85/90 repeats without a switch.")
+
+
 def cache():
     for path, keep, expected in [
         (INITIAL / "tables", lambda r: r["repeat"] in ("1", "2"), (384, 8, 0)),
@@ -160,4 +192,5 @@ if __name__ == "__main__":
     paths()
     kimi()
     transfer()
+    terms()
     cache()

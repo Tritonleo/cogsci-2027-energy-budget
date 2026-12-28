@@ -70,6 +70,24 @@ The criteria in the methods were fixed operational thresholds. A difference of 5
 
 For Figure 2, the order of conditions corresponds to 00, 10, 01 and 11 in the cue manipulation fields. The history-0 numbers of X responses were 32, 32, 19 and 16 of 32 each. In history 1 the observed counts were 21/32, 19/32, 9/31 and 10/31. For the two incomplete cells, the interval endpoints divide the observed number of X responses and that number plus one by 32. No observation was imputed. The intervals quantify missingness only.
 
+## Experiment 2. Terms in returned explanations
+
+In an exploratory check after scoring, we searched the reasoning field of each normally completed core response. We joined text fragments in their original order and counted the presence of each term family once per response. We excluded the 32 name variants, eight factual checks and two core attempts without a final answer. We counted negated mentions as well as affirmative ones. The terms were chosen after observing the behavioral results.
+
+* Mean terms comprised 均值, 平均, 期望, mean, average, expected value, expected payoff and EV.
+* Dominance terms comprised 支配, 占优, dominance, dominant, dominate, dominates, dominated, dominating and FOSD.
+* Transitivity terms comprised 传递性, 传递律, 传递关系, transitive and transitivity.
+
+We used substring matching for Chinese and case-insensitive matching with ASCII word boundaries for English. The final codes were scored separately.
+
+|Final forecast|Responses|Mean terms|Mean and dominance terms|All three families|
+|---|---:|---:|---:|---:|
+|X|158|158|156|100|
+|Y|96|96|93|66|
+|Total|254|254|249|166|
+
+Both responses mentioned mean and dominance in 36/36 pairs with a forecast change and 85/90 pairs with the same forecast. The other two prompts each had one valid response. The unit for the table is a response. The unit for the repetition comparison is a complete pair. For the terms and codes used in these counts, see reports/terms/terms.csv and reports/probe/results/questions_answers.csv in the replication package.
+
 ## Repeat disagreement at an API endpoint
 
 We compared each complete pair of identical prompts using the final code and the number of cached input tokens reported on its second call. This is a retrospective check. The three samples comprise 384 original DeepSeek prompts, 126 complete transfer core prompts and 128 new prompts in Experiment 3. We exclude the name variants, old controls and two incomplete pairs. All 638 second calls reported 128 cached input tokens, fewer than the input length in every case. No contrast of hit counts across these groups is available.

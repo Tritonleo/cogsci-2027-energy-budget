@@ -163,7 +163,7 @@ def typ():
   anonymize: true,
   title: ["""
         + re.sub(
-            r"Large Language Models Use to Predict Preferences$",
+            r"Use Forgone Alternatives to Predict Individual Choices$",
             r"#box[\g<0>]",
             parts[0][2:],
         )
