@@ -1,5 +1,9 @@
 # 相同的选择，不同的备选项｜什么改变了模型对一个人的预测？
 
+**2026-12-28｜[全批次论文 v5](paper/manuscript.md) · [实验三结果](reports/risk-05-k-last/RESULTS.md)**　最后 320 问已全部结算有效。把近似反例从旁人移给被问者，预测方向和原样换答两项检验均未通过。事后发现，均值跨越规则与可传递排序在末批每一题都同向。保留此前迁移与换人失败。研究到此停止采集。[逐题问答](reports/risk-05-k-last/results/questions_answers.csv) · [中文导读](paper/cognitive-contribution.md) · [匿名复现与排版](paper/README.md)
+
+## 历次记录
+
 **2026-12-28｜[认知科学论文第四稿](paper/manuscript.md)**　改变某个人选择时的备选项能否改变预测？若两个候选偏好对改动的比较始终一致，还会怎样？[中文导读、真实题目与近三届 CogSci 对读](paper/cognitive-contribution.md) · [复现与排版](paper/README.md)。保留三批完整记录和未通过的迁移检验。最后 320 问的结果尚未纳入。
 
 **2026-12-28｜[最后一次补充实验事前方案](reports/risk-05-k-last/README.md)**　计划在同一批中比较被问者和旁人的相反先例。16 组新数字各有近远两档、四格历史，同场重测 32 份旧题。160 题各两次，共 320 问，单批上限 60 元。未看本批结果。保留原补测的未通过判断。[全量题面](reports/risk-05-k-last/questions.md) · [事后复核](reports/risk-05-k-stability/README.md)

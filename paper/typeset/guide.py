@@ -15,7 +15,7 @@ START = r"""
 #set page(paper:"a4", margin:(x:47pt,top:54pt,bottom:52pt),
   header: [
     #set text(font:sans,size:8.2pt,fill:ocean,weight:"bold")
-    COGSCI 2027   /   研究导读 #h(1fr) WHOSE CHOICE WAS IT?    /    V4
+    COGSCI 2027   /   研究导读 #h(1fr) WHOSE CHOICE WAS IT?    /    V5
     #v(3pt)
     #line(length:100%,stroke:.7pt+ocean)
   ],
@@ -56,7 +56,7 @@ def guide():
     code = [START, "#set text(size:11pt)\n#set par(leading:6pt,spacing:8pt)"]
     section = 0
     tables = iter(
-        ["(40%,30%,30%)", "(21%,38%,41%)", "(17%,24%,20%,19%,20%)", "(22%,39%,39%)"]
+        ["(40%,30%,30%)", "(21%,38%,41%)", "(17%,24%,20%,19%,20%)", "(22%,39%,39%)", "(28%,24%,24%,24%)"]
     )
     for part in re.split(r"(~~~text\n.*?\n~~~)", TEXT, flags=re.S):
         if part.startswith("~~~text"):
@@ -77,12 +77,12 @@ def guide():
                 code.append('#text(font:sans,size:20pt,weight:"bold")[' + s[2:] + "]")
             elif s.startswith("## "):
                 section += 1
-                if section in (2, 4, 5):
+                if section in (2, 4, 5, 7):
                     code.append("#pagebreak()")
                     code.append(
                         "#set text(size:12.5pt)\n#set par(leading:9pt,spacing:14pt)"
                     )
-                if section == 5:
+                if section in (5, 7):
                     code.append(
                         "#set text(size:11.7pt)\n#set par(leading:7pt,spacing:12pt)"
                     )

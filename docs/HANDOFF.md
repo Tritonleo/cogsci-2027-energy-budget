@@ -1,5 +1,9 @@
 # 研究 05 当前交接
 
+**2026-12-28｜当前交接 · 已结束采集**　最后一次实验已完成，禁止再次派发。方案 rp05-k-last-freeze-v1，脱敏归档 rp05-k-last-results-v1，合稿 rp05-k-cognition-draft-v5。先读[末批报告和全部原题实答](../reports/risk-05-k-last/RESULTS.md)、[中文导读](../paper/cognitive-contribution.md)和[稿件复核要求](../paper/README.md)。共 2,216 次派发，补测两条缺失不填，末批无缺失。方向差与原样换答差都来自同两组，两项均未通过。上一批的后验不变性分析和跨批次均值规则复核保留为探索性。余下事项为作者核对文献、数字、译文、AI 声明及匿名提交要求。内部带 Git 的材料不得当匿名附件。
+
+## 历史交接
+
 **2026-12-28｜[论文第四稿导读](../paper/cognitive-contribution.md)**　英文合稿底本为 rp05-k-cognition-draft-v4 的 paper/manuscript.md，基于 rp05-k-last-freeze-v1，尚无 320 问结果。请在末批采集与脱敏封存后将此稿与结果合并，保留两批旧题、补测失败、事后复核和末批事前检验的时间顺序。正文以 Markdown 为准，按 [paper/README.md](../paper/README.md) 重新生成排版。匿名附件也需加入末批题目、结果、判据和复核程序。不得因合稿改变冻结目录或重复派发。
 
 **2026-12-28｜[K 组最后一次实验](../reports/risk-05-k-last/README.md)**　批准单批 rp05-k-last-01，定于当日北京时间中午 12:00 触发。冻结标签 rp05-k-last-freeze-v1。先核对远端 rp05-k-last-01-started、私有账本和进程。任何启动记录均禁止再次派发。无回退、无补发。最多 320 问、60 元。按冻结脚本脱敏核费，保留全部缺失，单列原样换答和方向差，将结果纳入稿件后只做论文与复现工作。

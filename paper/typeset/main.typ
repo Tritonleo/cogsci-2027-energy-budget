@@ -4,7 +4,7 @@
   anonymize: true,
   title: [Whose Choice Was It? A Behavioral Test of #box[Preference Inference in Large Language Models]],
   author-info: [],
-  abstract: [How does an AI assistant predict a person's next choice? We adapted experiments on human preference learning to study large language models (LLMs) as observers. Two workers accepted the same jobs and declined the same alternatives. We varied which alternatives each worker passed up on each occasion. Across 24 payoff sets, changing the queried worker's pairings shifted forecasts by 97.9 percentage points for DeepSeek Flash and 54.7 for Kimi K3.1 Pro. Exact repeats yielded different forecasts 2.1% and 28.6% of the time. A Bayesian observer and a simple mean threshold could produce identical response probabilities on all original prompts. DeepSeek failed a transfer test. Exploratory analyses showed that rearranging comparisons uninformative to this observer reduced forecasts of the higher-mean job in all eight new sets. Behavioral tests of opaque systems can distinguish whose choices matter from what those choices reveal about preferences.],
+  abstract: [Which choices inform a forecast about another person? We adapted human preference learning experiments to study large language models as observers. Two workers accepted the same jobs and declined the same alternatives. Only the pairings differed. Across 24 payoff sets, changing the queried worker's pairings shifted forecasts by 97.9 percentage points for DeepSeek Flash and 54.7 for Kimi K3.1 Pro. Yet a Bayesian observer and a mean threshold could produce identical response probabilities. DeepSeek failed a transfer test. Exploratory analyses suggested that comparisons uninformative to this observer affected forecasts. A final experiment reassigned a contrary example between workers. Neither forecast direction nor repeat disagreement met the criteria for an attribution effect. DeepSeek forecast the higher-mean job on 253 of 256 new trials. These tests distinguish whose choices influence an opaque system from what those choices reveal about preferences.],
   keywords: ("machine behavior", "social cognition", "inverse decision-making", "preference inference", "large language models"),
   hyphenate: true,
 )
@@ -86,13 +86,9 @@ The worker named in the question and the order of names were balanced across set
 
 == Study history and service settings
 
-Earlier pilots shaped the design. We excluded one provider's Qwen responses from the present evidence after observing comprehension failures of unknown origin. Kimi answered “cannot determine” on 11/12 initial conditional questions in an early pilot. DeepSeek lost 10/12 free predictions to truncation. In a limit diagnostic 4/12 were valid at 16,384 tokens and 12/12 at 65,536, with one of two repeats changing at the larger limit. A subsequent five-outcome DeepSeek pilot failed its continuation criteria. Only 6/8 majorities followed the benchmark and 3/8 prompts elicited unanimous answers. We changed wording, payoffs, paths and design together. No pilot data enter the tests.
+Early pilots exposed truncation, frequent abstention and weak transfer. We excluded one provider's Qwen responses after observing comprehension failures of unknown origin. No pilot responses enter these tests. After losing a review copy, we regenerated and verified the materials. Byte identity to that copy is unknown. We froze the final stimuli, code and criteria before collection. We decided to replicate with Kimi after seeing DeepSeek's results and froze its protocol separately. All freezes used version control without third-party registration.
 
-After loss of an earlier review copy, we rebuilt the materials from the design record and verified seeds, draws, predictions and schedule. Byte identity with that copy is unknown. We froze the exact materials, code and criteria before collection. We decided to replicate with Kimi after seeing DeepSeek's results and froze that protocol separately. Both freezes used version control without third-party registration.
-
-On December 27, 2026, both official services received identical prompts in the same order at different times. Blocks of four predictions covered the four histories for a set and presentation in rotating order. Factual checks were interleaved. First responses occupied positions 1–400, repeats 401–800, with at most four concurrent requests. We paused Kimi every 200 requests to check usage and truncation.
-
-Both used low reasoning effort and a 65,536-token output limit. DeepSeek Flash (deepseek-flash, listed as DeepSeek-V4.1-Flash-1214) used top-p 1 with temperature unspecified. The domestic Kimi K3.1 Pro service used fixed defaults of top-p .95 and temperature 1. Mean prediction lengths including reasoning were 6,991.5 and 1,498.7 tokens, respectively. Token counts need not measure comparable computation. Caching occurred and server-side sampling independence was unknown. We scored final codes only.
+On December 27, 2026, the two official services received identical prompts in the same order in separate runs. Each round interleaved 384 forecasts and 16 checks with up to four concurrent requests. DeepSeek Flash (deepseek-flash) and Kimi K3.1 Pro used low reasoning effort and a 65,536-token limit. DeepSeek used top-p 1 with no temperature specified. Kimi used top-p .95 and temperature 1. We scored final codes only. Caching occurred and sampling independence was unknown.
 
 == Prospective criteria
 
@@ -145,23 +141,7 @@ table.hline(),), caption: [Predictions of different jobs. The first five rows ea
 
 The remaining analyses of these responses are exploratory. Kimi's agreement with the benchmark changed by just two answers across rounds (298/384 vs. 296/384). Yet 110 individual forecasts changed. Of the remainder, 242 agreed twice and 32 disagreed twice. DeepSeek agreed on 380/384 in each round, with eight changes and no repeated departures. For Kimi, disagreement after a change of target history exceeded repeat disagreement in 20 sets and fell below it in four.
 
-Relabeling can affect model judgments (Zheng et al., 2024). Nearly equal disagreement rates under relabeling and repetition can conceal a directional bias. With stable X probabilities p and q and independent draws, disagreement across prompts is C = p(1−q) + q(1−p). Mean disagreement within prompts is R = p(1−p) + q(1−q). Subtracting gives
-
-$ C - R = (p-q)^2. $
-
-A uniform shift of 6.25 points would add just 0.39 points of disagreement. Kimi predicted X on 233/384 trials when labeled #text(font: "Noto Serif CJK SC")[甲] and 209/384 when labeled #text(font: "Noto Serif CJK SC")[乙]. Most of the difference arose in history 1 (69 vs. 47 of 192).
-
-#figure(table(columns: 5, align: (left, right, right, right, right), inset: (x: 2.7pt, y: 2.2pt),
-table.hline(),
-[*Contrast*], [*DeepSeek*], [*p*], [*Kimi*], [*p*],
-table.hline(),
-[X share], [0.00], [1.000], [+7.55], [.027],
-[X first vs. second], [+0.52], [.688], [+7.29], [.049],
-[X labeled #text(font: "Noto Serif CJK SC")[甲] vs. #text(font: "Noto Serif CJK SC")[乙]], [−0.52], [.688], [+6.25], [.064],
-[Other history 0 vs. 1], [+1.56], [.031], [+3.13], [.402],
-table.hline(),), caption: [Exploratory signed differences in points and two-sided set-level sign-flip tests. X share is relative to 50%. The other contrasts compare probabilities of X.], kind: table, placement: auto)
-
-Kimi followed the benchmark more often in history 0 than 1 (84.9% vs. 69.8%). Mean yield covaries with other properties of X. DeepSeek's other-worker effect was positive in six sets and zero in eighteen. Table 4 gives unadjusted tests. Holm (1979) adjustment across all eight gave p values ≥ .214, leaving bias unresolved.
+Similar disagreement rates after relabeling and repetition can conceal systematic label preferences (Zheng et al., 2024). Kimi predicted X on 233/384 trials when labeled #text(font: "Noto Serif CJK SC")[甲] and 209/384 when labeled #text(font: "Noto Serif CJK SC")[乙]. Under independent draws a uniform 6.25-point shift adds just 0.39 points of disagreement (supplement). Eight exploratory bias tests were inconclusive after Holm (1979) correction (adjusted p ≥ .214).
 
 == Dependence on the materials
 
@@ -193,28 +173,11 @@ Now consider a rule inspired by the study of simple decision heuristics (Gigeren
 
 Reverse the rule's forecast with probability ε. It now matches the posterior sampler's response probabilities on every one of the 384 prompts. Independent repetition cannot distinguish them. If the observer also samples the worker's future error, choosing reversal probability 2ε(1−ε) restores equivalence. This construction establishes a limit of the task. We did not fit either observer to the data or assume these particular types exhaust realistic preferences.
 
-== Why additional examples can fail
+== How to separate the accounts
 
-The ambiguity has a directional structure. Consider a path from Y to X ending with strict dominance over X. Suppose no past job has X's mean. The path starts below that mean and must reach a job above it before its last step. Dominance can only decrease the mean along the path. The first upward crossing must therefore be an observed choice of a lower-mean job over a higher-mean alternative. Every such path to X from Y triggers the rule.
+Change Tea alone to 70, 161, 182. The history-0 argument through Pine and Plum is intact, but Tea now totals 413, below X's 416, and was chosen over Bamboo at 422. The likelihood ratio is unchanged and the rule switches to Y. This example was never administered. It suggests changing comparisons outside the argument for X.
 
-The converse fails. Change Tea alone to 70, 161, 182. The history-0 argument through Pine and Plum is intact, but Tea now totals 413, below X's 416, and was chosen over Bamboo at 422. The likelihood ratio is unchanged and the rule switches to Y. This mathematical example was never administered. It illustrates how to separate the accounts by changing a comparison outside the argument for X.
-
-== Other shortcuts
-
-We also examined prespecified alternatives. Past examples can support generalization by similarity (Karlsson et al., 2007). Our distance rule matches accepted and declined jobs to today's two jobs in whichever orientation minimizes summed absolute rank-wise differences across all historical pairs. A variant uses log yields. Two further rules match the rejection paired with the highest-mean acceptance or use mean log yields to select an anchor among the first two rejections (details in the supplement).
-
-#figure(table(columns: 6, align: (left, right, right, right, right, right), inset: (x: 2.7pt, y: 2.2pt),
-table.hline(),
-[*Rule*], [*Sets*], [*X/Y*], [*DS*], [*K*], [*E*],
-table.hline(),
-[Pair distance], [4], [32/32], [63], [33], [49.5],
-[Log distance], [3], [48/0], [47], [43], [40.8],
-[Paired rejection], [4], [0/64], [64], [48], [44.7],
-[Mean log anchor], [17], [240/48], [285], [235], [237.3],
-[Local dominance], [0], [0/0], [—], [—], [—],
-table.hline(),), caption: [Conflict trials for prespecified rules. X/Y gives counts by benchmark direction. DS and K count responses favoring the benchmark. E gives Kimi's expected count from its two overall history-specific agreement rates.], kind: table, placement: auto)
-
-Requiring the crossing rejection also to dominate X yielded the same predictions. Both crossing rules matched 760/768 and 594/768 responses, exactly like the benchmark. All log-distance conflicts favored X under the benchmark. Raw-distance conflicts came solely from four near-copy sets. Kimi's 33 versus 31 split there is inconclusive (Table 5).
+Another possibility is generalization from similar examples (Karlsson et al., 2007). A prespecified rule aligns each accepted and declined job with X and Y in both orientations. It picks the orientation and occasion minimizing summed absolute rank-wise differences and predicts the job aligned with the acceptance. On the 64 conflicts with this rule, all from four sets with near copies, DeepSeek followed the benchmark 63 times and Kimi 33 times. A threshold variant requiring the declined job to dominate X never conflicted with the benchmark. The supplement gives the full comparisons.
 
 = Experiment 2. Testing Transfer
 
@@ -240,9 +203,9 @@ table.hline(),
 [Both], [15.63–18.75], [50], [12/31],
 table.hline(),), caption: [Target effect T in percentage points and exact repeat changes in Experiment 2. Ranges cover every completion of the two missing answers.], kind: table, placement: auto)
 
-Both single interventions cleared their lower thresholds (Table 6). Even when all cues agreed, the effect fell short. With both changes, six sets had positive T. We required seven of eight. The other-worker effect was 21.88–25.00 points. Only 16/32 forecasts favored X in history 0, short of 22. Exchanging the two histories gave D = −6.25 points, below the required 25. At most 20 of 32 repeated forecasts could agree, with 24 required. Changing only the queried name yielded 15.63 points, positive in four sets, against requirements of 50 points and seven sets. This test reused core responses.
+Both single interventions cleared their lower thresholds (Table 4). Even when all cues agreed, the effect fell short. With both changes, six sets had positive T. We required seven of eight. The other-worker effect was 21.88–25.00 points. Only 16/32 forecasts favored X in history 0, short of 22. Exchanging the two histories gave D = −6.25 points, below the required 25. At most 20 of 32 repeated forecasts could agree, with 24 required. Changing only the queried name yielded 15.63 points, positive in four sets, against requirements of 50 points and seven sets. This test reused core responses.
 
-Of 254 valid core responses, 166 followed the benchmark, 158 predicted X and 134 matched the threshold. Another prespecified rule matched all new benchmark directions. It predicted Y when Y dominated an accepted job whose paired rejection had a mean above X. Otherwise it predicted X. It conflicted with the original benchmark on 128 responses per service. Retrospectively, DeepSeek followed the benchmark on 126 and Kimi on 88.
+Of 254 valid core responses, 166 followed the benchmark, 158 predicted X and 134 matched the threshold. On the 64 trials where the threshold and benchmark disagreed, 48 forecasts followed the benchmark. Another prespecified rule matched all new benchmark directions. It predicted Y when Y dominated an accepted job whose paired rejection had a mean above X. Otherwise it predicted X. It conflicted with the original benchmark on 128 responses per service. Retrospectively, DeepSeek followed the benchmark on 126 and Kimi on 88.
 
 == When unchanged evidence changes the forecast
 
@@ -260,19 +223,39 @@ $ T = 1 - R - 2B. $
 
 Filling both blanks in all possible ways gives a pooled core T of 29.69–31.25 points. Compared with DeepSeek's original 97.92 points, additional changes account arithmetically for 26.04–27.60 points of the decline. Repeated departures account for 40.63. Two answers do not establish a stable contrary preference. In history 0 alone, the exchange took repeat changes from 0/32 to 15/32. On seven additional prompts the model predicted Y twice. Averaging over replications obscures the distinction.
 
+= Experiment 3. Whose Counterexample?
+
+Experiment 2 changed both people's comparisons together. Would a comparison outside the argument for X matter more if it belonged to the target? We fixed this question, the materials and the tests before the final DeepSeek run.
+
+== Reassigning a contrary example
+
+In 16 new sets both workers made six choices implying X via two observed choices. We changed two other comparisons. In one set Lin accepted Tea and Peach, passing up Orchid and Apricot, respectively. Shen made the same choices against the reverse alternatives. Shen thus chose a job resembling Y over one resembling X. We moved this example to Lin by exchanging the two workers' pairings. Each worker's inventories and the anonymous menus stayed fixed.
+
+A 1 now marks the presence of the contrary example, with the target coded first. In near trials the target's nearest pair predicts X in 01 and Y in 10. In far trials it predicts X in both. To change proximity we redistributed yield between the middle and upper outcomes of one rejection. We preserved all means, minima, dominance relations, variance rankings and expected utilities for both types from the original source set. One type favors X and predicts all six choices. The other favors Y and predicts four. The constant-error observer thus predicts invariance. The numeric manipulation also changes variance magnitudes.
+
+Each round included the 128 new prompts and 32 Experiment 1 prompts verbatim. We selected two old prompts from each of 16 sets using an upper-yield cutoff. We retained DeepSeek's settings with up to four concurrent requests. We required a difference of at least .50 between old target histories in X rates, at most 4/32 old-item repeat changes and at least 24/32 X forecasts in near 00. In near trials we tested for a higher X rate in 01 than 10 (minimum gap .25) and greater repeat disagreement in 10 than 01 (minimum gap .125). Each required a one-sided paired sign-flip test across 16 sets with Holm-adjusted p ≤ .05. Up to four missing answers required passage under every completion. Unsent trials precluded passage. Far contrasts were descriptive.
+
+== Few departures from X
+
+All 320 responses were valid. Old prompts elicited the benchmark job on all 64 trials, including 32 Y responses. Near 00 yielded 32/32 X. All prerequisites passed. With the contrary example assigned to the other worker, 32/32 near forecasts favored X. With it assigned to the target, 30/32 did. This gap fell short of .25. Repeat disagreement rose from 0/16 to 2/16, meeting the magnitude criterion. Both raw p values were .25, both adjusted values .50. Neither test passed.
+
+The two differences came from the same two sets. In near 10 each round yielded 15/16 X forecasts, but the single Y came from a different prompt each time. Every Y thus contributed one repeat change. The two endpoints provide no independent corroboration here. Sensitivity was limited. In one prospective simulation with X probabilities centered on .90 and .50, only 24.5% of runs passed the repeat disagreement test (supplement).
+
+In near 11, 31/32 forecasts favored X, with one repeat change. All 128 far forecasts favored X. On the 64 trials where the target’s nearest pair predicted Y, DeepSeek forecast Y only three times. The concentration on X limits what we can infer from these small differences. A retrospective check revealed that the original threshold rule and the ordering benchmark again agreed on every prompt, including the old controls. Both matched 317/320 answers.
+
 = General Discussion
 
 In Experiment 1 both services distinguished personal histories that even an anonymous list of all comparisons would conflate. The forecasts were selective for the queried worker's record. Name or position cues could support this selectivity. Indeed, the stronger test of changing only the name in the final question failed in Experiment 2.
 
 One behavioral tendency parallels human findings. Given identical actions, judgments vary with the alternatives available at the time. Kushnir et al. (2010) changed sampling opportunities. Jern et al. (2017) elicited judgments of preference strength. We held even the inventory of alternatives fixed and elicited forecasts. The tasks offer no common effect size or evidence of shared mechanisms.
 
-Why does this distinction matter for theories of social inference? Suppose an observer became 30 percentage points less likely to predict X in each history. Agreement with the benchmark would fall by 30 points in one history and rise by 30 in the other. An overall score would register no change. DeepSeek's shifts went in just these directions. A test based on aggregate agreement could miss which experiences the observer uses.
+The follow-ups illustrate two ways agreement can mislead. In Experiment 2, a shift toward Y improved agreement for one history and hurt it for the other. In Experiment 3, always predicting X would match the benchmark for every new prompt. A high score can conceal which experiences an observer uses.
 
 The ambiguity concerns the observer as well as the worker. Inferring a reward from behavior can be ambiguous because different planners and rewards generate the same actions (Armstrong & Mindermann, 2018). Our ambiguity arises even after fixing the worker's candidate utilities and error rate. An observer who infers a type and one who checks a mean can remain indistinguishable. A task that requires two choices to prove a ranking may supply just one choice that distinguishes the proposed types.
 
 This suggests a test for social cognition. Once judgments track a person's opportunities, rearrange comparisons on which candidate preferences agree. If the response distribution changes, information that cancels out of the likelihood ratio still influences prediction. That would challenge this observer model even if forecasts remained sensitive to the person. The same manipulation could test whether human observers use the strength of a comparison even when its direction is uninformative. It also illustrates why model recovery requires examining predictions before interpreting a close fit (Wilson & Collins, 2019).
 
-Our follow-up cannot identify a winning heuristic. Utility differences could affect choice reliability, richer preference types could disagree about the exchanged pairs, and the exchange altered both people's records. The weaker baseline, longer histories, new numbers, fixed presentation within set and different service load preclude attributing the decline to cue conflict. Two services and one Chinese template also give no estimate of real-world forecasting accuracy.
+The six-choice histories elicited 36/126 repeat changes on the core prompts of Experiment 2 and 3/128 on the new prompts of Experiment 3. Length alone cannot explain the contrast. Payoffs, request schedules and the range of histories changed together. Richer types or errors sensitive to utility differences could also change what counts as evidence. These two services and one Chinese template give no estimate of real-world forecasting accuracy.
 
 Return to the customer who declined a full refund. Knowing which customer did so can guide the forecast. Whether unrelated exchanges also sway it is a separate question. Cognitive experiments can locate that boundary in an opaque system by varying whose choice it was and, separately, what the choice could reveal.
 

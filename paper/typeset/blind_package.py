@@ -16,8 +16,11 @@ def clean(text):
         ("risk-05-k-rebuttal", "diagnostics"),
         ("risk-05-k-probe", "probe"),
         ("risk-05-k-stability", "stability"),
+        ("risk-05-k-last", "attribution"),
+        ("experiments/risk-05/menu_c/klast", "offline/data/new/last"),
         ("the published 32fff3c tables", "the included response tables"),
         ("experiments/risk-05/menu_c/kprobe", "offline/data/new/probe"),
+        ("kprobe/design.py", "probe/design.py"),
     ]:
         text = text.replace(k, v)
     return text
@@ -38,6 +41,7 @@ def export(dst):
                 copy(f"reports/{folder}/tables/{file}")
         copy("reports/risk-05-k-final/data/groups.jsonl")
         copy("paper/typeset/REPRODUCE.md", "README.md", True)
+        copy("paper/typeset/SUPPLEMENT.md", "SUPPLEMENT.md", True)
         copy("paper/typeset/replay.py", edit=True)
         copy("paper/typeset/evidence.py", edit=True)
         copy("reports/risk-05-k-stability/audit.py", edit=True)
@@ -90,6 +94,49 @@ def export(dst):
             "repeats.csv",
         ]:
             copy("reports/risk-05-k-probe/results/" + f)
+        copy("reports/risk-05-k-final/data/messages.jsonl")
+        copy("reports/risk-05-k-stability/offline_only.csv")
+        for f in [
+            "score_last.py",
+            "simulate_last.py",
+            "validate.py",
+            "materials.py",
+            "payoffs.py",
+        ]:
+            copy("experiments/risk-05/menu_c/klast/" + f, edit=True)
+        for f in [
+            "METHODS.md",
+            "questions.jsonl",
+            "questions.md",
+            "predictions.csv",
+            "schedule.csv",
+            "cells.csv",
+            "distances.csv",
+            "checks.csv",
+            "layout.json",
+            "anchor_audit.csv",
+            "draft_check.csv",
+            "sets.json",
+            "simulation.csv",
+            "audit_last.py",
+            "crosscheck.py",
+        ]:
+            copy("reports/risk-05-k-last/" + f, edit=f.endswith(".py"))
+        for f in ["answers.csv", "questions_answers.csv", "summary.json"]:
+            copy("reports/risk-05-k-last/results/" + f)
+        for f in [
+            "pairs",
+            "cells_by_subset",
+            "logical_bounds",
+            "costs",
+            "rule_counts",
+            "completions",
+            "exploratory_rows",
+            "exploratory_rules",
+        ]:
+            path = "reports/risk-05-k-last/tables/" + f + ".csv"
+            if f != "completions" or (ROOT / path).exists():
+                copy(path)
         with ZipFile(dst, "x") as z:
             for f in sorted(work.rglob("*")):
                 if not f.is_file():

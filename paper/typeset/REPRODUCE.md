@@ -1,4 +1,6 @@
-# Reproducing the original two runs and the diagnostic study
+# Reproducing the original two runs and both follow-up studies
+
+See SUPPLEMENT.md for earlier pilots, service settings and analytical details that accompany the main text.
 
 Use Python 3.11 or later with its standard library. For the frozen scorer, missing-answer bounds and simulation, also install NumPy (tested with 2.3.5). From the extracted directory run
 
@@ -9,7 +11,7 @@ python3 -B paper/typeset/replay.py
 
 This snapshot includes final answer codes, scheduled trial indices, Chinese prompts and usage counts. No model access is needed. The two original input folders are named deepseek and kimi. The rows of tables/questions_answers.csv follow the scheduled order. An id names a stimulus. Repeat 1 and 2 are two calls, repeat 0 a factual check. The column physical translates a response to X or Y using the displayed label. The check_key applies only to factual questions. X has the higher mean. No person supplied a ground truth choice. The rule_predictions tables give precomputed rule directions. The person column there is the conditional benchmark. Each row is a response, not an independent stimulus set.
 
-The replay script checks completeness, paired materials, the primary diagonal contrasts, presentation-specific tests, control disagreements and single-comparison abstentions. The diagnostics script recreates the exploratory tables. In groups.csv divide T, O, first and jia by 16, high by 32, label_T by 8 and all disagreement counts by 32 (repetition counts were doubled). In subsets.csv A/B denote X first, C/D X second, A/C label X with 甲. Each cell name gives target and other history followed by presentation. Table 5 uses pair_l1, pair_log, max_rejection_l1, log_trace and local. The third of these uses the job rejected when the highest-mean accepted job was chosen. The counterfactual G01_cf was never sent. The type witnesses in groups.jsonl were stored with the materials. Their interpretation as a probabilistic observer and the simpler threshold rule are retrospective. The scripts here are offline reanalyses. Earlier development pilots are outside this snapshot.
+The replay script checks completeness, paired materials, the primary diagonal contrasts, presentation-specific tests, control disagreements and single-comparison abstentions. The diagnostics script recreates the exploratory tables. In groups.csv divide T, O, first and jia by 16, high by 32, label_T by 8 and all disagreement counts by 32 (repetition counts were doubled). In subsets.csv A/B denote X first, C/D X second, A/C label X with 甲. Each cell name gives target and other history followed by presentation. Supplementary Table S2 uses pair_l1, pair_log, max_rejection_l1, log_trace and local. The third of these uses the job rejected when the highest-mean accepted job was chosen. The counterfactual G01_cf was never sent. The type witnesses in groups.jsonl were stored with the materials. Their interpretation as a probabilistic observer and the simpler threshold rule are retrospective. The scripts here are offline reanalyses. Earlier development pilots are outside this snapshot.
 
 ## Example from Table 1
 
@@ -32,7 +34,7 @@ Each entry below gives the first answer followed by the repeat, using the origin
 |G01-10A|乙 乙|甲 甲|
 |G01-11A|乙 乙|乙 甲|
 
-## Reading Table 5
+## Reading Table S2
 
 All rules use the target's choices. Let a and b denote an accepted job and the alternative declined on that occasion. Distance is the sum of absolute differences at corresponding ranks. Log distance first takes the log of each yield. For each orientation of today's jobs, take the minimum over occasions of the distance from a to the first job plus the distance from b to the second. Predict the first job in the lower-cost orientation.
 
@@ -76,3 +78,23 @@ The first script pairs the actual responses and writes tables under reports/stab
 In the first study, each type gives utility 10x + w min(x,k) to yield x. In the diagnostic study, each set and type instead gives x plus the sum of the bonuses whose cutoffs are at most x. The bonuses are in offline/data/new/probe/groups.json. For N01, type 1's summed utilities are 702 for Pine, 739 for Willow, 697 for Apricot and 701 for Cypress. Subtracting the forgone utilities yields the two margins in the text. Division by three gives expected utilities. Menus are treated as independent of type, and the likelihood calculation assumes a common, constant and independent probability of choosing the lower-ranked job. Changing those assumptions could change the likelihood ratio.
 
 In the core design each target history occurs equally often. With two answers per prompt, write R for the proportion with different answers and B for the proportion opposed to the benchmark twice. Benchmark agreement is 1 − R/2 − B, so T equals 1 − R − 2B. This is an accounting identity for balanced, completed binary observations. Use the four hypothetical completions for this calculation. Report observed changes as 36/126 in the core or 42/142 with the name variants. The identity does not imply separate causal processes.
+
+## Experiment 3. Attribution of the counterexample
+
+Read reports/attribution/METHODS.md for the procedure, an English example, hypotheses, error model and prospective rules. The three observation files in reports/attribution/results preserve the complete planned schedule. A missing answer has a blank code. The column physical maps the displayed label to the higher-mean job X or higher-minimum job Y. The anonymous tree changes directory names only in the analysis code. These commands validate the printed materials, replay the frozen scorer and independently recompute the tables from the codes.
+
+~~~sh
+d=offline/data/new/last
+python3 -B "$d/validate.py"
+python3 -B "$d/score_last.py" reports/attribution/results/answers.csv
+python3 -B reports/attribution/audit_last.py
+python3 -B reports/attribution/crosscheck.py
+~~~
+
+The last command re-parses the Chinese histories and checks the original mean threshold and other rules across the DeepSeek studies. Its exploratory_rows and exploratory_rules tables are retrospective. In the final study the subset both pools main and controls.
+
+The fields common to the scorer and summary.json must agree. The latter also carries the dispatch count, stop reason and costs. To regenerate materials and prospective simulations in a disposable copy, first run payoffs.py, materials.py and validate.py from the last program directory, then simulate_last.py with NumPy 2.3.5. The earlier offline_only.csv is an unused design included to verify the material audit.
+
+In tables/pairs.csv the pair gives the two jobs in chronological round order, with ? for missing codes. In cells_by_subset.csv Xlo and Xhi bound the proportion forecasting X, Rlo and Rhi the repeat disagreement rate. Only the all rows are pooled. The jia and yi subsets denote the label of X, and first and second denote its position. The separate strata overlap. Logical bounds use planned denominators and include every unknown or unissued slot. The optional completions table lists hypothetical assignments to missing answers in schedule order when at most four slots are absent. No assignment is used as observed data. The old control contrasts cannot be pooled with either new history contrast.
+
+Costs use CNY. For known usage with price factor f, uncached input n, cached input c and generated tokens o, the estimate is f times (n + .02c + 4o) per million. The input column includes cached tokens. Divide estimate_e8 by 100 million and upper_micro by one million. The upper estimate counts all input at the uncached rate, includes reserves on unresolved calls and uses the higher price for calls crossing a price boundary. The spending guard always uses factor 2 and no cache discount. The maximum outstanding budget occupation includes all then-pending calls. The anonymized files support checking costs from usage. Provider billing and precise dispatch times are private.
