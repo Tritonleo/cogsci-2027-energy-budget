@@ -1,10 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="490" height="302" viewBox="0 0 490 302">
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="337" viewBox="0 0 490 337">
+<circle cx="50" cy="12" r="5" fill="#123b66"/>
+<text x="64" y="18" fill="#132b40" font-family="TeX Gyre Termes" font-weight="400" font-size="18" text-anchor="start">Target effect T (pp)</text>
+<path d="M255,7 l10,10 m-10,0 l10,-10" stroke="#9e3a14" stroke-width="2.7" fill="none"/>
+<text x="275" y="18" fill="#132b40" font-family="TeX Gyre Termes" font-weight="400" font-size="18" text-anchor="start">Repeat disagreement (%)</text>
+<g transform="translate(0 32)">
 <text x="117" y="17" fill="#132b40" font-family="TeX Gyre Termes" font-weight="700" font-size="18" text-anchor="middle">Family 0</text>
 <text x="264" y="17" fill="#132b40" font-family="TeX Gyre Termes" font-weight="700" font-size="18" text-anchor="middle">Family 1</text>
 <text x="411" y="17" fill="#132b40" font-family="TeX Gyre Termes" font-weight="700" font-size="18" text-anchor="middle">Family 2</text>
-<text x="47" y="43" fill="#132b40" font-family="TeX Gyre Termes" font-weight="700" font-size="18" text-anchor="start">DeepSeek</text>
-<rect x="44" y="52" width="147" height="85" fill="#eef2f4"/>
-<rect x="338" y="52" width="147" height="85" fill="#eef2f4"/>
+<text x="47" y="38" fill="#132b40" font-family="TeX Gyre Termes" font-weight="700" font-size="18" text-anchor="start">DeepSeek</text>
+<rect x="44" y="44" width="147" height="101" fill="#eef2f4"/>
+<rect x="338" y="44" width="147" height="101" fill="#eef2f4"/>
 <text x="37" y="142.0" fill="#132b40" font-family="TeX Gyre Termes" font-weight="400" font-size="16" text-anchor="end">0</text>
 <line x1="44" y1="137.0" x2="485" y2="137.0" stroke="#85939e" stroke-width="1" />
 <text x="37" y="99.5" fill="#132b40" font-family="TeX Gyre Termes" font-weight="400" font-size="16" text-anchor="end">50</text>
@@ -59,9 +64,9 @@
 <path d="M455.44,133.00 l8,8 m-8,0 l8,-8" stroke="#9e3a14" stroke-width="2.7" fill="none"/>
 <circle cx="473.91" cy="57.31" r="4.8" fill="#123b66"/>
 <path d="M473.81,127.69 l8,8 m-8,0 l8,-8" stroke="#9e3a14" stroke-width="2.7" fill="none"/>
-<text x="47" y="169" fill="#132b40" font-family="TeX Gyre Termes" font-weight="700" font-size="18" text-anchor="start">Kimi</text>
-<rect x="44" y="178" width="147" height="85" fill="#eef2f4"/>
-<rect x="338" y="178" width="147" height="85" fill="#eef2f4"/>
+<text x="47" y="164" fill="#132b40" font-family="TeX Gyre Termes" font-weight="700" font-size="18" text-anchor="start">Kimi</text>
+<rect x="44" y="170" width="147" height="101" fill="#eef2f4"/>
+<rect x="338" y="170" width="147" height="101" fill="#eef2f4"/>
 <text x="37" y="268.0" fill="#132b40" font-family="TeX Gyre Termes" font-weight="400" font-size="16" text-anchor="end">0</text>
 <line x1="44" y1="263.0" x2="485" y2="263.0" stroke="#85939e" stroke-width="1" />
 <text x="37" y="225.5" fill="#132b40" font-family="TeX Gyre Termes" font-weight="400" font-size="16" text-anchor="end">50</text>
@@ -144,4 +149,4 @@
 <circle cx="473.91" cy="209.88" r="4.8" fill="#123b66"/>
 <path d="M473.81,227.12 l8,8 m-8,0 l8,-8" stroke="#9e3a14" stroke-width="2.7" fill="none"/>
 <text x="475.8125" y="283" fill="#132b40" font-family="TeX Gyre Termes" font-weight="400" font-size="15" text-anchor="middle">24</text>
-</svg>
+</g></svg>

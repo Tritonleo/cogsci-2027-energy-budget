@@ -98,3 +98,13 @@ The fields common to the scorer and summary.json must agree. The latter also car
 In tables/pairs.csv the pair gives the two jobs in chronological round order, with ? for missing codes. In cells_by_subset.csv Xlo and Xhi bound the proportion forecasting X, Rlo and Rhi the repeat disagreement rate. Only the all rows are pooled. The jia and yi subsets denote the label of X, and first and second denote its position. The separate strata overlap. Logical bounds use planned denominators and include every unknown or unissued slot. The optional completions table lists hypothetical assignments to missing answers in schedule order when at most four slots are absent. No assignment is used as observed data. The old control contrasts cannot be pooled with either new history contrast.
 
 Costs use CNY. For known usage with price factor f, uncached input n, cached input c and generated tokens o, the estimate is f times (n + .02c + 4o) per million. The input column includes cached tokens. Divide estimate_e8 by 100 million and upper_micro by one million. The upper estimate counts all input at the uncached rate, includes reserves on unresolved calls and uses the higher price for calls crossing a price boundary. The spending guard always uses factor 2 and no cache discount. The maximum outstanding budget occupation includes all then-pending calls. The anonymized files support checking costs from usage. Provider billing and precise dispatch times are private.
+
+## Checks added during revision
+
+Run the following command in the extracted directory after the checks above.
+
+~~~sh
+python3 -B paper/typeset/revision_checks.py
+~~~
+
+It deletes all upward crossings and checks reachability for both sets of materials. It also verifies the new numerical example, Kimi within-set contrasts, the direction of every threshold conflict, both Figure 2 series and repeat-call prefix cache counts. All are offline diagnostics. No decision rule or response was altered.

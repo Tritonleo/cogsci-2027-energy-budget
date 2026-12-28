@@ -44,6 +44,7 @@ def export(dst):
         copy("paper/typeset/SUPPLEMENT.md", "SUPPLEMENT.md", True)
         copy("paper/typeset/replay.py", edit=True)
         copy("paper/typeset/evidence.py", edit=True)
+        copy("paper/typeset/revision_checks.py", edit=True)
         copy("reports/risk-05-k-stability/audit.py", edit=True)
         for f in [
             "audit.py",

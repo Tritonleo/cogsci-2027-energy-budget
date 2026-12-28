@@ -1,5 +1,7 @@
 # 相同的选择，不同的备选项｜什么改变了模型对一个人的预测？
 
+**2026-12-28｜[第五稿后审阅](paper/revision-v5-1.md)**　[英文修订稿](paper/manuscript.md)对照原稿处理审阅意见。新增实验二分历史图及跨批次缓存复核，不新增实验。
+
 **2026-12-28｜[全批次论文 v5](paper/manuscript.md) · [实验三结果](reports/risk-05-k-last/RESULTS.md)**　最后 320 问已全部结算有效。把近似反例从旁人移给被问者，预测方向和原样换答两项检验均未通过。事后发现，均值跨越规则与可传递排序在末批每一题都同向。保留此前迁移与换人失败。研究到此停止采集。[逐题问答](reports/risk-05-k-last/results/questions_answers.csv) · [中文导读](paper/cognitive-contribution.md) · [匿名复现与排版](paper/README.md)
 
 ## 历次记录

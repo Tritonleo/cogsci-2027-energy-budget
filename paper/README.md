@@ -1,18 +1,19 @@
-# Whose Choice Was It? A Behavioral Test of Preference Inference in Large Language Models
+# Whose Choice Was It? Testing the Evidence Large Language Models Use to Predict Preferences
 
-2026-12-28 · v5　[英文正文](manuscript.md) · [中文导读与三届 CogSci 对读](cognitive-contribution.md) · [中文解释与审稿意见落实表](decision.md) · [匿名排版源文件](typeset/main.typ) · [旧稿](archive/two-configs-v1.md) · [旧工作记录与引文说明](archive/two-configs-notes-v1.md)。工作稿，尚未投稿。
+2026-12-28 · v5.1　[本轮修改清单与核查依据](revision-v5-1.md) · [英文正文](manuscript.md) · [第五稿中文导读与三届 CogSci 对读](cognitive-contribution.md) · [中文解释与审稿意见落实表](decision.md) · [匿名排版源文件](typeset/main.typ) · [旧稿](archive/two-configs-v1.md) · [旧工作记录与引文说明](archive/two-configs-notes-v1.md)。工作稿，尚未投稿。
 
 [实验二结果](../reports/risk-05-k-probe/RESULTS.md) · [实验三结果](../reports/risk-05-k-last/RESULTS.md) · [实验三英文方法](../reports/risk-05-k-last/METHODS.md) · [英文附录](typeset/SUPPLEMENT.md) · [匿名材料说明](typeset/REPRODUCE.md)。共 2,216 次派发，含 72 次事实核对，2,144 个预测位置中 2,142 个有效。实验二两条缺失不填，迁移与换人检验均未通过。实验三 320 问全部有效，近档预测方向和换答的两项事前检验均未通过。已结束采集。
 
 ## 可复核内容
 
-从项目根目录执行。前七步为 Python 3.11+ 离线核查，需 NumPy（实测 2.3.5），复算会写出相应分析表，建议在独立副本中运行。随后可渲染图与 Typst 源文件，或指定字体目录和 PDF 输出路径直接编译。中文导读单独排版，需要 Noto Sans CJK SC 和 Noto Serif CJK SC。另可用 Pandoc 生成含 160 对原题的中文 HTML 报告。最后一步生成供复核的英文匿名包，输出路径须尚不存在。Python 包 typst 0.15.2 内置编译器 0.15.1。使用[官方模板](https://github.com/neilbramley/cogscisoc) 3848a404 的 typst/fonts、Noto Serif CJK SC 和模板默认的 cogsci-conference 0.1.4。初次构建需装好上述包，或允许 Typst 自动取得其模板依赖。无 Times New Roman 的环境中官方回退字体为 TeX Gyre Termes，实排已核对。请勿修改字号和版心。
+从项目根目录执行。前八步为 Python 3.11+ 离线核查，需 NumPy（实测 2.3.5），复算会写出相应分析表，建议在独立副本中运行。随后可渲染图与 Typst 源文件，或指定字体目录和 PDF 输出路径直接编译。中文导读单独排版，需要 Noto Sans CJK SC 和 Noto Serif CJK SC。另可用 Pandoc 生成含 160 对原题的中文 HTML 报告。最后一步生成供复核的英文匿名包，输出路径须尚不存在。Python 包 typst 0.15.2 内置编译器 0.15.1。使用[官方模板](https://github.com/neilbramley/cogscisoc) 3848a404 的 typst/fonts、Noto Serif CJK SC 和模板默认的 cogsci-conference 0.1.4。初次构建需装好上述包，或允许 Typst 自动取得其模板依赖。无 Times New Roman 的环境中官方回退字体为 TeX Gyre Termes，实排已核对。请勿修改字号和版心。
 
 ~~~sh
 python3 -B reports/risk-05-k-rebuttal/audit.py
 python3 -B paper/typeset/replay.py
 python3 -B reports/risk-05-k-stability/audit.py
 python3 -B paper/typeset/evidence.py
+python3 -B paper/typeset/revision_checks.py
 python3 -B experiments/risk-05/menu_c/klast/score_last.py reports/risk-05-k-last/results/answers.csv
 python3 -B reports/risk-05-k-last/audit_last.py
 python3 -B reports/risk-05-k-last/crosscheck.py

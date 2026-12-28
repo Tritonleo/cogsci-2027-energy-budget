@@ -10,7 +10,7 @@ After loss of an earlier review copy, we rebuilt the materials from the design r
 
 On December 27, 2026, both official services received identical prompts in the same order at different times. Blocks of four predictions covered the four histories for a set and presentation in rotating order. Factual checks were interleaved. First responses occupied positions 1–400, repeats 401–800, with at most four concurrent requests. We paused Kimi every 200 requests to check usage and truncation.
 
-Both used low reasoning effort and a 65,536-token output limit. DeepSeek Flash (deepseek-flash, listed as DeepSeek-V4.1-Flash-1214) used top-p 1 with temperature unspecified. The domestic Kimi K3.1 Pro service used fixed defaults of top-p .95 and temperature 1. Mean prediction lengths including reasoning were 6,991.5 and 1,498.7 tokens, respectively. Token counts need not measure comparable computation. Caching occurred and server-side sampling independence was unknown. We scored final codes only.
+Both used low reasoning effort and a 65,536-token output limit. DeepSeek Flash (deepseek-flash, listed as DeepSeek-V4.1-Flash-1214) used top-p 1 with temperature unspecified. The official Kimi K3.1 Pro service used fixed defaults of top-p .95 and temperature 1. Mean prediction lengths including reasoning were 6,991.5 and 1,498.7 tokens, respectively. Token counts need not measure comparable computation. Caching occurred and server-side sampling independence was unknown. We scored final codes only.
 
 Relabeling can affect model judgments (Zheng et al., 2024). Nearly equal disagreement rates under relabeling and repetition can conceal a directional bias. With stable X probabilities p and q and independent draws, disagreement across prompts is C = p(1−q) + q(1−p). Mean disagreement within prompts is R = p(1−p) + q(1−q). Subtracting gives
 
@@ -49,7 +49,32 @@ We also examined prespecified alternatives. Past examples can support generaliza
 |Mean log anchor|17|240/48|285|235|237.3|
 |Local dominance|0|0/0|—|—|—|
 
-Requiring the crossing rejection also to dominate X yielded the same predictions. Both crossing rules matched 760/768 and 594/768 responses, exactly like the benchmark. All log-distance conflicts favored X under the benchmark. Raw-distance conflicts came solely from four near-copy sets. Kimi's 33 versus 31 split there is inconclusive (Table S2).
+Requiring the crossing rejection also to dominate X yielded the same predictions. Both crossing rules matched 760/768 and 594/768 responses, exactly like the benchmark. All log-distance conflicts favored X under the benchmark. Raw-distance conflicts came solely from four near-copy sets. Kimi's 33/64 benchmark responses on these conflicts fall below the descriptive reference of 49.5. Within the same sets Kimi matched the benchmark on 51/64 nonconflict trials. The table below gives the full post hoc comparison. Each cell uses 16 responses from eight prompts. The conflict occupies one entire target history within each set.
+
+|Set|Benchmark on conflicts|Matches on conflicts|Matches on nonconflicts|
+|---|---|---:|---:|
+|G01|X|14|6|
+|G02|Y|5|16|
+|G04|Y|8|15|
+|G08|X|6|14|
+
+Three sets show lower agreement on conflicts, one the reverse. This is compatible with interference from a similar exemplar, but a history-specific set effect can also produce it. The 49.5 reference uses the same observations in estimating Kimi's two marginal rates. The 64 responses are clustered in only four sets. We use neither comparator as an independent null sample.
+
+## Experiment 2. What the transfer test can distinguish
+
+Deleting every observed upward crossing removes every path from Y to X in 48 original and 64 transfer set-by-history combinations, counting distinct manipulations but excluding other-worker variants. The original materials have no ties at the mean of X, nor do the new transfer sets. The property generalizes to any scalar score that ranks X above Y, strictly respects dominance and assigns no past job the score of X. Since the final step into X is dominance, the path reaches a score strictly above that of X. The first upward crossing must be a choice. This necessity says nothing about how often a choice also crosses the threshold in a history implying X.
+
+All 64 core trials on which the threshold and benchmark disagreed were X trials under the benchmark. Forty-eight forecasts favored X and 16 favored Y. A default toward X could also yield majority agreement within this subset. None of these contrasts measures accuracy against a worker's realized future choice.
+
+The criteria in the methods were fixed operational thresholds. A difference of 50 percentage points in the two principal conditions retains about half of the originally observed target effect. A lower minimum of 25 points was set for each individual intervention to require directional transfer throughout. These criteria are study-specific and do not define general significance cutoffs.
+
+For Figure 2, the order of conditions corresponds to 00, 10, 01 and 11 in the cue manipulation fields. The history-0 numbers of X responses were 32, 32, 19 and 16 of 32 each. In history 1 the observed counts were 21/32, 19/32, 9/31 and 10/31. For the two incomplete cells, the interval endpoints divide the observed number of X responses and that number plus one by 32. No observation was imputed. The intervals quantify missingness only.
+
+## Repeat disagreement at an API endpoint
+
+We compared each complete pair of identical prompts using the final code and the number of cached input tokens reported on its second call. This is a retrospective check. The three samples comprise 384 original DeepSeek prompts, 126 complete transfer core prompts and 128 new prompts in Experiment 3. We exclude the name variants, old controls and two incomplete pairs. All 638 second calls reported 128 cached input tokens, fewer than the input length in every case. No contrast of hit counts across these groups is available.
+
+[The provider's documentation](https://api-docs.deepseek.com/guides/kv_cache/) describes input prefix reuse with newly generated outputs. Neither shared outputs nor independent draws follow from a cache hit. For two binary responses with equal marginal X probability p and covariance c, disagreement equals 2p(1−p) − 2c. Positive covariance reduces disagreement relative to independent draws, negative covariance increases it. The sign is unknown. The observed proportions are not established lower bounds. The [change log](https://api-docs.deepseek.com/updates/) reports an update to the Flash alias on December 14, 2026. We have no run-level evidence for a change in backend version during these experiments.
 
 ## Experiment 3. Complete results
 
