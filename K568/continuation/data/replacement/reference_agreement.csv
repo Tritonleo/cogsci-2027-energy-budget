@@ -1,0 +1,12 @@
+﻿test,model,n,Xpred,agreement
+T1,always X,144,144,141
+T1,path,144,144,141
+T1,threshold,144,96,95
+T1,L1,144,132,129
+T1,logL1,144,126,123
+T2,always X,256,256,74
+T2,always Y,256,0,182
+T2,two_type_sign,256,128,130
+T2,threshold,256,208,122
+T2,L1,256,128,124
+T2,logL1,256,128,124
