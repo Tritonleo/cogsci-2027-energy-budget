@@ -1,12 +1,12 @@
 # LANDING · CogSci 2027 论文工作清单（AI 员工极简入口）
 
-> **员工第 0 条铁律**：**不要扫描整个仓库。** 开工只读：① 本文件 → ② 分配给你的那个 GitHub Issue → ③ Issue 列出的目标文件。其余历史分支、`docs/` 与旧实验一律不读。
+> **员工第 0 条原则**：**优先按需读取，避免扫描全仓库浪费 token。** 开工先读：① 本文件 → ② 分配给你的那个 GitHub Issue → ③ Issue 列出的目标文件；仅在任务确实需要时再查阅相关文件。
 
 ## 1. 一分钟项目快照
 
 - **目标**：CogSci 2027 投稿（截稿 **2027-02-01 UTC−11**），双盲匿名，严格 **6 页正文（含 AI 声明）+ 1 页参考文献 = 7 页**。
 - **当前稿件**：**v9.1**（*When Heuristics Mimic Inverse Decision-Making: Preference Attribution and Context Effects in Large Language Models*）。
-- **活跃分支**：`agent/antigravity/simplify-exp2-pdf-20270101`（基线提交 `8b00eeb`）。不要直接动 `main`（`main` 仍停在旧版 v5.3）。
+- **活跃基线分支**：`main`（已合入 v9.1 稿件、补充材料、`LANDING.md` 与 `pm-ai-workers` Skill）。员工开工时从最新 `main` 切出个人工作分支。
 - **当前角色分工**：
   - **项目经理（PM）兼 Gemini 写作员工**：Gemini Neon High（同一对话内统筹派单、核验、并直接完成 `#7` / `#13` 写作收口；**不使用 Carbon**）。
   - **推理 / 实验设计员工**：GPT-6 / Codex。
@@ -25,7 +25,8 @@
 | [#12](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/12) | P2 · ¥0 | DeepSeek 4.1 | 归档 K568 入库并构建双盲匿名复现包 | `K568-complete.zip`、`paper/typeset/SUPPLEMENT_v9.1.md` |
 | [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | P2 · ¥0 | DeepSeek 4.1 + Gemini Neon High + 人工 | 投稿前全量核验（24 篇文献 / 分母 / AI 声明） | `paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md`、各源 CSV |
 
-> 协作流程 Skill 见 [.agents/skills/pm-ai-workers/SKILL.md](.agents/skills/pm-ai-workers/SKILL.md)。
+> 协作流程 Skill 见 [.agents/skills/pm-ai-workers/SKILL.md](.agents/skills/pm-ai-workers/SKILL.md)。  
+> **Issue 状态流转**：`todo`（待认领）→ 员工开工前认领并标 `in-progress`（遇阻标 `blocked`）→ 完工贴 5 行汇报并标 `review` → PM 验收合并后关闭（`done`）。
 
 ## 3. 活跃文件最小地图（只看这些）
 
@@ -63,5 +64,5 @@ paper/
 ## 6. 一句话派单模板（复制到新 AI 对话即可）
 
 ```text
-请先只读 Tritonleo/cogsci-2027-energy-budget 分支 agent/antigravity/simplify-exp2-pdf-20270101 下的 LANDING.md 和 Issue #<编号>，不要扫描全仓库。按 Issue 里的具体方案完成任务，并在结尾按 LANDING.md 第 5 节的 5 行格式汇报。
+请先按需读取 Tritonleo/cogsci-2027-energy-budget 分支 main 下的 LANDING.md 和 Issue #<编号>（避免扫描全仓库浪费 token）。开工前先在 Issue 认领并标记为 in-progress；按 Issue 里的具体方案完成后，在结尾按 LANDING.md 第 5 节的 5 行格式汇报并标记待验收（review）。
 ```
