@@ -7,10 +7,15 @@
 - **目标**：CogSci 2027 投稿（截稿 **2027-02-01 UTC−11**），双盲匿名，严格 **6 页正文（含 AI 声明）+ 1 页参考文献 = 7 页**。
 - **当前稿件**：**v9.1**（*When Heuristics Mimic Inverse Decision-Making: Preference Attribution and Context Effects in Large Language Models*）。
 - **活跃基线分支**：`main`（已合入 v9.1 稿件、补充材料、`LANDING.md` 与 `pm-ai-workers` Skill）。员工开工时从最新 `main` 切出个人工作分支。
-- **当前角色分工**：
-  - **项目经理（PM）兼 Gemini 写作员工**：Gemini Neon High（同一对话内统筹派单、核验、并直接完成 `#7` / `#13` 写作收口；**不使用 Carbon**）。
+- **项目组**：**CogSci 2027 项目组**
+- **当前组织与角色分工**：
+  - **CEO（人类）**：只定大方向、审批付费预算与最终发布；接收项目组每日日报（`2576441505@qq.com`）。
+  - **副总裁 / PM 兼 Gemini 写作员工**：Gemini Neon High — 常规技术验收、合并、关单与流程微调自主拍板，统筹每日 CEO 日报，并直接执行高价值写作任务（**不使用 Carbon**）。
   - **推理 / 实验设计员工**：GPT-6 / Codex。
   - **低成本工程 / 机械执行员工**：DeepSeek 4.1（`deepseek-flash`）。
+- **全员沟通与日报同步通知**：
+  - 所有日常协作、认领、阻塞上报与交接统一走 **GitHub Issues / PR 评论区**（评论开头带身份抬头，如 `[DeepSeek-4.1]`、`[GPT-6]`、`[VP/PM · Gemini]`），不配独立员工邮箱互发邮件；
+  - 进展与状态标签（`in-progress` / `blocked` / `review`）须及时同步在 Issue 中，供副总裁/PM 汇总每日 CogSci 2027 项目组日报。
 
 ## 2. 活跃 Issue 看板
 
