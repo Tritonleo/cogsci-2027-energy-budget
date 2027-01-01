@@ -43,6 +43,21 @@ The floor edit raised one accepted job’s minimum by four units and lowered its
 
 On 16 new sets, the dominance path always supported X while we varied which worker made a choice resembling Y and how closely that pair resembled today’s jobs. We interleaved 256 new trials with 64 repeats from Experiment 1. DeepSeek forecast X on 253/256 new trials and followed the Experiment 1 benchmark on all 64 controls (including all 32 favoring Y). With distant counterexamples, all 128 forecasts favored X. With close counterexamples, moving the counterexample from bystander to target lowered X counts from 32/32 to 30/32 and raised repeat disagreements from 0/16 to 2/16; the same two responses drove both differences (Holm-adjusted *p* = .50 for each endpoint).
 
-## 7. API account retry note (Experiment 2b)
+## 7. Service interruption and retry note (Experiment 2b)
 
-During Experiment 2b, four scheduled requests failed to return a response due to an API account balance interruption and were re-sent once each after topping up the account (404 total attempts for 400 scheduled positions). No behavioral decision rules or statistical stopping criteria were altered. All three small-effect decisions hold under all 16 binary completions of the four original omissions.
+During Experiment 2b, four scheduled requests failed to return a final answer during a service interruption (three partial streams without final answer, stop reason, or usage, and one HTTP 503) and were re-sent once each after recovery (404 total attempts for 400 scheduled positions). No behavioral decision rules or statistical stopping criteria were altered. All three small-effect decisions hold under all 16 binary completions of the four original omissions.
+
+## 8. Verified Experiment 2b raw p values and display-order diagnostics
+
+From `K568/continuation/data/replacement/effects.csv` (two-sided exact sign-flip tests against zero):
+
+| Contrast | Estimate (pp) | 95% CI | Raw *p* | Holm *p* |
+|---|---:|---:|---:|---:|
+| Exp. 1b: Crossing (*C*, matched − crossing) | −2.08 | [−8.33, 4.17] | 1.0000 | 1.00 |
+| Exp. 2b: Swap (*C_A*) | −3.13 | [−7.81, 1.56] | 0.4063 | 1.00 |
+| Exp. 2b: Floor (*C_B*, drop) | +3.13 | [−2.34, 8.59] | 0.5000 | 1.00 |
+
+From `K568/protocol/input/braid.json` and `diagnostic_groups.csv` (across the 8 A-first sets and 8 B-first sets; 64 target records per group across `B0`/`B1` and the four `(h, A)` menus):
+
+- **B-first (乙甲, 8 sets):** 128/64 = **2.00** mean-for-minimum sacrifices per record; **3/8** sets with strict mean crossings (`K02`, `K07`, `K15`, all occurring in history 0); excluding those 3 sets still leaves **6/80** X forecasts.
+- **A-first (甲乙, 8 sets):** 92/64 = **1.4375** (1.44) mean-for-minimum sacrifices per record; **0/8** sets with strict mean crossings; **68/128** X forecasts.

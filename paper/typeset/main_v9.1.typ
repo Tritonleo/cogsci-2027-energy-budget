@@ -179,7 +179,7 @@ The second edit raised one accepted job’s minimum by four units and lowered it
 
 In history 0 the swap left the X count at 19/64. In history 1 it fell from 20/64 to 16/64. Thus $C_A$ was −3.13 pp, 95% CI \[−7.81, 1.56\]. The second edit reduced X forecasts from 39/128 to 35/128, a drop of 3.13 pp \[−2.34, 8.59\]. Comparing the same round across versions yielded 12/128 different forecasts for the swap and 14/128 for the second edit. Repeating an identical question yielded 14/128.
 
-All three intervals in Figure 3A fell inside the prespecified ±10 pp band (Holm-adjusted two-sided $p = 1$ for each test against zero). This bounds the average contrasts. A common shift in both histories could cancel in $C_A$. For comparison with Experiment 2, an exploratory average across histories gave a reduction of 3.13 pp \[−0.78, 7.03\].
+All three intervals in Figure 3A fell inside the prespecified ±10 pp band (unadjusted two-sided $p = 1.00$, $.41$, and $.50$ for Exp. 1b, Swap, and Floor, respectively; Holm-adjusted $p = 1$ for each). This bounds the average contrasts. A common shift in both histories could cancel in $C_A$. For comparison with Experiment 2, an exploratory average across histories gave a reduction of 3.13 pp \[−0.78, 7.03\].
 
 Consider Set 13. Asked to predict Lin’s choice between A (74, 173, 340) and B (91, 224, 252) without a record, DeepSeek answered A twice. Given four versions of a record favoring A under the two-type model, it answered B on all eight trials.
 
@@ -191,7 +191,7 @@ An exploratory comparison explains why Set 13 is surprising. Suppose the observe
 
 Yet history 0 reduced X forecasts from 81.25% to 29.69%, a drop of 51.56 pp \[25.00, 75.00\]. The rate fell in 12 sets, held steady in two and rose in two. Taking each version separately gives equal trial counts. Against 26/32 X forecasts without history, the four versions elicited 9, 10, 11 and 8 out of 32. Even where both workers had history 0, X fell from 13/16 to 18/64.
 
-The size of the shift varied. Pooling both histories, X fell from 13/16 to 68/128 in the eight sets listing label A first and from 13/16 to 6/128 in the eight listing B first. Within this latter group, the first job received 62/128 forecasts and label A received 66/128, yet Y received 122/128. A fixed preference for one label or position cannot explain that concentration on Y. Sets 1 and 13 both listed X first as A, yet elicited 15/16 and 0/16 X forecasts.
+The size of the shift varied. Pooling both histories, X fell from 13/16 to 68/128 in the eight sets listing label A first and from 13/16 to 6/128 in the eight listing B first. Within this latter group, the first job received 62/128 forecasts and label A received 66/128, yet Y received 122/128. A fixed preference for one label or position cannot explain that concentration on Y. Sets 1 and 13 both listed X first as A, yet elicited 15/16 and 0/16 X forecasts. History features covaried with that split: B-first sets averaged more mean-for-minimum sacrifices (2.00 vs. 1.44 per record) and included all three sets with strict mean crossings (3/8 vs. 0/8), though excluding those three sets still left 6/80 X forecasts.
 
 = Experiment 3. Whose Counterexample?
 
@@ -215,7 +215,7 @@ We used the official DeepSeek Flash (deepseek-flash) and Kimi K3.1 Pro (kimi-k3.
 
 We fixed materials and primary criteria in version control before each run, locally for 1b and 2b. The crossing analysis of Experiment 1 and the common shift in Experiment 2 were retrospective. Intervals use 200,000 percentile bootstrap resamples of whole sets, stratified by family or utility template for 1b and 2b. Exact tests flipped set-level contrasts under sign exchangeability. Holm’s (1979) correction covered the three planned tests in 1b and 2b, and separately the two one-sided tests in Experiment 3.
 
-Experiment 2b collected 256 history trials, 128 baselines, and 16 factual checks (all checks passed). Four requests failed due to an API account interruption and were re-sent once each (404 total attempts); all three small-effect conclusions hold under all 16 binary completions of the four original omissions. All 838 complete DeepSeek repeats on core history trials reported 128 cached input tokens (none of the 64 baseline repeats did); server-side sampling independence cannot be verified directly. We prepared Chinese prompts, final codes and offline analyses for anonymous review.
+Experiment 2b collected 256 history trials, 128 baselines, and 16 factual checks (all checks passed). Four requests failed to return a final answer during a service interruption (three partial streams and one HTTP 503) and were re-sent once each after recovery (404 total attempts); all three small-effect conclusions hold under all 16 binary completions of the four original omissions. All 838 complete DeepSeek repeats on core history trials reported 128 cached input tokens (none of the 64 baseline repeats did); server-side sampling independence cannot be verified directly. We prepared Chinese prompts, final codes and offline analyses for anonymous review.
 
 = Declaration of Generative AI Use
 
