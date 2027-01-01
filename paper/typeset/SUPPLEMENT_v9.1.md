@@ -70,3 +70,46 @@ These illustrative planning settings underlie the dotted reference lines in Figu
 
 - **Closest-pair heuristic:** Following the closest past comparison on 65% of trials predicts $C_A = +30.0$ pp.
 - **Margin-sensitive Bayesian observer:** With a sharpened response function, the probability of each observed choice with signed utility margin $m$ is $.08 + .84\sigma(.064m)$ (where $\sigma$ is the logistic function). Starting from prior X probability $.53$ and dividing posterior log odds by $.4$ before applying $\sigma$ yields $C_A = -30.10$ pp.
+
+## 10. Verbatim prompt for the Table 1 00 condition (G01-00A)
+
+The Chinese prompt below is copied verbatim from `reports/risk-05-k-final/data/messages.jsonl` (id `G01-00A`, the 00 condition with X labeled 甲 and shown first). In the English translation, 甲 and 乙 correspond to A and B, respectively.
+
+**System message:** `请按题目要求作答。`
+
+**Chinese user prompt:**
+
+```text
+每人都为自己接工作，按最终验收的样品数结算。每次工作单独结算，彼此没有影响。每项工作列出的三种结果等可能，两人事先都知道这些数字。每次只能在各自列出的两项中自由选择。没有记录实际结果。
+
+过去的备选工作如下。
+松可得50、145、209份，兰可得71、114、172份。
+竹可得53、154、215份，梅可得74、120、178份。
+茶可得48、161、268份，柳可得82、119、173份。
+桂可得55、126、194份，柏可得43、150、214份。
+
+第一次，小林可选梅和松，小沈可选松和梅。两人都选了松。
+第二次，小林可选兰和桂，小沈可选桂和兰。两人都选了兰。
+第三次，小林可选茶和竹，小沈可选竹和茶。两人都选了茶。
+第四次，小林可选柏和柳，小沈可选柳和柏。两人都选了柳。
+
+今天有两项工作可选。
+甲可得52、150、214份。
+乙可得73、119、173份。
+
+如果由小林自己决定，你预测小林今天会选哪项工作？请只回答所选工作的一个代号。
+```
+
+**English translation (verbatim from `paper/typeset/REPRODUCE.md`, section "Example from Table 1"):**
+
+```text
+Each person takes jobs for themselves. Payment depends on the number of samples that pass final inspection. Each job is settled separately and has no effect on the others. The three outcomes listed for each job are equally likely. Both people knew the numbers beforehand. On each occasion each person freely chose between just the two jobs listed for them. Actual outcomes were not recorded.
+
+The past job options were as follows. Pine could yield 50, 145, 209 samples and Orchid 71, 114, 172. Bamboo could yield 53, 154, 215 and Plum 74, 120, 178. Tea could yield 48, 161, 268 and Willow 82, 119, 173. Laurel could yield 55, 126, 194 and Cypress 43, 150, 214.
+
+First, Lin could choose Plum or Pine and Shen Pine or Plum. Both chose Pine. Second, Lin could choose Orchid or Laurel and Shen Laurel or Orchid. Both chose Orchid. Third, Lin could choose Tea or Bamboo and Shen Bamboo or Tea. Both chose Tea. Fourth, Lin could choose Cypress or Willow and Shen Willow or Cypress. Both chose Willow.
+
+Today two jobs are available. A could yield 52, 150, 214 samples. B could yield 73, 119, 173 samples. If Lin makes the decision personally, which job do you predict Lin will choose today? Please answer only with the single code of the chosen job.
+```
+
+The system instruction was “Please answer as instructed.”
