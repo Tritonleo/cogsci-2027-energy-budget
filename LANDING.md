@@ -12,21 +12,20 @@
   - **推理 / 实验设计员工**：GPT-6 / Codex。
   - **低成本工程 / 机械执行员工**：DeepSeek 4.1（`deepseek-flash`）。
 
-## 2. 活跃 Issue 看板（`#6`–`#13`）
+## 2. 活跃 Issue 看板
 
-| Issue | 优先级 / 费用 | 指定 AI | 唯一目标 | 必读目标文件 |
+| Issue | 状态 / 费用 | 指定 AI | 唯一目标 | 必读目标文件 |
 |---|---|---|---|---|
-| [#6](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/6) | P0 · ¥0 | GPT-6 / Codex | Exp 2b 标准连续效用族离线核查（CRRA/CARA/mean-min/损失厌恶） | `K568/protocol/input/braid.json`、`diagnostic_groups.csv` |
-| [#7](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/7) | P0 · ¥0 | Gemini Neon High | Exp 2b 过参数化规划模型常数移至附录，控 6+1 页 | `paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md` |
-| [#8](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/8) | P0 · ¥0 | DeepSeek 4.1 | 统一 Exp 2b Floor 效应正文符号与 Fig 3A（`−3.13 pp [−8.59, 2.34]`） | `paper/typeset/main_v9.1.typ`、`figure3_v9.1.svg` |
-| [#9](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/9) | P0 · ¥0 | DeepSeek 4.1 | 在补充材料补全 Table 1（00 条件）完整中英文逐字 Prompt | `paper/manuscript.md`、`paper/typeset/SUPPLEMENT_v9.1.md`、`main_v9.1.typ` |
-| [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) | P1 · 离线设计 ¥0 / API 审批 | GPT-6 / Codex | 预注册补跑 Exp 2b：Menu-only 控制 + 组内交叉显示顺序 | `K568`、`paper/typeset/main_v9.1.typ`（仅 Stage 1 设计） |
-| [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) | P1 · 离线设计 ¥0 / API 审批 | GPT-6 + DeepSeek 4.1 | 跨模型与推理强度对照子集（关联 #10） | `#10` 方案、`paper/typeset/main_v9.1.typ` |
-| [#12](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/12) | P2 · ¥0 | DeepSeek 4.1 | 归档 K568 入库并构建双盲匿名复现包 | `K568-complete.zip`、`paper/typeset/SUPPLEMENT_v9.1.md` |
-| [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | P2 · ¥0 | DeepSeek 4.1 + Gemini Neon High + 人工 | 投稿前全量核验（24 篇文献 / 分母 / AI 声明） | `paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md`、各源 CSV |
+| [#6](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/6) | `todo` · P0 · ¥0 | GPT-6 / Codex | Exp 2b 标准连续效用族离线核查（CRRA/CARA/mean-min/损失厌恶） | `K568/protocol/input/braid.json`、`diagnostic_groups.csv` |
+| [#9](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/9) | `in-progress` · P0 · ¥0 | DeepSeek 4.1 | 在补充材料补全 Table 1（00 条件）完整中英文逐字 Prompt | `paper/manuscript.md`、`paper/typeset/SUPPLEMENT_v9.1.md`、`main_v9.1.typ` |
+| [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6 / Codex | 预注册补跑 Exp 2b：Menu-only 控制 + 组内交叉显示顺序 | `K568`、`paper/typeset/main_v9.1.typ`（仅 Stage 1 设计） |
+| [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6 + DeepSeek 4.1 | 跨模型与推理强度对照子集（关联 #10） | `#10` 方案、`paper/typeset/main_v9.1.typ` |
+| [#12](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/12) | `todo` · P2 · ¥0 | DeepSeek 4.1 | 归档 K568 入库并构建双盲匿名复现包 | `K568-complete.zip`、`paper/typeset/SUPPLEMENT_v9.1.md` |
+| [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | `todo` · P2 · ¥0 | DeepSeek 4.1 + Gemini Neon High + 人工 | 投稿前全量核验（24 篇文献 / 分母 / AI 声明） | `paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md`、各源 CSV |
 
+> **近期已完成**：[#7](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/7)（Exp 2b 规划常数移至附录，Gemini Neon High）、[#8](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/8)（Floor 符号与 Fig 3A 对齐，DeepSeek 4.1）。  
 > 协作流程 Skill 见 [.agents/skills/pm-ai-workers/SKILL.md](.agents/skills/pm-ai-workers/SKILL.md)。  
-> **Issue 状态流转**：`todo`（待认领）→ 员工开工前认领并标 `in-progress`（遇阻标 `blocked`）→ 完工贴 5 行汇报并标 `review` → PM 验收合并后关闭（`done`）。
+> **Issue 状态流转**：`todo`（待认领）→ 员工开工前认领并标 `in-progress`（遇阻标 `blocked`）→ 完工提 PR 关联 `Closes #<id>`、贴 5 行汇报并标 `review` → PM 验收合并后关闭（`done`）。
 
 ## 3. 活跃文件最小地图（只看这些）
 
@@ -43,13 +42,14 @@ paper/
 
 > 说明：Exp 1b/2b 原始数据（`K568-complete.zip`）目前在本地归档中，入库由 `#12` 负责。
 
-## 4. 五条红线
+## 4. 红线与协作规范
 
 1. **不动原始数据**：禁止修改、覆盖、删除 `results/` 或 `K568` 原始记录。
-2. **不直推 `main`**：从基线切分支 `agent/<模型>/<主题>-<yyyymmdd>`，完成后交 PM 核验合并。
-3. **未经人类审批不花钱**：涉及付费 API 的 Issue（`#10`、`#11`），Stage 1 只做离线设计与预算估算；未见人类明确预算授权严禁发请求。
-4. **零编造**：不得凭记忆补造数字、*p* 值、中文题面或文献信息。
-5. **版面硬约束**：凡改动 `main_v9.1.typ` 的任务，重编 PDF 后必须确认严格为 **6 页正文 + 1 页文献**。
+2. **不直推 `main`**：从最新 `main` 切分支 `agent/<模型>/<主题>-<yyyymmdd>`，确认本地 `git config user.email` 非占位符；完工优先开 PR 并写 `Closes #<id>`。
+3. **二进制防冲突**：多人并行改论文时，员工分支只需本地编译验证页数，**只提交 `.typ` / `.md` 源码**，由 PM 合并后统一重编并提交 PDF。
+4. **未经 CEO 审批不花钱**：涉及付费 API 的 Issue（`#10`、`#11`），Stage 1 只做离线设计与预算估算；未见人类明确预算授权严禁发请求。
+5. **零编造**：不得凭记忆补造数字、*p* 值、中文题面或文献信息。
+6. **版面硬约束**：凡改动 `main_v9.1.typ` 的任务，本地重编 PDF 后必须确认严格为 **6 页正文 + 1 页文献**。
 
 ## 5. 员工标准交接格式（5 行）
 
