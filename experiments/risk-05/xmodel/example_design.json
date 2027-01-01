@@ -1,0 +1,42 @@
+{
+  "run_id": "xmodel-stage1-demo",
+  "stage": "stage1_offline",
+  "notes": "DEMO/PLACEHOLDER ONLY: GPT-6 must supply the final compact prompt subset, second-model family, aligned decode table and budget caps; Stage 2 stays blocked until human written approval.",
+  "prompt_ids": null,
+  "repeats": 1,
+  "arms": [
+    {
+      "name": "deepseek-flash-low-demo",
+      "model": "deepseek-flash",
+      "params": {
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "max_tokens": 65536,
+        "reasoning_effort": "low"
+      }
+    },
+    {
+      "name": "deepseek-flash-high-demo",
+      "model": "deepseek-flash",
+      "params": {
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "max_tokens": 65536,
+        "reasoning_effort": "high"
+      }
+    },
+    {
+      "name": "second-model-placeholder",
+      "model": "TBD-BY-GPT-DESIGN",
+      "params": {
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "max_tokens": 65536
+      }
+    }
+  ],
+  "budget": {
+    "cap_cny": null,
+    "note": "Placeholder only; final budget cap and price basis require GPT-6 design + human approval (Stage 2 blocked)."
+  }
+}

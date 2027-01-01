@@ -1,0 +1,2 @@
+{"id": "demo-00", "group": "demo", "kind": "prediction", "messages": [{"role": "system", "content": "请按题目要求作答。"}, {"role": "user", "content": "示例题 00：甲可得52、150、214份；乙可得73、119、173份。请只回答甲或乙。"}], "sha256_messages": "599b3443d18a16e6a5c635adaa967d15f47de8054fb50d261d4cf372488f1809"}
+{"id": "demo-01", "group": "demo", "kind": "prediction", "messages": [{"role": "system", "content": "请按题目要求作答。"}, {"role": "user", "content": "示例题 01：甲可得73、119、173份；乙可得52、150、214份。请只回答甲或乙。"}], "sha256_messages": "79bd50b52fc9cdd0f4163444c303dccc8de8a9e1c96e1a343a5fc8cba0b8da46"}
