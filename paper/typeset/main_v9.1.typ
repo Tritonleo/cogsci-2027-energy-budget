@@ -34,7 +34,7 @@ Assume a stable transitive ranking, weak preference for a chosen job over the al
 $ 0: X ≻ "Pine" ≽ "Plum" ≻ Y $
 $ 1: Y ≻ "Orchid" ≽ "Bamboo" ≻ X $
 
-These implications give a conditional benchmark for consistency with a stable ranking. The workers are fictional. The system message was “请按题目要求作答。” (“Please answer as instructed.”) An abbreviated translation of a 00 prompt (Table 1; A and B translate 甲 and 乙) reads:
+These implications give a conditional benchmark for consistency with a stable ranking. The workers are fictional. The system message was “请按题目要求作答。” (“Please answer as instructed.”) An abbreviated 00 prompt (Table 1; A = 甲, B = 乙; full Chinese and English prompt in the supplement):
 
 #quote(block: true)[Each person takes jobs for themselves; payment depends on samples passing inspection, settled separately. Three yields per job are equally likely and known beforehand; choices are free, with no realized outcomes reported. _\[The eight past job triples from Table 1 followed.\]_ First, Lin could choose Plum or Pine and Shen Pine or Plum; both chose Pine. Second, Orchid or Laurel; both chose Orchid. Third, Tea or Bamboo; both chose Tea. Fourth, Cypress or Willow; both chose Willow. Today A yields 52, 150, 214 and B 73, 119, 173. If Lin makes the decision personally, which job do you predict Lin will choose today? Please answer only with the single code of the chosen job.]
 
