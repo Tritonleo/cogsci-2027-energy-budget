@@ -1,0 +1,67 @@
+# LANDING · CogSci 2027 论文工作清单（AI 员工极简入口）
+
+> **员工第 0 条铁律**：**不要扫描整个仓库。** 开工只读：① 本文件 → ② 分配给你的那个 GitHub Issue → ③ Issue 列出的目标文件。其余历史分支、`docs/` 与旧实验一律不读。
+
+## 1. 一分钟项目快照
+
+- **目标**：CogSci 2027 投稿（截稿 **2027-02-01 UTC−11**），双盲匿名，严格 **6 页正文（含 AI 声明）+ 1 页参考文献 = 7 页**。
+- **当前稿件**：**v9.1**（*When Heuristics Mimic Inverse Decision-Making: Preference Attribution and Context Effects in Large Language Models*）。
+- **活跃分支**：`agent/antigravity/simplify-exp2-pdf-20270101`（基线提交 `8b00eeb`）。不要直接动 `main`（`main` 仍停在旧版 v5.3）。
+- **当前角色分工**：
+  - **项目经理（PM）兼 Gemini 写作员工**：Gemini Neon High（同一对话内统筹派单、核验、并直接完成 `#7` / `#13` 写作收口；**不使用 Carbon**）。
+  - **推理 / 实验设计员工**：GPT-6 / Codex。
+  - **低成本工程 / 机械执行员工**：DeepSeek 4.1（`deepseek-flash`）。
+
+## 2. 活跃 Issue 看板（`#6`–`#13`）
+
+| Issue | 优先级 / 费用 | 指定 AI | 唯一目标 | 必读目标文件 |
+|---|---|---|---|---|
+| [#6](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/6) | P0 · ¥0 | GPT-6 / Codex | Exp 2b 标准连续效用族离线核查（CRRA/CARA/mean-min/损失厌恶） | `K568/protocol/input/braid.json`、`diagnostic_groups.csv` |
+| [#7](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/7) | P0 · ¥0 | Gemini Neon High | Exp 2b 过参数化规划模型常数移至附录，控 6+1 页 | `paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md` |
+| [#8](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/8) | P0 · ¥0 | DeepSeek 4.1 | 统一 Exp 2b Floor 效应正文符号与 Fig 3A（`−3.13 pp [−8.59, 2.34]`） | `paper/typeset/main_v9.1.typ`、`figure3_v9.1.svg` |
+| [#9](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/9) | P0 · ¥0 | DeepSeek 4.1 | 在补充材料补全 Table 1（00 条件）完整中英文逐字 Prompt | `paper/manuscript.md`、`paper/typeset/SUPPLEMENT_v9.1.md`、`main_v9.1.typ` |
+| [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) | P1 · 离线设计 ¥0 / API 审批 | GPT-6 / Codex | 预注册补跑 Exp 2b：Menu-only 控制 + 组内交叉显示顺序 | `K568`、`paper/typeset/main_v9.1.typ`（仅 Stage 1 设计） |
+| [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) | P1 · 离线设计 ¥0 / API 审批 | GPT-6 + DeepSeek 4.1 | 跨模型与推理强度对照子集（关联 #10） | `#10` 方案、`paper/typeset/main_v9.1.typ` |
+| [#12](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/12) | P2 · ¥0 | DeepSeek 4.1 | 归档 K568 入库并构建双盲匿名复现包 | `K568-complete.zip`、`paper/typeset/SUPPLEMENT_v9.1.md` |
+| [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | P2 · ¥0 | DeepSeek 4.1 + Gemini Neon High + 人工 | 投稿前全量核验（24 篇文献 / 分母 / AI 声明） | `paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md`、各源 CSV |
+
+> 协作流程 Skill 见 [.agents/skills/pm-ai-workers/SKILL.md](.agents/skills/pm-ai-workers/SKILL.md)。
+
+## 3. 活跃文件最小地图（只看这些）
+
+```text
+paper/
+├─ CogSci-2027-v9.1.pdf          # 当前最新编译稿（7 页：6 正文 + 1 文献）
+└─ typeset/
+   ├─ main_v9.1.typ              # v9.1 正文排版源
+   ├─ SUPPLEMENT_v9.1.md         # v9.1 补充材料与技术明细
+   ├─ figure3_v9.1.svg           # Fig 3（Exp 1b/2b 效应与无历史基线）
+   ├─ sets.svg                   # Fig 1（Exp 1 按组分布）
+   └─ transfer.svg               # Fig 2（Exp 2 同向偏移）
+```
+
+> 说明：Exp 1b/2b 原始数据（`K568-complete.zip`）目前在本地归档中，入库由 `#12` 负责。
+
+## 4. 五条红线
+
+1. **不动原始数据**：禁止修改、覆盖、删除 `results/` 或 `K568` 原始记录。
+2. **不直推 `main`**：从基线切分支 `agent/<模型>/<主题>-<yyyymmdd>`，完成后交 PM 核验合并。
+3. **未经人类审批不花钱**：涉及付费 API 的 Issue（`#10`、`#11`），Stage 1 只做离线设计与预算估算；未见人类明确预算授权严禁发请求。
+4. **零编造**：不得凭记忆补造数字、*p* 值、中文题面或文献信息。
+5. **版面硬约束**：凡改动 `main_v9.1.typ` 的任务，重编 PDF 后必须确认严格为 **6 页正文 + 1 页文献**。
+
+## 5. 员工标准交接格式（5 行）
+
+完成后只回下面 5 行（供 PM 快速核验，勿贴大段无关日志）：
+
+- **分支 / 提交**：`agent/...` @ `<short-sha>`
+- **改动文件**：`<file1>`, `<file2>`
+- **验证命令与结果**：`<cmd>` → `<pass/页数/关键数字>`
+- **阻塞 / 风险**：无 / `<简述>`
+- **API 费用**：¥0 / `<估算金额与授权依据>`
+
+## 6. 一句话派单模板（复制到新 AI 对话即可）
+
+```text
+请先只读 Tritonleo/cogsci-2027-energy-budget 分支 agent/antigravity/simplify-exp2-pdf-20270101 下的 LANDING.md 和 Issue #<编号>，不要扫描全仓库。按 Issue 里的具体方案完成任务，并在结尾按 LANDING.md 第 5 节的 5 行格式汇报。
+```
