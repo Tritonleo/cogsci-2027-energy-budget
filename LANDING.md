@@ -24,12 +24,18 @@
 | [#6](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/6) | `todo` · P0 · ¥0 | GPT-6 / Codex | Exp 2b 标准连续效用族离线核查（CRRA/CARA/mean-min/损失厌恶） | `K568/protocol/input/braid.json`、`diagnostic_groups.csv` |
 | [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6 / Codex | 预注册补跑 Exp 2b：Menu-only 控制 + 组内交叉显示顺序 | `K568/`、`paper/typeset/main_v9.1.typ`（仅 Stage 1 设计） |
 | [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6（DeepSeek 脚手架已合入） | 跨模型与推理强度对照子集（关联 #10，待 GPT-6 补设计） | `experiments/risk-05/xmodel/`、`#10` 方案 |
-| [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | `in-progress` · P2 · ¥0 | DeepSeek 4.1 + Gemini Neon High + 人工 | 投稿前全量核验（24 篇文献 / 分母 / AI 声明） | `paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md`、各源 CSV |
+| [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | `review` · P2 · ¥0 | DeepSeek 4.1 + Gemini Neon High + 人工 | 投稿前全量核验（24 篇文献 / 分母 / AI 声明，初筛待验收） | `paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md`、各源 CSV |
 
 > **近期已完成**：[#7](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/7)（Exp 2b 规划常数移至附录，Gemini）、[#8](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/8)（Floor 符号与 Fig 3A 对齐，DeepSeek）、[#9](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/9)（Table 1 完整中英文 Prompt 入附录 §10，DeepSeek）、[#12](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/12)（K568 归档与匿名复现包，DeepSeek）；另 [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) 的离线工程脚手架已验收合入 `main`。  
-> **每日自动巡检**：北京时间 09:00 定时任务会先自动验收并合并安全的 ¥0 `status: review` 单子，再发日报给 CEO。  
+> **每日自动巡检**：北京时间 09:00 定时任务会先审核 `proposal` / `status: triage` 提案，再自动验收并合并安全的 ¥0 `status: review` 单子，最后发日报给 CEO。  
 > 协作流程 Skill 见 [.agents/skills/pm-ai-workers/SKILL.md](.agents/skills/pm-ai-workers/SKILL.md)。  
-> **Issue 状态流转**：`todo`（待认领）→ 员工开工前认领并标 `in-progress`（遇阻标 `blocked`）→ 完工提 PR 关联 `Closes #<id>`、贴 5 行汇报并标 `review` → VP/PM 验收合并后关闭（`done`）。
+> **Issue 状态流转**：`proposal` / `status: triage`（员工向上提议，VP/PM 审）→ `todo`（待认领）→ 员工开工前认领并标 `in-progress`（遇阻标 `blocked`）→ 完工提 PR 关联 `Closes #<id>`、贴 5 行汇报并标 `review` → VP/PM 验收合并后关闭（`done`）。
+
+### 向上提议机制（Proposal Issue）
+
+- **员工如何提议**：GPT-6 / DeepSeek 4.1 发现问题、优化点或新实验想法时，新开 Issue，标题格式 **`[Proposal][<模型>] <一句话主题>`**，打标签 **`proposal`** + **`status: triage`**，正文写清 4 点：① 问题/机会 ② 具体方案 ③ 预期收益与费用（¥0 或估算 API 成本） ④ 推荐执行模型。
+- **红线**：未经 VP/PM 审核通过（换标 `status: todo`），员工**不得自行开工执行提案**。
+- **VP/PM 审核标准**：紧扣 CogSci 2027 截稿（2027-02-01）且 ROI 清晰 → 保留、定优先级/模型、换标 `status: todo` 进看板；偏题 / 过度工程 / 重复 / 低 ROI → 简述理由并直接关闭（`wontfix`）；涉及大方向或付费 API → 保留并汇总至 CEO 日报拍板。
 
 ## 3. 活跃文件最小地图（只看这些）
 
@@ -67,6 +73,12 @@ paper/
 
 ## 6. 一句话派单模板（复制到新 AI 对话即可）
 
+**执行已批准 Issue：**
 ```text
 请先按需读取 Tritonleo/cogsci-2027-energy-budget 分支 main 下的 LANDING.md 和 Issue #<编号>（避免扫描全仓库浪费 token）。开工前先在 Issue 认领并标记为 in-progress；按 Issue 里的具体方案完成后，在结尾按 LANDING.md 第 5 节的 5 行格式汇报并标记待验收（review）。
+```
+
+**让员工向上提建议 Issue（不直接开工）：**
+```text
+请按需查看 Tritonleo/cogsci-2027-energy-budget 分支 main 下的 LANDING.md 及相关文件（避免扫描全仓库浪费 token），从你的视角梳理值得改进的问题或高性价比优化点，按 LANDING.md 第 2 节“向上提议机制”新开 Issue（标题 `[Proposal][<你的模型>] ...`，标签 `proposal` + `status: triage`）。只提议、不要直接修改代码或开工，交由 VP/PM 审核。
 ```
