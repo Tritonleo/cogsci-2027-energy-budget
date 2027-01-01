@@ -24,12 +24,12 @@
 | [#6](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/6) | `todo` · P0 · ¥0 | GPT-6 / Codex | Exp 2b 标准连续效用族离线核查（CRRA/CARA/mean-min/损失厌恶） | `K568/protocol/input/braid.json`、`diagnostic_groups.csv` |
 | [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6 / Codex | 预注册补跑 Exp 2b：Menu-only 控制 + 组内交叉显示顺序 | `K568/`、`paper/typeset/main_v9.1.typ`（仅 Stage 1 设计） |
 | [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6（DeepSeek 脚手架已合入） | 跨模型与推理强度对照子集（关联 #10，待 GPT-6 补设计） | `experiments/risk-05/xmodel/`、`#10` 方案 |
-| [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | `review` · P2 · ¥0 | DeepSeek 4.1 + Gemini Neon High + 人工 | 投稿前全量核验（24 篇文献 / 分母 / AI 声明，初筛待验收） | `paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md`、各源 CSV |
+| [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | `todo` · P2 · ¥0 | Gemini Neon High + 人工（DeepSeek 机械核验已合入） | 投稿前最终收口：终稿润色 / AI 声明更新 / 7 页与双盲签字（52 项数字与 24 篇文献初筛已合入 `paper/final-qa/`） | `paper/final-qa/`、`paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md` |
 
-> **近期已完成**：[#7](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/7)（Exp 2b 规划常数移至附录，Gemini）、[#8](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/8)（Floor 符号与 Fig 3A 对齐，DeepSeek）、[#9](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/9)（Table 1 完整中英文 Prompt 入附录 §10，DeepSeek）、[#12](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/12)（K568 归档与匿名复现包，DeepSeek）；另 [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) 的离线工程脚手架已验收合入 `main`。  
-> **每日自动巡检**：北京时间 09:00 定时任务会先审核 `proposal` / `status: triage` 提案，再自动验收并合并安全的 ¥0 `status: review` 单子，最后发日报给 CEO。  
+> **近期已完成**：[#7](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/7)（Exp 2b 规划常数移至附录，Gemini）、[#8](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/8)（Floor 符号与 Fig 3A 对齐，DeepSeek）、[#9](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/9)（Table 1 完整中英文 Prompt 入附录 §10，DeepSeek）、[#12](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/12)（K568 归档与匿名复现包，DeepSeek）；另 [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) 的离线工程脚手架与 [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) 的 52 项数字 / 24 篇文献机械核验（PR [#14](https://github.com/Tritonleo/cogsci-2027-energy-budget/pull/14)）已验收合入 `main`。  
+> **双触发自动巡检**：① **对话触发即巡检**——每次 CEO 发起或触发与 VP/PM 的对话时，VP/PM 首要动作即主动扫描并当场审核 `proposal` / `status: triage` 提案与 `status: review` 交付单；② **每日定时巡检**——北京时间 09:00 定时任务同样先审核提案、自动验收合并安全的 ¥0 交付单，再发日报给 CEO。  
 > 协作流程 Skill 见 [.agents/skills/pm-ai-workers/SKILL.md](.agents/skills/pm-ai-workers/SKILL.md)。  
-> **Issue 状态流转**：`proposal` / `status: triage`（员工向上提议，VP/PM 审）→ `todo`（待认领）→ 员工开工前认领并标 `in-progress`（遇阻标 `blocked`）→ 完工提 PR 关联 `Closes #<id>`、贴 5 行汇报并标 `review` → VP/PM 验收合并后关闭（`done`）。
+> **Issue 状态流转**：`proposal` / `status: triage`（员工向上提议，VP/PM 审）→ `todo`（待认领）→ 员工开工前认领并标 `in-progress`（遇阻标 `blocked`）→ 完工提 PR（全量完工写 `Closes #<id>`，子部分交付写 `Part of #<id>`）、贴 5 行汇报并标 `review` → VP/PM 验收合并后关闭（`done`）。
 
 ### 向上提议机制（Proposal Issue）
 
@@ -42,6 +42,7 @@
 ```text
 paper/
 ├─ CogSci-2027-v9.1.pdf          # 当前最新编译稿（7 页：6 正文 + 1 文献）
+├─ final-qa/                      # v9.1 52 项数字与 24 篇文献离线核验脚本及报告
 └─ typeset/
    ├─ main_v9.1.typ              # v9.1 正文排版源
    ├─ SUPPLEMENT_v9.1.md         # v9.1 补充材料与技术明细
@@ -50,12 +51,12 @@ paper/
    └─ transfer.svg               # Fig 2（Exp 2 同向偏移）
 ```
 
-> 说明：Exp 1b/2b 原始数据（`K568-complete.zip`）目前在本地归档中，入库由 `#12` 负责。
+> 说明：Exp 1b/2b 原始数据已归档至 `K568/`，匿名复现包见 `paper/reproducibility/`。
 
 ## 4. 红线与协作规范
 
 1. **不动原始数据**：禁止修改、覆盖、删除 `results/` 或 `K568` 原始记录。
-2. **不直推 `main`**：从最新 `main` 切分支 `agent/<模型>/<主题>-<yyyymmdd>`，确认本地 `git config user.email` 非占位符；完工优先开 PR 并写 `Closes #<id>`。
+2. **不直推 `main`**：从最新 `main` 切分支 `agent/<模型>/<主题>-<yyyymmdd>`，确认本地 `git config user.email` 非占位符；完工优先开 PR（全量完工写 `Closes #<id>`，仅完成多阶段/多人单的子部分写 `Part of #<id>` 防误关主单）。
 3. **二进制防冲突**：多人并行改论文时，员工分支只需本地编译验证页数，**只提交 `.typ` / `.md` 源码**，由 PM 合并后统一重编并提交 PDF。
 4. **未经 CEO 审批不花钱**：涉及付费 API 的 Issue（`#10`、`#11`），Stage 1 只做离线设计与预算估算；未见人类明确预算授权严禁发请求。
 5. **零编造**：不得凭记忆补造数字、*p* 值、中文题面或文献信息。
