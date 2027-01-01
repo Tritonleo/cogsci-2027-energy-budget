@@ -1,0 +1,4 @@
+private/
+*.gz
+__pycache__/
+*.zip

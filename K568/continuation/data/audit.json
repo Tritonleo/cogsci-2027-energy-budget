@@ -1,0 +1,21 @@
+{
+  "run": "rp05-k568-02",
+  "stop": "complete",
+  "old_issued": 330,
+  "extra_issued": 242,
+  "extra_valid": 242,
+  "total_attempts": 572,
+  "est_e8": 1573098516,
+  "upper_micro": 16828685,
+  "peak_micro": 17695875,
+  "start": "2026-12-29T23:02:41.063+08:00",
+  "end": "2026-12-29T23:41:29.754+08:00",
+  "states": {
+    "valid": 568
+  },
+  "first_attempt_states": {
+    "valid": 564,
+    "unsettled": 4
+  },
+  "ledger_hash": "2446534c9e4e525da22c1b303683c96ae76e70a694423b2db4f89eb61efcd54e"
+}

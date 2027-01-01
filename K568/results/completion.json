@@ -1,0 +1,25 @@
+{
+  "time": "2026-12-29T22:54:46.526+08:00",
+  "event": "end",
+  "issued": 330,
+  "settled": 326,
+  "estimate_e8": 851759520,
+  "upper": 9597608,
+  "peak": 9597608,
+  "stop": "HTTPError",
+  "start": "2026-12-29T22:06:58.173+08:00",
+  "first_send": "2026-12-29T22:06:58.179+08:00",
+  "unissued": 238,
+  "unsettled": 4,
+  "states": {
+    "valid": 326,
+    "unsettled": 4,
+    "unissued": 238
+  },
+  "model": "deepseek-flash",
+  "ledger_sha": "7a71c0788f557dd7b70bca09e4513dfa5afe0733c4f26fbe16c87a5433394cfc",
+  "prompt": 97396,
+  "completion": 2108813,
+  "reasoning": 2107955,
+  "cached": 15360
+}

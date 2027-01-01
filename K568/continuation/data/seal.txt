@@ -1,0 +1,3 @@
+Private manifest SHA256, each batch includes its ledger
+rp05-k568-01 6cd6e8c929f0668ae91a917b8dc74ead2f60534180219d0706330a99ccee41e1
+rp05-k568-02 c04d37e00b8f3667df1066597857425b2ce0af8e797ff38935fd2cbcdc345bfd
