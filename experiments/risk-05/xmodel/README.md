@@ -2,10 +2,14 @@
 
 This directory is the **DeepSeek 4.1 engineering part** of Issue #11: pure-offline scheduling, prompt/body SHA-256 verification and strict final-answer parsing tests. It contains **no network client, no API key handling and no Stage 2 collection code**.
 
+## Review snapshot
+
+The proposed [Stage 1 protocol](PROTOCOL.md) uses [design.json](design.json) and [subset.jsonl](subset.jsonl). Validate the inventory and matched block order with `python3 -B verify_design.py`. No Stage 2 execution is authorized.
+
 ## Boundary of responsibility
 
 - **DeepSeek 4.1 (this directory, ¥0):** deterministic scheduler, request-body hash checker, strict parser and unit tests.
-- **GPT-6 / Codex (to provide):** the compact Stage 1 design — final prompt subset / comparison arms, the second frontier-model family, aligned decode settings (`temperature`, `top_p`, `max_tokens`, reasoning effort) and explicit budget caps with price bases.
+- **GPT-6 / Codex (Stage 1 design submitted for review):** the compact Stage 1 design — final prompt subset / comparison arms, the second frontier-model family, aligned decode settings (`temperature`, `top_p`, `max_tokens`, reasoning effort) and explicit budget caps with price bases.
 - **Human author (to approve):** any Stage 2 paid API collection, in writing, with a budget ceiling and model configuration. **Stage 2 is blocked until then.** A separate `run_id` must archive any approved run and must not mix decoding/gateway configurations.
 
 `example_prompts.jsonl` and `example_design.json` are **demo placeholders only** (e.g. `second-model-placeholder` / `TBD-BY-GPT-DESIGN` / `cap_cny: null`); they are not a proposed experiment.
@@ -33,8 +37,8 @@ Design JSON requires:
 - `stage`: must be `stage1_offline` (Stage 2 is not implemented here)
 - `repeats`: positive integer (default 1)
 - `prompt_ids`: optional list; if omitted/null all prompts in the file are used in sorted id order
-- `arms`: non-empty list of `{name, model, params}`; `params` must contain `temperature`, `top_p`, `max_tokens`, and may not override `model`/`messages`; other decode fields are allowed
-- `budget`: informational for now; final cap/prices must come from the design owner and human approval
+- `arms`: non-empty list of `{name, model, params}`; `params` must contain `temperature`, `top_p`, and one model-specific limit (`max_completion_tokens` for `kimi-k3.1-pro`, `max_tokens` otherwise), and may not override `model`/`messages`; other decode fields are allowed
+- `budget`: an offline proposal only. Stage 2 must enforce the approved cap separately
 
 Request bodies are canonicalized as `{"model": ..., "messages": ..., **params_sorted_by_key}`; `body_sha256` is the SHA-256 of that canonical UTF-8 JSON. No credentials or secrets may be put in the design or body.
 

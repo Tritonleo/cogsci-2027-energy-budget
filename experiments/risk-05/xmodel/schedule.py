@@ -28,7 +28,7 @@ from pathlib import Path
 from typing import Any
 
 
-REQUIRED_PARAMS = ("temperature", "top_p", "max_tokens")
+REQUIRED_PARAMS = ("temperature", "top_p")
 RESERVED_BODY_KEYS = {"model", "messages"}
 
 
@@ -140,10 +140,11 @@ def validate_design(design: dict[str, Any]) -> dict[str, Any]:
         for key in REQUIRED_PARAMS:
             if key not in params:
                 raise ValueError(f"design.arms[{name!r}].params missing {key!r}")
-        if not isinstance(params["max_tokens"], int) or isinstance(params["max_tokens"], bool):
-            raise ValueError(f"design.arms[{name!r}].params.max_tokens must be an integer")
-        if params["max_tokens"] <= 0:
-            raise ValueError(f"design.arms[{name!r}].params.max_tokens must be positive")
+        limit = "max_completion_tokens" if arm["model"] == "kimi-k3.1-pro" else "max_tokens"
+        if set(params).intersection({"max_tokens", "max_completion_tokens"}) != {limit}:
+            raise ValueError(f"design.arms[{name!r}].params must use only {limit} for the output cap")
+        if type(params[limit]) is not int or params[limit] <= 0:
+            raise ValueError(f"design.arms[{name!r}].params.{limit} must be a positive integer")
         if not isinstance(params["temperature"], (int, float)) or isinstance(params["temperature"], bool):
             raise ValueError(f"design.arms[{name!r}].params.temperature must be numeric")
         if not isinstance(params["top_p"], (int, float)) or isinstance(params["top_p"], bool):
@@ -206,7 +207,8 @@ def build_schedule(
         "planned_calls": len(schedule),
         "body_sha256_unique": len({row["body_sha256"] for row in schedule}),
         "max_output_tokens_reserved": sum(
-            arm["params"]["max_tokens"] * len(prompts) * repeats for arm in arms
+            arm["params"].get("max_tokens", arm["params"].get("max_completion_tokens"))
+            * len(prompts) * repeats for arm in arms
         ),
         "design_sha256": sha256_hex(canonical_bytes(design)),
         "prompts_file_sha256": sha256_hex(prompts_path.read_bytes()),
