@@ -63,3 +63,10 @@ From `K568/protocol/input/braid.json` and `diagnostic_groups.csv` (across the 8 
 
 - **B-first (乙甲, 8 sets):** 128/64 = **2.00** mean-for-minimum sacrifices per record; **3/8** sets with strict mean crossings (`K02`, `K07`, `K15`, all occurring in history 0); excluding those 3 sets still leaves **6/80** X forecasts.
 - **A-first (甲乙, 8 sets):** 92/64 = **1.4375** (1.44) mean-for-minimum sacrifices per record; **0/8** sets with strict mean crossings; **68/128** X forecasts.
+
+## 9. Experiment 2b planning model parameterization
+
+These illustrative planning settings underlie the dotted reference lines in Figure 3A (moved out of the main text in Issue `#7` to keep the narrative focused on the qualitative directional contrast):
+
+- **Closest-pair heuristic:** Following the closest past comparison on 65% of trials predicts $C_A = +30.0$ pp.
+- **Margin-sensitive Bayesian observer:** With a sharpened response function, the probability of each observed choice with signed utility margin $m$ is $.08 + .84\sigma(.064m)$ (where $\sigma$ is the logistic function). Starting from prior X probability $.53$ and dividing posterior log odds by $.4$ before applying $\sigma$ yields $C_A = -30.10$ pp.
