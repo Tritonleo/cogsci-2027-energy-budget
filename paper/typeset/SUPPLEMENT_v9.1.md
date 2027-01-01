@@ -55,7 +55,9 @@ From `K568/continuation/data/replacement/effects.csv` (two-sided exact sign-flip
 |---|---:|---:|---:|---:|
 | Exp. 1b: Crossing (*C*, matched − crossing) | −2.08 | [−8.33, 4.17] | 1.0000 | 1.00 |
 | Exp. 2b: Swap (*C_A*) | −3.13 | [−7.81, 1.56] | 0.4063 | 1.00 |
-| Exp. 2b: Floor (*C_B*, drop) | +3.13 | [−2.34, 8.59] | 0.5000 | 1.00 |
+| Exp. 2b: Floor (*C_B*, drop = before − after) | +3.13 | [−2.34, 8.59] | 0.5000 | 1.00 |
+
+For Figure 3A, the Exp. 2b Floor contrast is oriented as after − before (35/128 − 39/128): −3.13 pp, 95% CI [−8.59, 2.34], identical to the main-text sign (a drop of +3.13 pp, 95% CI [−2.34, 8.59]).
 
 From `K568/protocol/input/braid.json` and `diagnostic_groups.csv` (across the 8 A-first sets and 8 B-first sets; 64 target records per group across `B0`/`B1` and the four `(h, A)` menus):
 

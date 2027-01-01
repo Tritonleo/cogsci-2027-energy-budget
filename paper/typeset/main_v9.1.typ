@@ -177,7 +177,7 @@ The second edit raised one accepted job’s minimum by four units and lowered it
 
 == Forecasts With and Without a History
 
-In history 0 the swap left the X count at 19/64. In history 1 it fell from 20/64 to 16/64. Thus $C_A$ was −3.13 pp, 95% CI \[−7.81, 1.56\]. The second edit reduced X forecasts from 39/128 to 35/128, a drop of 3.13 pp \[−2.34, 8.59\]. Comparing the same round across versions yielded 12/128 different forecasts for the swap and 14/128 for the second edit. Repeating an identical question yielded 14/128.
+In history 0 the swap left the X count at 19/64. In history 1 it fell from 20/64 to 16/64. Thus $C_A$ was −3.13 pp, 95% CI \[−7.81, 1.56\]. The second edit changed X forecasts from 39/128 to 35/128 (−3.13 pp \[−8.59, 2.34\]). Comparing the same round across versions yielded 12/128 different forecasts for the swap and 14/128 for the second edit. Repeating an identical question yielded 14/128.
 
 All three intervals in Figure 3A fell inside the prespecified ±10 pp band (unadjusted two-sided $p = 1.00$, $.41$, and $.50$ for Exp. 1b, Swap, and Floor, respectively; Holm-adjusted $p = 1$ for each). This bounds the average contrasts. A common shift in both histories could cancel in $C_A$. For comparison with Experiment 2, an exploratory average across histories gave a reduction of 3.13 pp \[−0.78, 7.03\].
 
