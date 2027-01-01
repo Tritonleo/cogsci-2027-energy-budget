@@ -22,15 +22,14 @@
 | Issue | 状态 / 费用 | 指定 AI | 唯一目标 | 必读目标文件 |
 |---|---|---|---|---|
 | [#6](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/6) | `todo` · P0 · ¥0 | GPT-6 / Codex | Exp 2b 标准连续效用族离线核查（CRRA/CARA/mean-min/损失厌恶） | `K568/protocol/input/braid.json`、`diagnostic_groups.csv` |
-| [#9](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/9) | `in-progress` · P0 · ¥0 | DeepSeek 4.1 | 在补充材料补全 Table 1（00 条件）完整中英文逐字 Prompt | `paper/manuscript.md`、`paper/typeset/SUPPLEMENT_v9.1.md`、`main_v9.1.typ` |
-| [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6 / Codex | 预注册补跑 Exp 2b：Menu-only 控制 + 组内交叉显示顺序 | `K568`、`paper/typeset/main_v9.1.typ`（仅 Stage 1 设计） |
-| [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6 + DeepSeek 4.1 | 跨模型与推理强度对照子集（关联 #10） | `#10` 方案、`paper/typeset/main_v9.1.typ` |
-| [#12](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/12) | `todo` · P2 · ¥0 | DeepSeek 4.1 | 归档 K568 入库并构建双盲匿名复现包 | `K568-complete.zip`、`paper/typeset/SUPPLEMENT_v9.1.md` |
-| [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | `todo` · P2 · ¥0 | DeepSeek 4.1 + Gemini Neon High + 人工 | 投稿前全量核验（24 篇文献 / 分母 / AI 声明） | `paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md`、各源 CSV |
+| [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6 / Codex | 预注册补跑 Exp 2b：Menu-only 控制 + 组内交叉显示顺序 | `K568/`、`paper/typeset/main_v9.1.typ`（仅 Stage 1 设计） |
+| [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6（DeepSeek 脚手架已合入） | 跨模型与推理强度对照子集（关联 #10，待 GPT-6 补设计） | `experiments/risk-05/xmodel/`、`#10` 方案 |
+| [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | `in-progress` · P2 · ¥0 | DeepSeek 4.1 + Gemini Neon High + 人工 | 投稿前全量核验（24 篇文献 / 分母 / AI 声明） | `paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md`、各源 CSV |
 
-> **近期已完成**：[#7](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/7)（Exp 2b 规划常数移至附录，Gemini Neon High）、[#8](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/8)（Floor 符号与 Fig 3A 对齐，DeepSeek 4.1）。  
+> **近期已完成**：[#7](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/7)（Exp 2b 规划常数移至附录，Gemini）、[#8](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/8)（Floor 符号与 Fig 3A 对齐，DeepSeek）、[#9](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/9)（Table 1 完整中英文 Prompt 入附录 §10，DeepSeek）、[#12](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/12)（K568 归档与匿名复现包，DeepSeek）；另 [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) 的离线工程脚手架已验收合入 `main`。  
+> **每日自动巡检**：北京时间 09:00 定时任务会先自动验收并合并安全的 ¥0 `status: review` 单子，再发日报给 CEO。  
 > 协作流程 Skill 见 [.agents/skills/pm-ai-workers/SKILL.md](.agents/skills/pm-ai-workers/SKILL.md)。  
-> **Issue 状态流转**：`todo`（待认领）→ 员工开工前认领并标 `in-progress`（遇阻标 `blocked`）→ 完工提 PR 关联 `Closes #<id>`、贴 5 行汇报并标 `review` → PM 验收合并后关闭（`done`）。
+> **Issue 状态流转**：`todo`（待认领）→ 员工开工前认领并标 `in-progress`（遇阻标 `blocked`）→ 完工提 PR 关联 `Closes #<id>`、贴 5 行汇报并标 `review` → VP/PM 验收合并后关闭（`done`）。
 
 ## 3. 活跃文件最小地图（只看这些）
 
