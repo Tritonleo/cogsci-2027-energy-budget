@@ -29,6 +29,7 @@ import contextlib
 import csv
 import gzip
 import hashlib
+import http.client
 import io
 import itertools
 import json
@@ -248,7 +249,7 @@ class StreamTransport:
             },
             method="POST",
         )
-        opener = urllib.request.build_opener(self._NoRedirect)
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), self._NoRedirect)
         try:
             response = opener.open(request, timeout=420)
         except urllib.error.HTTPError as exc:
@@ -411,34 +412,74 @@ def _privacy_ok(raw: bytes, api_key: str) -> bool:
     return _SECRET_RE.search(raw) is None
 
 
+_RETRYABLE_COLLECTOR_KINDS = ("missing_usage_or_id", "stream", "timeout")
+_RETRYABLE_HTTP_STATUSES = (429, 500, 502, 503, 504)
+
+
+def _is_retryable_transport_error(exc: BaseException) -> bool:
+    if isinstance(exc, CollectorError):
+        if exc.kind in _RETRYABLE_COLLECTOR_KINDS:
+            return True
+        if exc.kind == "http" and exc.http in _RETRYABLE_HTTP_STATUSES:
+            return True
+        return False
+    return isinstance(
+        exc,
+        (urllib.error.URLError, TimeoutError, ConnectionError, OSError, http.client.HTTPException),
+    )
+
+
 def send_one(
     job: dict[str, Any],
     transport: Callable[[str, str, bytes], tuple[int, Iterable[bytes]]],
     api_key: str,
     run_dir: Path,
+    *,
+    transport_retries: int = 0,
+    retry_backoff_s: float = 10.0,
 ) -> dict[str, Any]:
-    """Execute one already-reserved transport call and archive sanitized SSE."""
-    status, lines = transport(API_URL, api_key, job["body_bytes"])
-    raw = bytearray()
-    started = time.monotonic()
-    for line in lines:
-        if isinstance(line, str):
-            line = line.encode("utf-8")
-        if not isinstance(line, (bytes, bytearray)):
-            raise CollectorError("stream")
-        raw.extend(line)
-        if time.monotonic() - started > 1500:
-            raise CollectorError("timeout")
-        if len(raw) > 120_000_000:
-            raise CollectorError("stream")
-        if line.strip() in (b"data: [DONE]", b"data:[DONE]"):
+    """Execute one already-reserved transport call and archive sanitized SSE.
+
+    Only pure transport drops (broken/incomplete SSE, socket reset, timeout, or
+    transient HTTP 429/5xx) are retried when ``transport_retries > 0``. Privacy,
+    model, tool, usage, cost, duplicate, archive, and HTTP 4xx errors never retry.
+    """
+    max_attempts = max(0, int(transport_retries)) + 1
+    parsed: dict[str, Any] | None = None
+    raw_bytes = b""
+    used_attempt = 1
+    for attempt in range(1, max_attempts + 1):
+        try:
+            status, lines = transport(API_URL, api_key, job["body_bytes"])
+            raw = bytearray()
+            started = time.monotonic()
+            for line in lines:
+                if isinstance(line, str):
+                    line = line.encode("utf-8")
+                if not isinstance(line, (bytes, bytearray)):
+                    raise CollectorError("stream")
+                raw.extend(line)
+                if time.monotonic() - started > 1500:
+                    raise CollectorError("timeout")
+                if len(raw) > 120_000_000:
+                    raise CollectorError("stream")
+                if line.strip() in (b"data: [DONE]", b"data:[DONE]"):
+                    break
+            if status != 200:
+                raise CollectorError("http", http=status)
+            raw_bytes = bytes(raw)
+            if not _privacy_ok(raw_bytes, api_key):
+                raise CollectorError("privacy")
+            parsed = parse_sse(raw_bytes)
+            used_attempt = attempt
             break
-    if status != 200:
-        raise CollectorError("http", http=status)
-    raw_bytes = bytes(raw)
-    if not _privacy_ok(raw_bytes, api_key):
-        raise CollectorError("privacy")
-    parsed = parse_sse(raw_bytes)
+        except BaseException as exc:
+            if attempt < max_attempts and _is_retryable_transport_error(exc):
+                if retry_backoff_s > 0:
+                    time.sleep(retry_backoff_s)
+                continue
+            raise
+    assert parsed is not None
     destination = run_dir / "raw" / f"{job['index']:04d}.sse.gz"
     packed = gzip.compress(raw_bytes, compresslevel=4, mtime=0)
     with destination.open("xb") as handle:
@@ -447,7 +488,7 @@ def send_one(
         os.fsync(handle.fileno())
     if gzip.decompress(destination.read_bytes()) != raw_bytes:
         raise CollectorError("archive")
-    return {**parsed, "raw_sha": sha256_hex(destination.read_bytes())}
+    return {**parsed, "raw_sha": sha256_hex(destination.read_bytes()), "attempts": used_attempt}
 
 
 def _append_jsonl(path: Path, event: dict[str, Any]) -> None:
@@ -469,17 +510,18 @@ def run_collection(
     min_interval: float = MIN_START_INTERVAL_S,
     now_fn: Callable[[], datetime] = now_cst,
     verbose: bool = False,
+    resume: bool = False,
+    transport_retries: int = 0,
+    retry_backoff_s: float = 10.0,
 ) -> dict[str, Any]:
     """Run one immutable dispatch plan with protected stops.
 
-    The function accepts a fake transport/clock exclusively for the offline
-    mock tests.  It never retries a position and never changes job order.
+    When ``resume=True``, valid prior ``settle`` entries in ``ledger.jsonl`` are
+    reloaded (and prior ``unsettled`` holds remain conservatively charged against
+    the cap), and only unsettled/unissued positions are dispatched.
     """
     if max_workers < 1:
         raise ValueError("max_workers must be positive")
-    run_dir.mkdir(parents=True, exist_ok=False)
-    raw_dir = run_dir / "raw"
-    raw_dir.mkdir()
     ledger_path = run_dir / "ledger.jsonl"
     budget = Budget(cap_micro)
     pending: dict[Any, dict[str, Any]] = {}
@@ -490,23 +532,80 @@ def run_collection(
     settled = 0
     last_start: float | None = None
     current_round: int | None = None
+    already_settled = 0
 
-    _append_jsonl(
-        ledger_path,
-        {
-            "event": "start",
-            "run_id": run_id,
-            "planned": len(jobs),
-            "cap_micro_cny": cap_micro,
-            "hold_micro_cny": HOLD_MICRO_CNY,
-            "freeze_sha256": sha256_hex((HERE / "freeze.sha256").read_bytes())
-            if (HERE / "freeze.sha256").is_file()
-            else None,
-            "plan_sha256": sha256_hex((HERE / "plan.jsonl").read_bytes())
-            if (HERE / "plan.jsonl").is_file()
-            else None,
-        },
-    )
+    if resume:
+        if not run_dir.is_dir() or not ledger_path.is_file():
+            raise CollectorError("resume_missing")
+        raw_dir = run_dir / "raw"
+        raw_dir.mkdir(exist_ok=True)
+        job_by_index = {job["index"]: job for job in jobs}
+        for raw_line in ledger_path.read_text(encoding="utf-8").splitlines():
+            raw_line = raw_line.strip()
+            if not raw_line:
+                continue
+            ev = json.loads(raw_line)
+            kind = ev.get("event")
+            if kind == "settle" and ev.get("issue", "") == "":
+                idx = int(ev["index"])
+                if idx in results or idx not in job_by_index:
+                    continue
+                results[idx] = {
+                    "index": idx,
+                    "body_sha256": job_by_index[idx]["body_sha256"],
+                    "http_status": "200",
+                    "finish_reason": ev["finish"],
+                    "error": "",
+                    "content": ev["answer"],
+                }
+                if ev.get("receipt"):
+                    receipts.add(ev["receipt"])
+                budget.committed_micro += int(ev["upper_micro_cny"])
+                budget.settled_count += 1
+                settled += 1
+            elif kind == "unsettled":
+                hold_prev = int(ev.get("reserved_micro_cny", HOLD_MICRO_CNY))
+                budget.committed_micro += hold_prev
+                budget.unknown_micro += hold_prev
+                budget.unknown_count += 1
+        budget.peak_micro = max(budget.peak_micro, budget.committed_micro)
+        already_settled = len(results)
+        issued = already_settled
+        jobs_to_run = [job for job in jobs if job["index"] not in results]
+        current_round = jobs_to_run[0]["round"] if jobs_to_run else None
+        _append_jsonl(
+            ledger_path,
+            {
+                "event": "resume",
+                "run_id": run_id,
+                "already_settled": already_settled,
+                "remaining": len(jobs_to_run),
+                "prior_committed_micro_cny": budget.committed_micro,
+                "prior_unknown_count": budget.unknown_count,
+                "transport_retries": transport_retries,
+            },
+        )
+    else:
+        run_dir.mkdir(parents=True, exist_ok=False)
+        raw_dir = run_dir / "raw"
+        raw_dir.mkdir()
+        jobs_to_run = list(jobs)
+        _append_jsonl(
+            ledger_path,
+            {
+                "event": "start",
+                "run_id": run_id,
+                "planned": len(jobs),
+                "cap_micro_cny": cap_micro,
+                "hold_micro_cny": HOLD_MICRO_CNY,
+                "freeze_sha256": sha256_hex((HERE / "freeze.sha256").read_bytes())
+                if (HERE / "freeze.sha256").is_file()
+                else None,
+                "plan_sha256": sha256_hex((HERE / "plan.jsonl").read_bytes())
+                if (HERE / "plan.jsonl").is_file()
+                else None,
+            },
+        )
 
     def problem(reason: str) -> None:
         nonlocal stop
@@ -615,14 +714,14 @@ def run_collection(
 
     with ThreadPoolExecutor(max_workers=max_workers) as pool:
         pos = 0
-        while pos < len(jobs):
+        while pos < len(jobs_to_run):
             done_futures = [future for future in pending if future.done()]
             if done_futures:
                 settle(done_futures)
             if stop:
                 break
 
-            job = jobs[pos]
+            job = jobs_to_run[pos]
             if pending and current_round is not None and job["round"] != current_round:
                 # Clear every in-flight call of the previous round before the
                 # next round begins.
@@ -633,7 +732,7 @@ def run_collection(
                     break
 
             # The first call must settle before any concurrency is opened.
-            if issued == 1 and pending:
+            if already_settled == 0 and issued == 1 and pending:
                 while pending:
                     done_futures, _ = wait(pending, return_when=FIRST_COMPLETED)
                     settle(done_futures)
@@ -677,7 +776,15 @@ def run_collection(
                 },
             )
             budget.reserve()
-            future = pool.submit(send_one, job, transport, api_key, run_dir)
+            future = pool.submit(
+                send_one,
+                job,
+                transport,
+                api_key,
+                run_dir,
+                transport_retries=transport_retries,
+                retry_backoff_s=retry_backoff_s,
+            )
             pending[future] = job
             issued += 1
             pos += 1
@@ -688,7 +795,7 @@ def run_collection(
         # refund their reservations on a protected stop.
         drain_pending()
 
-    stop_reason = stop or ("complete" if issued == len(jobs) else "halt")
+    stop_reason = stop or ("complete" if len(results) == len(jobs) else "halt")
     all_valid = (
         stop_reason == "complete"
         and len(results) == len(jobs)
@@ -864,7 +971,7 @@ def preflight_models(api_key: str) -> None:
         headers={"Authorization": "Bearer " + api_key, "Accept": "application/json"},
         method="GET",
     )
-    opener = urllib.request.build_opener(StreamTransport._NoRedirect)
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), StreamTransport._NoRedirect)
     try:
         with opener.open(request, timeout=35) as response:
             if response.status != 200:
@@ -887,6 +994,8 @@ def main(argv: list[str] | None = None) -> int:
     live_parser.add_argument("--run-dir", type=Path, required=True)
     live_parser.add_argument("--run-id", required=True)
     live_parser.add_argument("--confirm-live-run", required=True)
+    live_parser.add_argument("--resume", action="store_true", help="resume blind from existing ledger.jsonl")
+    live_parser.add_argument("--transport-retries", type=int, default=2, help="retries for pure network/stream drops")
     args = parser.parse_args(argv)
 
     if args.command == "verify":
@@ -912,7 +1021,11 @@ def main(argv: list[str] | None = None) -> int:
     if not args.run_id.strip():
         print("live refused: non-empty --run-id required", file=sys.stderr)
         return 2
-    if args.run_dir.exists():
+    if args.resume:
+        if not args.run_dir.is_dir() or not (args.run_dir / "ledger.jsonl").is_file():
+            print("live refused: --resume requires existing run directory with ledger.jsonl", file=sys.stderr)
+            return 2
+    elif args.run_dir.exists():
         print("live refused: run directory already exists", file=sys.stderr)
         return 2
     if not is_off_peak(now_cst()):
@@ -935,6 +1048,8 @@ def main(argv: list[str] | None = None) -> int:
         args.run_dir,
         run_id=args.run_id,
         verbose=True,
+        resume=args.resume,
+        transport_retries=args.transport_retries,
     )
     return 0 if summary["complete"] else 3
 
