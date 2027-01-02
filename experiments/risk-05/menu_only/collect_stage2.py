@@ -420,14 +420,19 @@ def send_one(
     """Execute one already-reserved transport call and archive sanitized SSE."""
     status, lines = transport(API_URL, api_key, job["body_bytes"])
     raw = bytearray()
+    started = time.monotonic()
     for line in lines:
         if isinstance(line, str):
             line = line.encode("utf-8")
         if not isinstance(line, (bytes, bytearray)):
             raise CollectorError("stream")
         raw.extend(line)
+        if time.monotonic() - started > 1500:
+            raise CollectorError("timeout")
         if len(raw) > 120_000_000:
             raise CollectorError("stream")
+        if line.strip() in (b"data: [DONE]", b"data:[DONE]"):
+            break
     if status != 200:
         raise CollectorError("http", http=status)
     raw_bytes = bytes(raw)
@@ -826,6 +831,7 @@ def mock_run(out_dir: Path | None = None, *, full: bool = True) -> dict[str, Any
     jobs = build_jobs()
     if not full:
         jobs = jobs[:12]
+    mock_now = lambda: datetime(2027, 1, 2, 12, 0, tzinfo=CST)
     if out_dir is None:
         with tempfile.TemporaryDirectory(prefix="menu-only-mock-") as tmp:
             return run_collection(
@@ -835,6 +841,7 @@ def mock_run(out_dir: Path | None = None, *, full: bool = True) -> dict[str, Any
                 Path(tmp) / "run",
                 run_id="mock-stage2-20270102",
                 min_interval=0.0,
+                now_fn=mock_now,
             )
     destination = out_dir
     if destination.exists():
@@ -846,6 +853,7 @@ def mock_run(out_dir: Path | None = None, *, full: bool = True) -> dict[str, Any
         destination,
         run_id="mock-stage2-20270102",
         min_interval=0.0,
+        now_fn=mock_now,
     )
 
 
