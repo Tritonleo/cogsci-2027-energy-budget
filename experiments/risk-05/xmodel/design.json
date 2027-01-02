@@ -1,0 +1,195 @@
+{
+  "stage": "stage1_offline",
+  "run_id": "rp05-xmodel-design-20270102",
+  "repeats": 1,
+  "prompt_ids": [
+    "K01-CH0-Q",
+    "K01-H0-A",
+    "K01-H0-B",
+    "K01-M0-A",
+    "K01-M0-B",
+    "K01-N-A",
+    "K01-N-B",
+    "K02-CH1-Q",
+    "K02-H0-C",
+    "K02-H0-D",
+    "K02-M0-C",
+    "K02-M0-D",
+    "K02-N-C",
+    "K02-N-D",
+    "K03-CH0-Q",
+    "K03-H0-A",
+    "K03-H0-C",
+    "K03-M0-A",
+    "K03-M0-C",
+    "K03-N-A",
+    "K03-N-C",
+    "K04-CH1-Q",
+    "K04-H0-B",
+    "K04-H0-D",
+    "K04-M0-B",
+    "K04-M0-D",
+    "K04-N-B",
+    "K04-N-D",
+    "K05-CM0-Q",
+    "K05-H0-A",
+    "K05-H0-B",
+    "K05-M0-A",
+    "K05-M0-B",
+    "K05-N-A",
+    "K05-N-B",
+    "K06-CM1-Q",
+    "K06-H0-C",
+    "K06-H0-D",
+    "K06-M0-C",
+    "K06-M0-D",
+    "K06-N-C",
+    "K06-N-D",
+    "K07-CM0-Q",
+    "K07-H0-A",
+    "K07-H0-C",
+    "K07-M0-A",
+    "K07-M0-C",
+    "K07-N-A",
+    "K07-N-C",
+    "K08-CM1-Q",
+    "K08-H0-B",
+    "K08-H0-D",
+    "K08-M0-B",
+    "K08-M0-D",
+    "K08-N-B",
+    "K08-N-D",
+    "K09-CH0-Q",
+    "K09-H0-A",
+    "K09-H0-B",
+    "K09-M0-A",
+    "K09-M0-B",
+    "K09-N-A",
+    "K09-N-B",
+    "K10-CH1-Q",
+    "K10-H0-C",
+    "K10-H0-D",
+    "K10-M0-C",
+    "K10-M0-D",
+    "K10-N-C",
+    "K10-N-D",
+    "K11-CH0-Q",
+    "K11-H0-A",
+    "K11-H0-C",
+    "K11-M0-A",
+    "K11-M0-C",
+    "K11-N-A",
+    "K11-N-C",
+    "K12-CH1-Q",
+    "K12-H0-B",
+    "K12-H0-D",
+    "K12-M0-B",
+    "K12-M0-D",
+    "K12-N-B",
+    "K12-N-D",
+    "K13-CM0-Q",
+    "K13-H0-A",
+    "K13-H0-B",
+    "K13-M0-A",
+    "K13-M0-B",
+    "K13-N-A",
+    "K13-N-B",
+    "K14-CM1-Q",
+    "K14-H0-C",
+    "K14-H0-D",
+    "K14-M0-C",
+    "K14-M0-D",
+    "K14-N-C",
+    "K14-N-D",
+    "K15-CM0-Q",
+    "K15-H0-A",
+    "K15-H0-C",
+    "K15-M0-A",
+    "K15-M0-C",
+    "K15-N-A",
+    "K15-N-C",
+    "K16-CM1-Q",
+    "K16-H0-B",
+    "K16-H0-D",
+    "K16-M0-B",
+    "K16-M0-D",
+    "K16-N-B",
+    "K16-N-D"
+  ],
+  "arms": [
+    {
+      "name": "flash-low",
+      "model": "deepseek-flash",
+      "params": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "max_tokens": 65536,
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "low",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        }
+      }
+    },
+    {
+      "name": "flash-high",
+      "model": "deepseek-flash",
+      "params": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "max_tokens": 65536,
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        }
+      }
+    },
+    {
+      "name": "kimi-low",
+      "model": "kimi-k3.1-pro",
+      "params": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "reasoning_effort": "low",
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "tool_choice": "none",
+        "max_completion_tokens": 65536
+      }
+    }
+  ],
+  "source_prompts_sha256": "84b07209b9d01345fec9ba03faca801ec12c58d6cc5ff227ec070c14b6696324",
+  "budget": {
+    "approved": false,
+    "cap_cny": 68,
+    "by_arm_cny": {
+      "flash-low": 8,
+      "flash-high": 15,
+      "kimi-low": 45
+    },
+    "rates_cny_per_million_input_output": {
+      "deepseek-flash": [
+        1,
+        4
+      ],
+      "kimi-k3.1-pro": [
+        13,
+        68
+      ]
+    },
+    "input_token_reserve": 4096,
+    "rate_window": "official Flash off-peak only; official Kimi normal speed"
+  },
+  "block_seed": 270111,
+  "maximum_concurrency_global": 3,
+  "maximum_concurrency_per_arm": 1
+}
