@@ -21,8 +21,10 @@
 
 | Issue | 状态 / 费用 | 指定 AI | 唯一目标 | 必读目标文件 |
 |---|---|---|---|---|
-| [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) | `Stage 1 已合入` · P1 · Stage 2 待 CEO 批预算（均 ¥22.13 / 上限 ¥50） | GPT-6 / Codex | 预注册补跑 Exp 2b：Menu-only 控制 + 组内交叉显示顺序 | `experiments/risk-05/menu_only/` |
-| [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) | `Stage 1 已合入` · P1 · Stage 2 待 CEO 批预算（均 ¥20.41 / 上限 ¥68） | GPT-6（DeepSeek 脚手架已合入） | 跨模型与推理强度对照子集（关联 #10） | `experiments/risk-05/xmodel/` |
+| [#19](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/19) | `todo` · P0 · ¥0（禁真发） | DeepSeek 4.1（`deepseek-flash`） | 构建 `#10` Stage 2 采集器（硬上限 ¥50 + 闲时门控 + 离线 Mock） | `experiments/risk-05/menu_only/`、`K568/protocol/` |
+| [#20](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/20) | `todo` · P0 · ¥0（禁真发） | DeepSeek 4.1（`deepseek-flash`） | 构建 `#11` Stage 2 三臂采集器（¥8/¥15/¥45 总限 ¥68 + Mock） | `experiments/risk-05/xmodel/`、`K568/protocol/collect.py` |
+| [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) | `Stage 2 已获批（上限 ¥50）` · P1 · 待采集器 `#19` | VP/PM + CEO 环境启动 | 预注册补跑 Exp 2b：Menu-only 控制 + 组内交叉显示顺序 | `experiments/risk-05/menu_only/` |
+| [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) | `Stage 2 已获批（上限 ¥68）` · P1 · 待采集器 `#20` | VP/PM + CEO 环境启动 | 跨模型与推理强度对照子集（关联 #10，独立采集） | `experiments/risk-05/xmodel/` |
 | [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | `todo` · P2 · ¥0 | Gemini Neon High + 人工（DeepSeek 机械核验已合入） | 投稿前最终收口：整合 `#6` 效用族结果（及获批后的 Stage 2 数据）/ 终稿润色 / AI 声明更新 / 7 页与双盲签字 | `analysis/exp2b_utility/`、`paper/final-qa/`、`paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md` |
 | [#15](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/15) | `todo` · P2 · ¥0 | DeepSeek 4.1（`deepseek-flash`） | 投稿前一键只读 Preflight（52 项核验 / 匿名包新鲜度与防泄露扫描，不改工作区） | `paper/final-qa/`、`paper/reproducibility/` |
 
