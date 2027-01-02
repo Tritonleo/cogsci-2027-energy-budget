@@ -21,12 +21,11 @@
 
 | Issue | 状态 / 费用 | 指定 AI | 唯一目标 | 必读目标文件 |
 |---|---|---|---|---|
-| [#6](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/6) | `todo` · P0 · ¥0 | GPT-6 / Codex | Exp 2b 标准连续效用族离线核查（CRRA/CARA/mean-min/损失厌恶） | `K568/protocol/input/braid.json`、`diagnostic_groups.csv` |
-| [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6 / Codex | 预注册补跑 Exp 2b：Menu-only 控制 + 组内交叉显示顺序 | `K568/`、`paper/typeset/main_v9.1.typ`（仅 Stage 1 设计） |
-| [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) | `todo` · P1 · 离线设计 ¥0 / API 审批 | GPT-6（DeepSeek 脚手架已合入） | 跨模型与推理强度对照子集（关联 #10，待 GPT-6 补设计） | `experiments/risk-05/xmodel/`、`#10` 方案 |
-| [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | `todo` · P2 · ¥0 | Gemini Neon High + 人工（DeepSeek 机械核验已合入） | 投稿前最终收口：终稿润色 / AI 声明更新 / 7 页与双盲签字（52 项数字与 24 篇文献初筛已合入 `paper/final-qa/`） | `paper/final-qa/`、`paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md` |
+| [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) | `Stage 1 已合入` · P1 · Stage 2 待 CEO 批预算（均 ¥22.13 / 上限 ¥50） | GPT-6 / Codex | 预注册补跑 Exp 2b：Menu-only 控制 + 组内交叉显示顺序 | `experiments/risk-05/menu_only/` |
+| [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) | `Stage 1 已合入` · P1 · Stage 2 待 CEO 批预算（均 ¥20.41 / 上限 ¥68） | GPT-6（DeepSeek 脚手架已合入） | 跨模型与推理强度对照子集（关联 #10） | `experiments/risk-05/xmodel/` |
+| [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) | `todo` · P2 · ¥0 | Gemini Neon High + 人工（DeepSeek 机械核验已合入） | 投稿前最终收口：整合 `#6` 效用族结果（及获批后的 Stage 2 数据）/ 终稿润色 / AI 声明更新 / 7 页与双盲签字 | `analysis/exp2b_utility/`、`paper/final-qa/`、`paper/typeset/main_v9.1.typ`、`SUPPLEMENT_v9.1.md` |
 
-> **近期已完成**：[#7](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/7)（Exp 2b 规划常数移至附录，Gemini）、[#8](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/8)（Floor 符号与 Fig 3A 对齐，DeepSeek）、[#9](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/9)（Table 1 完整中英文 Prompt 入附录 §10，DeepSeek）、[#12](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/12)（K568 归档与匿名复现包，DeepSeek）；另 [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) 的离线工程脚手架与 [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) 的 52 项数字 / 24 篇文献机械核验（PR [#14](https://github.com/Tritonleo/cogsci-2027-energy-budget/pull/14)）已验收合入 `main`。  
+> **近期已完成**：[#6](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/6)（Exp 2b 标准连续效用族离线核查，GPT-6，已合入 `analysis/exp2b_utility/`）、[#7](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/7)（Exp 2b 规划常数移至附录，Gemini）、[#8](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/8)（Floor 符号与 Fig 3A 对齐，DeepSeek）、[#9](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/9)（Table 1 完整中英文 Prompt 入附录 §10，DeepSeek）、[#12](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/12)（K568 归档与匿名复现包，DeepSeek）；另 [#10](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/10) 与 [#11](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/11) 的 Stage 1 离线方案及 [#13](https://github.com/Tritonleo/cogsci-2027-energy-budget/issues/13) 的 52 项数字 / 24 篇文献机械核验（PR [#14](https://github.com/Tritonleo/cogsci-2027-energy-budget/pull/14)）均已验收合入 `main`。  
 > **双触发自动巡检**：① **对话触发即巡检**——每次 CEO 发起或触发与 VP/PM 的对话时，VP/PM 首要动作即主动扫描并当场审核 `proposal` / `status: triage` 提案与 `status: review` 交付单；② **每日定时巡检**——北京时间 09:00 定时任务同样先审核提案、自动验收合并安全的 ¥0 交付单，再发日报给 CEO。  
 > 协作流程 Skill 见 [.agents/skills/pm-ai-workers/SKILL.md](.agents/skills/pm-ai-workers/SKILL.md)。  
 > **Issue 状态流转**：`proposal` / `status: triage`（员工向上提议，VP/PM 审）→ `todo`（待认领）→ 员工开工前认领并标 `in-progress`（遇阻标 `blocked`）→ 完工提 PR（全量完工写 `Closes #<id>`，子部分交付写 `Part of #<id>`）、贴 5 行汇报并标 `review` → VP/PM 验收合并后关闭（`done`）。
@@ -49,6 +48,10 @@ paper/
    ├─ figure3_v9.1.svg           # Fig 3（Exp 1b/2b 效应与无历史基线）
    ├─ sets.svg                   # Fig 1（Exp 1 按组分布）
    └─ transfer.svg               # Fig 2（Exp 2 同向偏移）
+analysis/exp2b_utility/           # #6 标准连续效用族离线核查（CRRA/CARA/mean-min/损失厌恶）
+experiments/risk-05/
+├─ menu_only/                     # #10 Stage 1 预注册 Menu-only + AB/BA 交叉冻结包
+└─ xmodel/                        # #11 Stage 1 跨模型与高推理匹配子集冻结包
 ```
 
 > 说明：Exp 1b/2b 原始数据已归档至 `K568/`，匿名复现包见 `paper/reproducibility/`。
