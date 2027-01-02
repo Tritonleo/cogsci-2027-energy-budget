@@ -457,6 +457,11 @@ def parse_sse(raw: bytes, arm: str) -> dict[str, Any]:
                 if not isinstance(finish_reason, str):
                     raise CollectorError("choices")
                 finishes.append(finish_reason)
+            if not usage and choice.get("usage"):
+                choice_usage = choice.get("usage")
+                if not isinstance(choice_usage, dict):
+                    raise CollectorError("usage")
+                usages.append(choice_usage)
 
     if models != {expected_model}:
         raise CollectorError("model")
@@ -556,14 +561,19 @@ def send_one(
     spec = ARM_SPECS[job["arm"]]
     status, lines = transport(spec["url"], api_key, job["body_bytes"])
     raw = bytearray()
+    started = time.monotonic()
     for line in lines:
         if isinstance(line, str):
             line = line.encode("utf-8")
         if not isinstance(line, (bytes, bytearray)):
             raise CollectorError("stream")
         raw.extend(line)
+        if time.monotonic() - started > 1500:
+            raise CollectorError("timeout")
         if len(raw) > 120_000_000:
             raise CollectorError("stream")
+        if line.strip() in (b"data: [DONE]", b"data:[DONE]"):
+            break
     if status != 200:
         raise CollectorError("http", http=status)
     raw_bytes = bytes(raw)
@@ -990,6 +1000,7 @@ def mock_run(out_dir: Path | None = None, *, full: bool = True) -> dict[str, Any
     if not full:
         jobs = jobs[:6]
     keys = {arm: f"mock-key-{arm}" for arm in ARM_ORDER}
+    mock_now = lambda: datetime(2027, 1, 2, 12, 0, tzinfo=CST)
     if out_dir is None:
         with tempfile.TemporaryDirectory(prefix="xmodel-mock-") as tmp:
             return run_collection(
@@ -999,6 +1010,7 @@ def mock_run(out_dir: Path | None = None, *, full: bool = True) -> dict[str, Any
                 Path(tmp) / "run",
                 run_id="mock-xmodel-20270102",
                 min_interval=0.0,
+                now_fn=mock_now,
             )
     if out_dir.exists():
         raise FileExistsError(out_dir)
@@ -1009,6 +1021,7 @@ def mock_run(out_dir: Path | None = None, *, full: bool = True) -> dict[str, Any
         out_dir,
         run_id="mock-xmodel-20270102",
         min_interval=0.0,
+        now_fn=mock_now,
     )
 
 
